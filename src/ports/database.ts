@@ -1,12 +1,24 @@
 import {empty,journalSchema,type Journal} from '../domain/journal.ts'
 export type RecordState={revision:number,journal:Journal,lastExport?:string}
+// Stores this build needs. A database left by an earlier build can exist at any version without them,
+// so opening adds whatever is missing in a version upgrade and never deletes or rewrites other stores.
+const stores=['desk']
 export function connect(factory:IDBFactory,name='crosscut'){
  return new Promise<IDBDatabase>((resolve,reject)=>{
-  const open=factory.open(name,1)
-  open.onupgradeneeded=()=>open.result.createObjectStore('desk')
-  open.onsuccess=()=>resolve(open.result)
-  open.onerror=()=>reject(open.error)
-  open.onblocked=()=>reject(Error('Close other CROSSCUT tabs and retry.'))
+  const attempt=(version?:number)=>{
+   const open=version?factory.open(name,version):factory.open(name)
+   open.onupgradeneeded=()=>{for(const s of stores)if(!open.result.objectStoreNames.contains(s))open.result.createObjectStore(s)}
+   open.onsuccess=()=>{
+    const db=open.result
+    if(stores.every(s=>db.objectStoreNames.contains(s))){db.onversionchange=()=>db.close();resolve(db);return}
+    const next=db.version+1
+    db.close()
+    attempt(next)
+   }
+   open.onerror=()=>reject(open.error)
+   open.onblocked=()=>reject(Error('Close other CROSSCUT tabs and retry.'))
+  }
+  attempt()
  })
 }
 export function transact(db:IDBDatabase,write?:RecordState):Promise<RecordState>{
