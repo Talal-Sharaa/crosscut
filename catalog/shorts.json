@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "s001",
+    "name": "The Consultant",
+    "format": "short",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-first",
+    "reason": "An original Marvel One-Shot on the Disney+ timeline.",
+    "aliases": [
+      "Marvel One-Shot: The Consultant"
+    ],
+    "date": "2011-09-13",
+    "minutes": 3,
+    "phase": 1,
+    "story": 1000
+  },
+  {
+    "id": "s002",
+    "name": "A Funny Thing Happened on the Way to Thor’s Hammer",
+    "format": "short",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-first",
+    "reason": "An original Marvel One-Shot on the Disney+ timeline.",
+    "aliases": [
+      "Marvel One-Shot: A Funny Thing Happened on the Way to Thor’s Hammer"
+    ],
+    "date": "2011-10-25",
+    "minutes": 3,
+    "phase": 1,
+    "story": 800
+  },
+  {
+    "id": "s003",
+    "name": "Item 47",
+    "format": "short",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-first",
+    "reason": "An original Marvel One-Shot on the Disney+ timeline.",
+    "aliases": [
+      "Marvel One-Shot: Item 47"
+    ],
+    "date": "2012-09-25",
+    "minutes": 11,
+    "phase": 1,
+    "story": 1200
+  },
+  {
+    "id": "s004",
+    "name": "Agent Carter",
+    "format": "short",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-first",
+    "reason": "An original Marvel One-Shot on the Disney+ timeline.",
+    "aliases": [
+      "Marvel One-Shot: Agent Carter"
+    ],
+    "date": "2013-09-03",
+    "minutes": 15,
+    "phase": 2,
+    "story": 300
+  },
+  {
+    "id": "s005",
+    "name": "All Hail the King",
+    "format": "short",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-first",
+    "reason": "An original Marvel One-Shot on the Disney+ timeline.",
+    "aliases": [
+      "Marvel One-Shot: All Hail the King"
+    ],
+    "date": "2014-02-04",
+    "minutes": 13,
+    "phase": 2,
+    "story": 1500
+  },
+  {
+    "id": "s006",
+    "name": "Team Thor: Part 1",
+    "format": "short",
+    "continuity": "MCU • parody",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-team",
+    "reason": "Disney includes this alternate comedy in the One-Shots. It has no main timeline placement.",
+    "aliases": [
+      "Marvel One-Shot: Team Thor: Part 1",
+      "Team Thor",
+      "Team Thor Part One"
+    ],
+    "date": "2016-08-28",
+    "minutes": 3,
+    "phase": 3
+  },
+  {
+    "id": "s007",
+    "name": "Team Thor: Part 2",
+    "format": "short",
+    "continuity": "MCU • parody",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-team",
+    "reason": "Disney includes this alternate comedy in the One-Shots. It has no main timeline placement.",
+    "aliases": [
+      "Marvel One-Shot: Team Thor: Part 2",
+      "Team Thor Part Two"
+    ],
+    "date": "2017-02-14",
+    "minutes": 4,
+    "phase": 3
+  },
+  {
+    "id": "s008",
+    "name": "Team Darryl",
+    "format": "short",
+    "continuity": "MCU • parody",
+    "collections": [
+      "mcu",
+      "oneshots",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-team",
+    "reason": "Disney includes this alternate comedy in the One-Shots. It has no main timeline placement.",
+    "aliases": [
+      "Marvel One-Shot: Team Darryl"
+    ],
+    "date": "2018-02-20",
+    "minutes": 6,
+    "phase": 3
+  },
+  {
+    "id": "s009",
+    "name": "Peter’s To-Do List",
+    "format": "short",
+    "continuity": "MCU • companion",
+    "collections": [
+      "mcu",
+      "spider",
+      "sony",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "s-todo",
+    "reason": "A separately released Spider-Man story assembled from Far From Home footage.",
+    "date": "2019-09-17",
+    "minutes": 3.3667,
+    "aliases": [
+      "Spider-Man: Peter’s To-Do List",
+      "Peters To Do List"
+    ]
+  },
+  {
+    "id": "s010",
+    "name": "Werewolf by Night",
+    "format": "special",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "specials"
+    ],
+    "scope": "core",
+    "source": "s-special",
+    "reason": "A Marvel Special Presentation on the Disney+ timeline.",
+    "aliases": [
+      "WBN"
+    ],
+    "date": "2022-10-07",
+    "minutes": 54,
+    "phase": 4,
+    "story": 6300
+  },
+  {
+    "id": "s011",
+    "name": "The Guardians of the Galaxy Holiday Special",
+    "format": "special",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "specials"
+    ],
+    "scope": "core",
+    "source": "s-special",
+    "reason": "A Marvel Special Presentation on the Disney+ timeline.",
+    "aliases": [
+      "GOTG Holiday Special",
+      "Guardians Christmas Special"
+    ],
+    "date": "2022-11-25",
+    "minutes": 44,
+    "phase": 4,
+    "story": 6400
+  },
+  {
+    "id": "s012",
+    "name": "The Punisher: One Last Kill",
+    "format": "special",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "specials",
+      "television"
+    ],
+    "scope": "core",
+    "source": "s-special",
+    "reason": "A Marvel Special Presentation on the Disney+ timeline.",
+    "aliases": [
+      "Punisher Special",
+      "One Last Kill"
+    ],
+    "date": "2026-05-12",
+    "minutes": 50,
+    "phase": 6,
+    "story": 8000
+  },
+  {
+    "id": "s020",
+    "name": "WHIH Newsfront",
+    "format": "series",
+    "continuity": "MCU • web tie-in",
+    "collections": [
+      "mcu",
+      "web"
+    ],
+    "scope": "core",
+    "source": "s-whih",
+    "reason": "In-universe news reports created for two MCU releases.",
+    "aliases": [
+      "WHIH World News",
+      "WHIH News Front",
+      "Ant-Man news",
+      "Civil War news"
+    ],
+    "connection": "Christine Everhart from the Iron Man films hosts reports about Scott Lang and the events surrounding Captain America: Civil War.",
+    "seasons": [
+      {
+        "id": "s020s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s020s1e01",
+            "number": 1,
+            "name": "WHIH: NEWSFRONT Promo",
+            "date": "2015-07-02",
+            "minutes": 0.4667
+          },
+          {
+            "id": "s020s1e02",
+            "number": 2,
+            "name": "WHiH: Newsfront Top Stories",
+            "date": "2015-07-07",
+            "minutes": 1.3333
+          },
+          {
+            "id": "s020s1e03",
+            "number": 3,
+            "name": "WHIH EXCLUSIVE: 2012 VistaCorp break-in security footage involving cyber-criminal Scott Lang",
+            "date": "2015-07-10",
+            "minutes": 1.8
+          },
+          {
+            "id": "s020s1e04",
+            "number": 4,
+            "name": "WIRED Insider Interviews Darren Cross, CEO of Pym Technologies",
+            "date": "2015-07-13",
+            "minutes": 2.6
+          },
+          {
+            "id": "s020s1e05",
+            "number": 5,
+            "name": "WHIH EXCLUSIVE: Scott Lang Interview",
+            "date": "2015-07-16",
+            "minutes": 3.3833
+          }
+        ]
+      },
+      {
+        "id": "s020s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "s020s2e01",
+            "number": 1,
+            "name": "AVENGERS IMPACT: A WHIH Newsfront Special Report",
+            "date": "2016-04-22",
+            "minutes": 2.3667
+          },
+          {
+            "id": "s020s2e02",
+            "number": 2,
+            "name": "WHIH Newsfront: The Cost of Saving the World",
+            "date": "2016-04-26",
+            "minutes": 1.6833
+          },
+          {
+            "id": "s020s2e03",
+            "number": 3,
+            "name": "WHIH Newsfront: The Avengers and The White House",
+            "date": "2016-04-28",
+            "minutes": 3.2
+          },
+          {
+            "id": "s020s2e04",
+            "number": 4,
+            "name": "WHIH Newsfront Exclusive: President Ellis Discusses the Avengers",
+            "date": "2016-05-03",
+            "minutes": 3.2333
+          },
+          {
+            "id": "s020s2e05",
+            "number": 5,
+            "name": "WHIH Breaking News: Attack in Lagos",
+            "date": "2016-05-03",
+            "minutes": 3.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s021",
+    "name": "Agents of S.H.I.E.L.D.: Slingshot",
+    "format": "series",
+    "continuity": "ABC • disputed",
+    "collections": [
+      "television",
+      "web",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "s-sling",
+    "reason": "A direct companion to the ABC series. Its place on the main timeline remains disputed.",
+    "aliases": [
+      "Agents of SHIELD Slingshot",
+      "Yo-Yo",
+      "Marvel’s Agents of SHIELD: Slingshot"
+    ],
+    "connection": "Elena Rodriguez and the agents from the ABC show return for a mission set around the transition into season four.",
+    "seasons": [
+      {
+        "id": "s021s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s021s1e01",
+            "number": 1,
+            "name": "Vendetta",
+            "date": "2016-12-13",
+            "minutes": 5
+          },
+          {
+            "id": "s021s1e02",
+            "number": 2,
+            "name": "John Hancock",
+            "date": "2016-12-13",
+            "minutes": 4
+          },
+          {
+            "id": "s021s1e03",
+            "number": 3,
+            "name": "Progress",
+            "date": "2016-12-13",
+            "minutes": 6
+          },
+          {
+            "id": "s021s1e04",
+            "number": 4,
+            "name": "Reunion",
+            "date": "2016-12-13",
+            "minutes": 5
+          },
+          {
+            "id": "s021s1e05",
+            "number": 5,
+            "name": "Deal Breaker",
+            "date": "2016-12-13",
+            "minutes": 4
+          },
+          {
+            "id": "s021s1e06",
+            "number": 6,
+            "name": "Justicia",
+            "date": "2016-12-13",
+            "minutes": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s022",
+    "name": "The Daily Bugle",
+    "format": "series",
+    "continuity": "MCU / Sony • web tie-ins",
+    "collections": [
+      "mcu",
+      "spider",
+      "web",
+      "sony"
+    ],
+    "scope": "linked",
+    "source": "s-bugle",
+    "reason": "The Spider-Man and Sony campaigns share a series title. Season three belongs to the separate Sony continuity.",
+    "aliases": [
+      "TheDailyBugle.net",
+      "The Daily Bugle Official",
+      "Burning Questions with Betty Brant",
+      "Spider-Man news",
+      "Morbius news"
+    ],
+    "connection": "The first two seasons and the fourth revisit the MCU Spider-Man films. The third follows Morbius events in Sony’s continuity.",
+    "seasons": [
+      {
+        "id": "s022s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s022s1e01",
+            "number": 1,
+            "name": "Spider-Man Responsible for Death of Mysterio",
+            "date": "2019-10-23",
+            "minutes": 0.4
+          },
+          {
+            "id": "s022s1e02",
+            "number": 2,
+            "name": "Amateur Footage from Tower Bridge Attack",
+            "date": "2019-10-29",
+            "minutes": 0.55
+          },
+          {
+            "id": "s022s1e03",
+            "number": 3,
+            "name": "Spider-Man is an Evil Psychopath - Abusing Powers",
+            "date": "2019-10-29",
+            "minutes": 0.5667
+          },
+          {
+            "id": "s022s1e04",
+            "number": 4,
+            "name": "Bombshell Exclusive: Spider-Man Unmasked!",
+            "date": "2019-10-30",
+            "minutes": 1.2
+          },
+          {
+            "id": "s022s1e05",
+            "number": 5,
+            "name": "Coney Island to Spider-Man: Bug Off, WEBHEAD!",
+            "date": "2019-11-06",
+            "minutes": 0.4167
+          },
+          {
+            "id": "s022s1e06",
+            "number": 6,
+            "name": "Prime Minister to President: Pay Up!",
+            "date": "2019-11-20",
+            "minutes": 0.45
+          }
+        ]
+      },
+      {
+        "id": "s022s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "s022s2e01",
+            "number": 1,
+            "name": "The Daily Bugle Joins TikTok",
+            "date": "2021-11-24",
+            "minutes": 0.5167
+          },
+          {
+            "id": "s022s2e02",
+            "number": 2,
+            "name": "Tell Us You Hate Spider-Man...",
+            "date": "2021-11-24",
+            "minutes": 0.2333
+          },
+          {
+            "id": "s022s2e03",
+            "number": 3,
+            "name": "Join Us as an Intern",
+            "date": "2021-11-24",
+            "minutes": 0.5167
+          },
+          {
+            "id": "s022s2e04",
+            "number": 4,
+            "name": "Lightning and Sand Storms in NYC?",
+            "date": "2021-12-01",
+            "minutes": 0.9667
+          },
+          {
+            "id": "s022s2e05",
+            "number": 5,
+            "name": "Do YOU Have What it Takes",
+            "date": "2021-12-02",
+            "minutes": 0.8167
+          },
+          {
+            "id": "s022s2e06",
+            "number": 6,
+            "name": "Burning Questions with Betty Brant - Guest: Coach Wilson",
+            "date": "2021-12-06",
+            "minutes": 0.3833
+          },
+          {
+            "id": "s022s2e07",
+            "number": 7,
+            "name": "Burning Questions with Betty Brant - Guest: Flash Thompson",
+            "date": "2021-12-09",
+            "minutes": 0.4667
+          },
+          {
+            "id": "s022s2e08",
+            "number": 8,
+            "name": "Burning Questions with Betty Brant - Guest: Ned Leeds",
+            "date": "2021-12-10",
+            "minutes": 0.3833
+          },
+          {
+            "id": "s022s2e09",
+            "number": 9,
+            "name": "Put a Finger Down: Daily Bugle Edition",
+            "date": "2021-12-14",
+            "minutes": 0.9333
+          },
+          {
+            "id": "s022s2e10",
+            "number": 10,
+            "name": "Breaking News! Peter Parker aka. Spider-Man has been Released!",
+            "date": "2021-12-17",
+            "minutes": 0.35
+          },
+          {
+            "id": "s022s2e11",
+            "number": 11,
+            "name": "Burning Questions with Betty Brant - Guest: Peter Parker",
+            "date": "2021-12-21",
+            "minutes": 0.5167
+          },
+          {
+            "id": "s022s2e12",
+            "number": 12,
+            "name": "I was Definitely Hired for my Journalist Skills and No Other Reason, Right??",
+            "date": "2021-12-22",
+            "minutes": 0.3
+          },
+          {
+            "id": "s022s2e13",
+            "number": 13,
+            "name": "\"Get your fix on Daily Bugle Supplements today! #Sponsored\"",
+            "date": "2022-01-06",
+            "minutes": 0.2167
+          }
+        ]
+      },
+      {
+        "id": "s022s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "s022s3e01",
+            "number": 1,
+            "name": "BREAKING NEWS about Dr. Michael Morbius from our NEW Social Correspondent",
+            "date": "2022-03-18",
+            "minutes": 1.0167
+          },
+          {
+            "id": "s022s3e02",
+            "number": 2,
+            "name": "Dr. Michael Morbius is missing!",
+            "date": "2022-03-25",
+            "minutes": 0.85
+          },
+          {
+            "id": "s022s3e03",
+            "number": 3,
+            "name": "Dr. Michael Morbius has been found looking… healthier than ever",
+            "date": "2022-03-29",
+            "minutes": 1.4
+          },
+          {
+            "id": "s022s3e04",
+            "number": 4,
+            "name": "A super creature spotted in New York City!",
+            "date": "2022-04-01",
+            "minutes": 1.6167
+          }
+        ]
+      },
+      {
+        "id": "s022s4",
+        "number": 4,
+        "episodes": [
+          {
+            "id": "s022s4e01",
+            "number": 1,
+            "name": "Spider-Man's Web of Lies...",
+            "date": "2022-03-15",
+            "minutes": 1.3167
+          },
+          {
+            "id": "s022s4e02",
+            "number": 2,
+            "name": "Spider Sycophant Revealed",
+            "date": "2022-03-15",
+            "minutes": 1.6833
+          },
+          {
+            "id": "s022s4e03",
+            "number": 3,
+            "name": "Sticky Street Job!",
+            "date": "2022-04-05",
+            "minutes": 0.7
+          },
+          {
+            "id": "s022s4e04",
+            "number": 4,
+            "name": "Spider-Menace Tip Line",
+            "date": "2022-04-13",
+            "minutes": 0.6167
+          },
+          {
+            "id": "s022s4e05",
+            "number": 5,
+            "name": "Savies! The New Selfies",
+            "date": "2022-04-29",
+            "minutes": 0.6167
+          },
+          {
+            "id": "s022s4e06",
+            "number": 6,
+            "name": "Spider-Menace Strikes Again!",
+            "date": "2022-03-15",
+            "minutes": 1.25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s023",
+    "name": "What If…? – An Immersive Story",
+    "format": "special",
+    "continuity": "MCU • alternate",
+    "collections": [
+      "mcu",
+      "animation",
+      "specials"
+    ],
+    "scope": "optional",
+    "source": "s-vision",
+    "reason": "A separate interactive What If…? story for Apple Vision Pro. Play time varies.",
+    "date": "2024-05-30",
+    "minutes": 60,
+    "aliases": [
+      "What If Apple Vision Pro",
+      "What If Immersive Story"
+    ]
+  },
+  {
+    "id": "s030",
+    "name": "Marvel Studios: Legends",
+    "format": "series",
+    "continuity": "Recaps",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-legends",
+    "reason": "Character recaps using footage from earlier releases.",
+    "aliases": [
+      "Marvel Legends",
+      "Legends recaps"
+    ],
+    "seasons": [
+      {
+        "id": "s030s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s030s1e01",
+            "number": 1,
+            "name": "Wanda Maximoff",
+            "date": "2021-01-08",
+            "minutes": 10
+          },
+          {
+            "id": "s030s1e02",
+            "number": 2,
+            "name": "Vision",
+            "date": "2021-01-08",
+            "minutes": 10
+          },
+          {
+            "id": "s030s1e03",
+            "number": 3,
+            "name": "Falcon",
+            "date": "2021-03-05",
+            "minutes": 9
+          },
+          {
+            "id": "s030s1e04",
+            "number": 4,
+            "name": "The Winter Soldier",
+            "date": "2021-03-05",
+            "minutes": 11
+          },
+          {
+            "id": "s030s1e05",
+            "number": 5,
+            "name": "Zemo",
+            "date": "2021-03-12",
+            "minutes": 8
+          },
+          {
+            "id": "s030s1e06",
+            "number": 6,
+            "name": "Sharon Carter",
+            "date": "2021-03-12",
+            "minutes": 7
+          },
+          {
+            "id": "s030s1e07",
+            "number": 7,
+            "name": "Loki",
+            "date": "2021-06-04",
+            "minutes": 9
+          },
+          {
+            "id": "s030s1e08",
+            "number": 8,
+            "name": "The Tesseract",
+            "date": "2021-06-04",
+            "minutes": 9
+          },
+          {
+            "id": "s030s1e09",
+            "number": 9,
+            "name": "Black Widow",
+            "date": "2021-07-07",
+            "minutes": 12
+          },
+          {
+            "id": "s030s1e10",
+            "number": 10,
+            "name": "Peggy Carter",
+            "date": "2021-08-04",
+            "minutes": 9
+          },
+          {
+            "id": "s030s1e11",
+            "number": 11,
+            "name": "The Avengers Initiative",
+            "date": "2021-08-04",
+            "minutes": 6
+          },
+          {
+            "id": "s030s1e12",
+            "number": 12,
+            "name": "The Ravagers",
+            "date": "2021-08-04",
+            "minutes": 10
+          },
+          {
+            "id": "s030s1e13",
+            "number": 13,
+            "name": "The Ten Rings",
+            "date": "2021-09-01",
+            "minutes": 6
+          },
+          {
+            "id": "s030s1e14",
+            "number": 14,
+            "name": "Hawkeye",
+            "date": "2021-11-12",
+            "minutes": 11
+          },
+          {
+            "id": "s030s1e15",
+            "number": 15,
+            "name": "Doctor Strange",
+            "date": "2022-04-29",
+            "minutes": 10
+          },
+          {
+            "id": "s030s1e16",
+            "number": 16,
+            "name": "Wong",
+            "date": "2022-04-29",
+            "minutes": 7
+          },
+          {
+            "id": "s030s1e17",
+            "number": 17,
+            "name": "Scarlet Witch",
+            "date": "2022-04-29",
+            "minutes": 9
+          },
+          {
+            "id": "s030s1e18",
+            "number": 18,
+            "name": "Thor",
+            "date": "2022-07-01",
+            "minutes": 12
+          },
+          {
+            "id": "s030s1e19",
+            "number": 19,
+            "name": "Jane Foster",
+            "date": "2022-07-01",
+            "minutes": 7
+          },
+          {
+            "id": "s030s1e20",
+            "number": 20,
+            "name": "Valkyrie",
+            "date": "2022-07-01",
+            "minutes": 7
+          },
+          {
+            "id": "s030s1e21",
+            "number": 21,
+            "name": "Bruce Banner",
+            "date": "2022-08-10",
+            "minutes": 10
+          },
+          {
+            "id": "s030s1e22",
+            "number": 22,
+            "name": "King T'Challa",
+            "date": "2022-11-04",
+            "minutes": 9
+          },
+          {
+            "id": "s030s1e23",
+            "number": 23,
+            "name": "Princess Shuri",
+            "date": "2022-11-04",
+            "minutes": 6
+          },
+          {
+            "id": "s030s1e24",
+            "number": 24,
+            "name": "The Dora Milaje",
+            "date": "2022-11-04",
+            "minutes": 7
+          },
+          {
+            "id": "s030s1e25",
+            "number": 25,
+            "name": "Mantis",
+            "date": "2022-11-23",
+            "minutes": 6
+          },
+          {
+            "id": "s030s1e26",
+            "number": 26,
+            "name": "Drax",
+            "date": "2022-11-23",
+            "minutes": 6
+          }
+        ]
+      },
+      {
+        "id": "s030s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "s030s2e01",
+            "number": 1,
+            "name": "Ant-Man",
+            "date": "2023-02-10",
+            "minutes": 7
+          },
+          {
+            "id": "s030s2e02",
+            "number": 2,
+            "name": "Wasp",
+            "date": "2023-02-10",
+            "minutes": 5
+          },
+          {
+            "id": "s030s2e03",
+            "number": 3,
+            "name": "Hank & Janet",
+            "date": "2023-02-10",
+            "minutes": 4
+          },
+          {
+            "id": "s030s2e04",
+            "number": 4,
+            "name": "Peter Quill",
+            "date": "2023-04-28",
+            "minutes": 7
+          },
+          {
+            "id": "s030s2e05",
+            "number": 5,
+            "name": "Gamora",
+            "date": "2023-04-28",
+            "minutes": 6
+          },
+          {
+            "id": "s030s2e06",
+            "number": 6,
+            "name": "Nebula",
+            "date": "2023-04-28",
+            "minutes": 4
+          },
+          {
+            "id": "s030s2e07",
+            "number": 7,
+            "name": "Rocket",
+            "date": "2023-04-28",
+            "minutes": 7
+          },
+          {
+            "id": "s030s2e08",
+            "number": 8,
+            "name": "Kraglin",
+            "date": "2023-04-28",
+            "minutes": 5
+          },
+          {
+            "id": "s030s2e09",
+            "number": 9,
+            "name": "Groot",
+            "date": "2023-04-28",
+            "minutes": 5
+          },
+          {
+            "id": "s030s2e10",
+            "number": 10,
+            "name": "Nick Fury",
+            "date": "2023-06-14",
+            "minutes": 8
+          },
+          {
+            "id": "s030s2e11",
+            "number": 11,
+            "name": "Maria Hill",
+            "date": "2023-06-14",
+            "minutes": 7
+          },
+          {
+            "id": "s030s2e12",
+            "number": 12,
+            "name": "Talos & the Skrulls",
+            "date": "2023-06-14",
+            "minutes": 3
+          },
+          {
+            "id": "s030s2e13",
+            "number": 13,
+            "name": "Everett Ross",
+            "date": "2023-06-14",
+            "minutes": 5
+          },
+          {
+            "id": "s030s2e14",
+            "number": 14,
+            "name": "James Rhodes",
+            "date": "2023-06-14",
+            "minutes": 6
+          },
+          {
+            "id": "s030s2e15",
+            "number": 15,
+            "name": "TVA",
+            "date": "2023-09-29",
+            "minutes": 4
+          },
+          {
+            "id": "s030s2e16",
+            "number": 16,
+            "name": "Variants",
+            "date": "2023-09-29",
+            "minutes": 6
+          },
+          {
+            "id": "s030s2e17",
+            "number": 17,
+            "name": "Carol Danvers",
+            "date": "2023-11-03",
+            "minutes": 6
+          },
+          {
+            "id": "s030s2e18",
+            "number": 18,
+            "name": "Kamala Khan",
+            "date": "2023-11-03",
+            "minutes": 7
+          },
+          {
+            "id": "s030s2e19",
+            "number": 19,
+            "name": "Monica Rambeau",
+            "date": "2023-11-03",
+            "minutes": 7
+          },
+          {
+            "id": "s030s2e20",
+            "number": 20,
+            "name": "Guardians of the Multiverse",
+            "date": "2023-12-15",
+            "minutes": 5
+          },
+          {
+            "id": "s030s2e21",
+            "number": 21,
+            "name": "Riri Williams",
+            "date": "2025-06-13",
+            "minutes": 4
+          }
+        ]
+      },
+      {
+        "id": "s030s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "s030s3e01",
+            "number": 1,
+            "name": "Wakanda's War Dogs",
+            "date": "2025-07-29",
+            "minutes": 4
+          },
+          {
+            "id": "s030s3e02",
+            "number": 2,
+            "name": "Apocalypse",
+            "date": "2026-06-24",
+            "minutes": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s031",
+    "name": "Marvel Studios: Assembled",
+    "format": "series",
+    "continuity": "Documentary",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-assembled",
+    "reason": "Behind-the-scenes documentaries about Marvel Studios productions.",
+    "aliases": [
+      "Marvel Assembled",
+      "The Making Of"
+    ],
+    "seasons": [
+      {
+        "id": "s031s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s031s1e01",
+            "number": 1,
+            "name": "The Making of WandaVision",
+            "date": "2021-03-12",
+            "minutes": 60
+          },
+          {
+            "id": "s031s1e02",
+            "number": 2,
+            "name": "The Making of The Falcon and the Winter Soldier",
+            "date": "2021-04-30",
+            "minutes": 63
+          },
+          {
+            "id": "s031s1e03",
+            "number": 3,
+            "name": "The Making of Loki",
+            "date": "2021-07-21",
+            "minutes": 65
+          },
+          {
+            "id": "s031s1e04",
+            "number": 4,
+            "name": "The Making of Black Widow",
+            "date": "2021-10-20",
+            "minutes": 58
+          },
+          {
+            "id": "s031s1e05",
+            "number": 5,
+            "name": "The Making of What If...?",
+            "date": "2021-10-27",
+            "minutes": 41
+          },
+          {
+            "id": "s031s1e06",
+            "number": 6,
+            "name": "The Making of Shang-Chi and the Legend of the Ten Rings",
+            "date": "2021-11-12",
+            "minutes": 67
+          },
+          {
+            "id": "s031s1e07",
+            "number": 7,
+            "name": "The Making of Hawkeye",
+            "date": "2022-02-09",
+            "minutes": 59
+          },
+          {
+            "id": "s031s1e08",
+            "number": 8,
+            "name": "The Making of Eternals",
+            "date": "2022-02-16",
+            "minutes": 56
+          },
+          {
+            "id": "s031s1e09",
+            "number": 9,
+            "name": "The Making of Moon Knight",
+            "date": "2022-05-25",
+            "minutes": 66
+          },
+          {
+            "id": "s031s1e10",
+            "number": 10,
+            "name": "The Making of Doctor Strange in the Multiverse of Madness",
+            "date": "2022-07-08",
+            "minutes": 60
+          },
+          {
+            "id": "s031s1e11",
+            "number": 11,
+            "name": "The Making of Ms. Marvel",
+            "date": "2022-08-03",
+            "minutes": 64
+          },
+          {
+            "id": "s031s1e12",
+            "number": 12,
+            "name": "The Making of Thor: Love and Thunder",
+            "date": "2022-09-08",
+            "minutes": 54
+          },
+          {
+            "id": "s031s1e13",
+            "number": 13,
+            "name": "The Making of She-Hulk: Attorney at Law",
+            "date": "2022-11-03",
+            "minutes": 54
+          },
+          {
+            "id": "s031s1e14",
+            "number": 14,
+            "name": "The Making of Black Panther: Wakanda Forever",
+            "date": "2023-02-08",
+            "minutes": 57
+          }
+        ]
+      },
+      {
+        "id": "s031s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "s031s2e01",
+            "number": 1,
+            "name": "The Making of Ant-Man and The Wasp: Quantumania",
+            "date": "2023-07-19",
+            "minutes": 49
+          },
+          {
+            "id": "s031s2e02",
+            "number": 2,
+            "name": "The Making of Guardians of the Galaxy Vol. 3",
+            "date": "2023-09-13",
+            "minutes": 57
+          },
+          {
+            "id": "s031s2e03",
+            "number": 3,
+            "name": "The Making of Secret Invasion",
+            "date": "2023-09-20",
+            "minutes": 58
+          },
+          {
+            "id": "s031s2e04",
+            "number": 4,
+            "name": "The Making of Loki Season 2",
+            "date": "2023-11-22",
+            "minutes": 58
+          },
+          {
+            "id": "s031s2e05",
+            "number": 5,
+            "name": "The Making of Echo",
+            "date": "2024-01-31",
+            "minutes": 47
+          },
+          {
+            "id": "s031s2e06",
+            "number": 6,
+            "name": "The Making of The Marvels",
+            "date": "2024-02-07",
+            "minutes": 47
+          },
+          {
+            "id": "s031s2e07",
+            "number": 7,
+            "name": "The Making of X-Men '97",
+            "date": "2024-05-22",
+            "minutes": 55
+          },
+          {
+            "id": "s031s2e08",
+            "number": 8,
+            "name": "The Making of Deadpool & Wolverine",
+            "date": "2024-11-12",
+            "minutes": 55
+          },
+          {
+            "id": "s031s2e09",
+            "number": 9,
+            "name": "The Making of Agatha All Along",
+            "date": "2024-11-13",
+            "minutes": 55
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s032",
+    "name": "MPower",
+    "format": "series",
+    "continuity": "Documentary",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-docs",
+    "reason": "A documentary series about the women of Marvel.",
+    "seasons": [
+      {
+        "id": "s032s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s032s1e01",
+            "number": 1,
+            "name": "The Women of Black Panther",
+            "date": "2023-03-08",
+            "minutes": 40
+          },
+          {
+            "id": "s032s1e02",
+            "number": 2,
+            "name": "Captain Marvel",
+            "date": "2023-03-08",
+            "minutes": 36
+          },
+          {
+            "id": "s032s1e03",
+            "number": 3,
+            "name": "Scarlet Witch",
+            "date": "2023-03-08",
+            "minutes": 36
+          },
+          {
+            "id": "s032s1e04",
+            "number": 4,
+            "name": "Gamora",
+            "date": "2023-03-08",
+            "minutes": 36
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s033",
+    "name": "Voices Rising: The Music of Wakanda Forever",
+    "format": "series",
+    "continuity": "Documentary",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-docs",
+    "reason": "A documentary about the music in Black Panther: Wakanda Forever.",
+    "seasons": [
+      {
+        "id": "s033s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s033s1e01",
+            "number": 1,
+            "name": "Nigeria: Past is Present",
+            "date": "2023-02-28",
+            "minutes": 30
+          },
+          {
+            "id": "s033s1e02",
+            "number": 2,
+            "name": "Mexico: Con La Brisa",
+            "date": "2023-03-07",
+            "minutes": 33
+          },
+          {
+            "id": "s033s1e03",
+            "number": 3,
+            "name": "London: Bring It Home",
+            "date": "2023-03-14",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s034",
+    "name": "Countdown to Avengers: Doomsday Official Podcast",
+    "format": "series",
+    "continuity": "Recaps",
+    "collections": [
+      "extras",
+      "web"
+    ],
+    "scope": "extras",
+    "source": "s-countdown",
+    "reason": "The official video rewatch series. Discussions include spoilers for earlier releases.",
+    "aliases": [
+      "Countdown to Doomsday",
+      "Marvel video podcast"
+    ],
+    "seasons": [
+      {
+        "id": "s034s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "s034s1e01",
+            "number": 1,
+            "name": "The Avengers",
+            "date": "2026-08-27",
+            "minutes": 38
+          },
+          {
+            "id": "s034s1e02",
+            "number": 2,
+            "name": "Avengers: Age of Ultron",
+            "date": "2026-09-03",
+            "minutes": 41
+          },
+          {
+            "id": "s034s1e03",
+            "number": 3,
+            "name": "Captain America: Civil War",
+            "date": "2026-09-10",
+            "minutes": 38
+          },
+          {
+            "id": "s034s1e04",
+            "number": 4,
+            "name": "Avengers: Infinity War",
+            "date": "2026-09-17",
+            "minutes": 43
+          },
+          {
+            "id": "s034s1e05",
+            "number": 5,
+            "name": "Avengers: Endgame",
+            "date": "2026-09-24",
+            "minutes": 48
+          },
+          {
+            "id": "s034s1e06",
+            "number": 6,
+            "name": "X-Men",
+            "date": "2026-11-05",
+            "minutes": 45
+          },
+          {
+            "id": "s034s1e07",
+            "number": 7,
+            "name": "Deadpool & Wolverine",
+            "date": "2026-11-12",
+            "minutes": 43
+          },
+          {
+            "id": "s034s1e08",
+            "number": 8,
+            "name": "Shang-Chi and the Legend of the Ten Rings",
+            "date": "2026-11-19",
+            "minutes": 49
+          },
+          {
+            "id": "s034s1e09",
+            "number": 9,
+            "name": "Black Panther: Wakanda Forever",
+            "date": "2026-11-26",
+            "minutes": 41
+          },
+          {
+            "id": "s034s1e10",
+            "number": 10,
+            "name": "Thunderbolts*",
+            "date": "2026-12-03",
+            "minutes": 61
+          },
+          {
+            "id": "s034s1e11",
+            "number": 11,
+            "name": "The Fantastic Four: First Steps",
+            "date": "2026-12-10",
+            "minutes": 52
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s040",
+    "name": "Marvel Studios: Assembling a Universe",
+    "format": "special",
+    "continuity": "Documentary",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-recaps",
+    "reason": "ABC’s documentary about the beginnings of Marvel Studios.",
+    "date": "2014-03-18",
+    "minutes": 43
+  },
+  {
+    "id": "s041",
+    "name": "Marvel Studios: Expanding the Universe",
+    "format": "short",
+    "continuity": "Documentary",
+    "collections": [
+      "extras",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "s-recaps",
+    "reason": "A Disney+ preview of upcoming Marvel television projects.",
+    "date": "2019-11-12",
+    "minutes": 12
+  },
+  {
+    "id": "s042",
+    "name": "Marvel Studios’ 2021 Disney+ Day Special",
+    "format": "special",
+    "continuity": "Preview",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-recaps",
+    "reason": "A standalone look at Marvel’s Disney+ slate.",
+    "date": "2021-11-12",
+    "minutes": 14
+  },
+  {
+    "id": "s043",
+    "name": "A Fan’s Guide to Ms. Marvel",
+    "format": "short",
+    "continuity": "Documentary",
+    "collections": [
+      "extras",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "s-recaps",
+    "reason": "A short introduction to the making of Ms. Marvel.",
+    "date": "2022-06-01",
+    "minutes": 4
+  },
+  {
+    "id": "s044",
+    "name": "Director by Night",
+    "format": "special",
+    "continuity": "Documentary",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-night",
+    "reason": "A filmmaking documentary about Werewolf by Night.",
+    "date": "2022-11-04",
+    "minutes": 54
+  },
+  {
+    "id": "s045",
+    "name": "20/20 Presents Black Panther: In Search of Wakanda",
+    "format": "special",
+    "continuity": "Documentary",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-abcnews",
+    "reason": "A standalone ABC News special about the history of Black Panther.",
+    "date": "2022-11-04",
+    "minutes": 43
+  },
+  {
+    "id": "s046",
+    "name": "Meet Darren Cross of Cross Technologies",
+    "format": "short",
+    "continuity": "Promotion",
+    "collections": [
+      "extras",
+      "shorts",
+      "web"
+    ],
+    "scope": "extras",
+    "source": "s-cross",
+    "reason": "An Ant-Man promotional video outside the regular WHIH episodes.",
+    "date": "2015-06-25",
+    "minutes": 1
+  },
+  {
+    "id": "s047",
+    "name": "Deadpool and Korg React",
+    "format": "short",
+    "continuity": "Promotion",
+    "collections": [
+      "extras",
+      "shorts",
+      "web",
+      "mutants"
+    ],
+    "scope": "extras",
+    "source": "s-react",
+    "reason": "A promotional reaction to the Free Guy trailer.",
+    "date": "2021-07-13",
+    "minutes": 4
+  },
+  {
+    "id": "s050",
+    "name": "Inhumans – IMAX Premiere",
+    "format": "special",
+    "continuity": "ABC • alternate cut",
+    "collections": [
+      "extras",
+      "television",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "s-imax",
+    "reason": "An early theatrical edit of the first two episodes.",
+    "date": "2017-09-01",
+    "minutes": 80
+  },
+  {
+    "id": "s051",
+    "name": "Avengers: Endgame – Bring Back Event",
+    "format": "film",
+    "continuity": "MCU • bonus edition",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-bringback",
+    "reason": "A 2019 screening with bonus material after the feature.",
+    "date": "2019-06-28",
+    "minutes": 188
+  },
+  {
+    "id": "s052",
+    "name": "Spider-Man: Far From Home – Extended Cut",
+    "format": "film",
+    "continuity": "MCU • alternate cut",
+    "collections": [
+      "extras",
+      "spider",
+      "sony"
+    ],
+    "scope": "extras",
+    "source": "s-spidey",
+    "reason": "An extended theatrical edit that overlaps the separately released short.",
+    "date": "2019-08-29",
+    "minutes": 133
+  },
+  {
+    "id": "s053",
+    "name": "Spider-Man: No Way Home – The More Fun Stuff Version",
+    "format": "film",
+    "continuity": "MCU • alternate cut",
+    "collections": [
+      "extras",
+      "spider",
+      "sony"
+    ],
+    "scope": "extras",
+    "source": "s-spidey",
+    "reason": "An extended theatrical edition with additional footage.",
+    "aliases": [
+      "No Way Home Extended Version",
+      "Spider-Man NWH Extended Cut"
+    ],
+    "date": "2022-09-02",
+    "minutes": 157
+  },
+  {
+    "id": "s054",
+    "name": "Werewolf by Night in Color",
+    "format": "special",
+    "continuity": "MCU • alternate cut",
+    "collections": [
+      "extras",
+      "specials"
+    ],
+    "scope": "extras",
+    "source": "s-colour",
+    "reason": "A color edition of the 2022 special.",
+    "date": "2023-10-20",
+    "minutes": 54
+  },
+  {
+    "id": "s055",
+    "name": "Avengers Endgame: Encore",
+    "format": "film",
+    "continuity": "MCU • bonus edition",
+    "collections": [
+      "extras"
+    ],
+    "scope": "extras",
+    "source": "s-encore",
+    "reason": "The 2026 return engagement with new preview material.",
+    "date": "2026-09-25",
+    "minutes": 188
+  },
+  {
+    "id": "s056",
+    "name": "Spider-Man: “Brand New” Brand New Day",
+    "format": "film",
+    "continuity": "MCU • alternate cut",
+    "collections": [
+      "extras",
+      "spider",
+      "sony"
+    ],
+    "scope": "extras",
+    "source": "s-spidey",
+    "reason": "The December theatrical edition with additional scenes.",
+    "aliases": [
+      "Spider-Man Brand New Day Extended Cut"
+    ],
+    "date": "2026-12-04",
+    "minutes": 152
+  }
+]

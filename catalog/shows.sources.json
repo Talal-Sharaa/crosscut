@@ -1,0 +1,453 @@
+{
+  "t-source1": {
+    "label": "Daredevil · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16",
+      "https://www.comingsoon.net/tv/news/1479994-netflix-marvel-shows-confirmed-as-canon-to-mcu",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/1369/marvels-daredevil",
+      "https://api.tvmaze.com/shows/1369/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney+ places all three seasons of the original Netflix series on its MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source2": {
+    "label": "Jessica Jones · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16",
+      "https://www.comingsoon.net/tv/news/1479994-netflix-marvel-shows-confirmed-as-canon-to-mcu",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/1370/marvels-jessica-jones",
+      "https://api.tvmaze.com/shows/1370/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "All three Jessica Jones seasons appear in the Disney+ MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source3": {
+    "label": "Luke Cage · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16",
+      "https://www.comingsoon.net/tv/news/1479994-netflix-marvel-shows-confirmed-as-canon-to-mcu",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/2174/marvels-luke-cage",
+      "https://api.tvmaze.com/shows/2174/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney+ places both Luke Cage seasons on its MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source4": {
+    "label": "Iron Fist · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16",
+      "https://www.comingsoon.net/tv/news/1479994-netflix-marvel-shows-confirmed-as-canon-to-mcu",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/2175/marvels-iron-fist",
+      "https://api.tvmaze.com/shows/2175/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Both Iron Fist seasons are in the Disney+ MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source5": {
+    "label": "The Defenders · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16",
+      "https://www.comingsoon.net/tv/news/1479994-netflix-marvel-shows-confirmed-as-canon-to-mcu",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/2176/marvels-the-defenders",
+      "https://api.tvmaze.com/shows/2176/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "This eight-episode Netflix series has its own place in the Disney+ MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source6": {
+    "label": "The Punisher · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16",
+      "https://www.comingsoon.net/tv/news/1479994-netflix-marvel-shows-confirmed-as-canon-to-mcu",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/16544/marvels-the-punisher",
+      "https://api.tvmaze.com/shows/16544/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney+ includes both seasons of The Punisher in its MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source7": {
+    "label": "WandaVision · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/41748/wandavision",
+      "https://api.tvmaze.com/shows/41748/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "The first Marvel Studios series on Disney+ opens the Phase Four TV slate. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source8": {
+    "label": "The Falcon and the Winter Soldier · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/41749/the-falcon-and-the-winter-soldier",
+      "https://api.tvmaze.com/shows/41749/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney includes this six-part Marvel Studios series in the MCU release guide. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source9": {
+    "label": "Loki · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/41007/loki",
+      "https://api.tvmaze.com/shows/41007/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney+ gives each season a separate place in its MCU viewing order. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source10": {
+    "label": "What If...? · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f",
+      "https://press.disneyplus.com/disney-plus/what-if/zombies",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/41750/what-if",
+      "https://api.tvmaze.com/shows/41750/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Marvel Studios explores alternative versions of MCU events in this animated anthology. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source11": {
+    "label": "Hawkeye · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/43102/hawkeye",
+      "https://api.tvmaze.com/shows/43102/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney lists the six-part Marvel Studios series among its MCU releases. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source12": {
+    "label": "Moon Knight · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/43518/moon-knight",
+      "https://api.tvmaze.com/shows/43518/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney includes the Marvel Studios limited series in its MCU guide. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source13": {
+    "label": "Ms. Marvel · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/43519/ms-marvel",
+      "https://api.tvmaze.com/shows/43519/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "This Marvel Studios series appears in Disney’s Phase Four viewing order. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source14": {
+    "label": "I Am Groot · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://press.disneyplus.com/news/disney-plus-unveils-key-art-and-launch-date-for-i-am-groot-shorts",
+      "https://press.disneyplus.com/news/disney-plus-marvel-studios-i-am-groot-season-2-streaming-september-6",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_Four",
+      "https://whatsondisneyplus.com/i-am-groot-magnum-opus-short-to-preview-early-at-the-el-captain-theatre/",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/52351/i-am-groot",
+      "https://api.tvmaze.com/shows/52351/episodes"
+    ],
+    "basis": "Disney lists two seasons of five animated shorts. Each short counts once. TVmaze provides the episode guide under CC BY-SA 4.0. Dates use the complete Disney+ drops. One short had an earlier limited preview."
+  },
+  "t-source15": {
+    "label": "She-Hulk: Attorney at Law · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/43517/she-hulk-attorney-at-law",
+      "https://api.tvmaze.com/shows/43517/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney includes this nine-part Marvel Studios comedy in the MCU guide. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source16": {
+    "label": "Secret Invasion · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/52352/secret-invasion",
+      "https://api.tvmaze.com/shows/52352/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney includes the Marvel Studios limited series in its MCU guide. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source17": {
+    "label": "Echo · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/58950/echo",
+      "https://api.tvmaze.com/shows/58950/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "This Marvel Spotlight series has a place on the Disney+ MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source18": {
+    "label": "Agatha All Along · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/58948/agatha-all-along",
+      "https://api.tvmaze.com/shows/58948/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney includes this Marvel Television series in the MCU guide. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source19": {
+    "label": "Daredevil: Born Again · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://www.disneyplus.com/explore/articles/daredevil-born-again-season-2",
+      "https://www.goodmorningamerica.com/news/story/zodiac-marvel-zombies-marvel-studios-showed-nycc-2026-137129744",
+      "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again_season_3",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/63234/daredevil-born-again",
+      "https://api.tvmaze.com/shows/63234/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "The Disney+ MCU timeline lists both released seasons separately from the Netflix run. TVmaze provides the episode guide under CC BY-SA 4.0. Season three has eight reported episodes. Exact dates are pending."
+  },
+  "t-source20": {
+    "label": "Ironheart · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/47859/ironheart",
+      "https://api.tvmaze.com/shows/47859/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "This six-part Marvel Television series appears in the Disney+ MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source21": {
+    "label": "Eyes of Wakanda · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://thewaltdisneycompany.com/news/marvel-animation-2025-sneak-peek/",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/73415/eyes-of-wakanda",
+      "https://api.tvmaze.com/shows/73415/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney places this animated anthology at the opening of its MCU viewing order. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source22": {
+    "label": "Marvel Zombies · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://thewaltdisneycompany.com/news/marvel-zombies-disney-plus/",
+      "https://thewaltdisneycompany.com/news/marvel-animation-2025-sneak-peek/",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/58949/marvel-zombies",
+      "https://api.tvmaze.com/shows/58949/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney identifies this four-part Marvel Animation story as an alternate MCU scenario. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source23": {
+    "label": "Your Friendly Neighborhood Spider-Man · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://thewaltdisneycompany.com/news/marvel-animation-2025-sneak-peek/",
+      "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+      "https://www.awn.com/news/marvel-drops-your-friendly-neighborhood-spider-man-season-2-trailer",
+      "https://www.youtube.com/watch?v=vRq5f75XuyU",
+      "https://www.tvmaze.com/shows/58952/your-friendly-neighborhood-spider-man",
+      "https://api.tvmaze.com/shows/58952/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney places this animated retelling outside the MCU. Its links to the films are thematic. TVmaze provides the episode guide under CC BY-SA 4.0. Only the season two premiere has a verified date."
+  },
+  "t-source24": {
+    "label": "Wonder Man · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://thewaltdisneycompany.com/news/marvel-television-wonder-man/",
+      "https://www.thewrap.com/creative-content/tv-shows/wonder-man-canceled-despite-season-2-renewal/",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/62569/wonder-man",
+      "https://api.tvmaze.com/shows/62569/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "This eight-part Marvel Spotlight series appears in the Disney+ MCU timeline. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source25": {
+    "label": "X-Men '97 · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://thewaltdisneycompany.com/news/x-men-97-executive-producer-disney-plus/",
+      "https://thewaltdisneycompany.com/news/x-men-97-marvel-debut-disney/",
+      "https://www.disneyplus.com/explore/articles/x-men-97-season-2",
+      "https://www.laughingplace.com/disney-entertainment/x-men-97-season-2-episode-titles-release-schedule/",
+      "https://www.inverse.com/entertainment/x-men-97-mcu-canon",
+      "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+      "https://www.tvmaze.com/shows/58951/x-men-97",
+      "https://api.tvmaze.com/shows/58951/episodes"
+    ],
+    "basis": "Disney identifies this as a continuation of the 1990s animated series. An MCU crossover remains unverified. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source26": {
+    "label": "VisionQuest · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://thewaltdisneycompany.com/news/marvel-television-visionquest-disney-plus/",
+      "https://thewaltdisneycompany.com/news/visionquest-finale-series-high/",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.tvmaze.com/shows/64950/visionquest",
+      "https://api.tvmaze.com/shows/64950/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Disney identifies this limited series as part of the MCU. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source27": {
+    "label": "Agents of S.H.I.E.L.D. · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+      "https://www.youtube.com/watch?v=3fF67J5qgnE",
+      "https://www.tvline.com/news/agents-of-shield-improved-without-marvel-movie-connections-2910146/",
+      "https://www.tvmaze.com/shows/31/marvels-agents-of-shield",
+      "https://api.tvmaze.com/shows/31/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series",
+      "https://itunes.apple.com/lookup?id=689571083&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=911655988&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1030602281&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1145033336&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1305301105&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1458820725&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1512011568&country=US&entity=tvEpisode&limit=200"
+    ],
+    "basis": "A confirmed film tie-in earns a place in the goal. The full series’ timeline is disputed. TVmaze provides the episode guide under CC BY-SA 4.0. Minutes come from US Apple TV tracks without ad breaks."
+  },
+  "t-source28": {
+    "label": "Agent Carter · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.disneyplus.com/en-ae/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46",
+      "https://www.thewrap.com/russo-brothers-agent-carter-edwin-jarvis-avengers-endgame-james-darcy/",
+      "https://www.tvmaze.com/shows/336/marvels-agent-carter",
+      "https://api.tvmaze.com/shows/336/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series",
+      "https://itunes.apple.com/lookup?id=941351982&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1063840981&country=US&entity=tvEpisode&limit=200"
+    ],
+    "basis": "A confirmed character crossover earns a place in the goal. The series’ timeline is disputed. TVmaze provides the episode guide under CC BY-SA 4.0. Minutes come from US Apple TV tracks without ad breaks."
+  },
+  "t-source29": {
+    "label": "Inhumans · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.imax.com/movie/marvels-inhumans",
+      "https://www.imax.com/pr/disneyabc-imax-and-marvel-television-form-innovative-production",
+      "https://www.tvmaze.com/shows/22928/marvels-inhumans",
+      "https://api.tvmaze.com/shows/22928/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series",
+      "https://itunes.apple.com/lookup?id=1273893162&country=US&entity=tvEpisode&limit=200"
+    ],
+    "basis": "A similar film character leaves the link between this ABC series and the MCU unconfirmed. TVmaze provides the episode guide under CC BY-SA 4.0. Minutes come from US Apple TV tracks without ad breaks. These are the ABC air dates for the full episodes. The IMAX edit opened earlier."
+  },
+  "t-source30": {
+    "label": "Cloak & Dagger · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.youtube.com/watch?v=Xcv3si66Eds",
+      "https://www.youtube.com/watch?v=Ife8HUEyrqs",
+      "https://www.tvmaze.com/shows/15307/marvels-cloak-dagger",
+      "https://api.tvmaze.com/shows/15307/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series",
+      "https://itunes.apple.com/lookup?id=1388082069&country=US&entity=tvEpisode&limit=200",
+      "https://itunes.apple.com/lookup?id=1455527621&country=US&entity=tvEpisode&limit=200"
+    ],
+    "basis": "A Marvel Television crossover is documented. Its place in the MCU remains disputed. TVmaze provides the episode guide under CC BY-SA 4.0. Minutes come from US Apple TV tracks without ad breaks."
+  },
+  "t-source31": {
+    "label": "Runaways · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://press.hulu.com/shows/marvels-runaways/episodes/",
+      "https://www.youtube.com/watch?v=Xcv3si66Eds",
+      "https://www.tvmaze.com/shows/20172/marvels-runaways",
+      "https://api.tvmaze.com/shows/20172/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "A Marvel Television crossover is documented. Its place in the MCU remains disputed. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source32": {
+    "label": "Helstrom · TVmaze and release sources",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.hulu.com/series/helstrom-363e6454-0b7d-433c-b29b-d4a6059504e3",
+      "https://press.hulu.com/schedule/october-2020/",
+      "https://www.tvmaze.com/shows/42012/helstrom",
+      "https://api.tvmaze.com/shows/42012/episodes",
+      "https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe#Television_series"
+    ],
+    "basis": "Hulu released this Marvel Television adaptation. Its place in the MCU remains unconfirmed. TVmaze provides the episode guide under CC BY-SA 4.0."
+  },
+  "t-source33": {
+    "label": "Marvel Zombies: Winter Soldier · NYCC announcement",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.goodmorningamerica.com/news/story/zodiac-marvel-zombies-marvel-studios-showed-nycc-2026-137129744",
+      "https://thewaltdisneycompany.com/news/marvel-zombies-disney-plus/",
+      "https://www.thewrap.com/creative-content/tv-shows/marvel-zombies-zodiac-announcements-nycc/"
+    ],
+    "basis": "Marvel announced this two-part animated event for Halloween 2027. Exact dates are pending. The two parts are grouped under the event title, pending formal episode numbering."
+  },
+  "t-source34": {
+    "label": "Marvel Zombies: Fist of Khonshu · NYCC announcement",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.goodmorningamerica.com/news/story/zodiac-marvel-zombies-marvel-studios-showed-nycc-2026-137129744",
+      "https://thewaltdisneycompany.com/news/marvel-zombies-disney-plus/",
+      "https://www.thewrap.com/creative-content/tv-shows/marvel-zombies-zodiac-announcements-nycc/"
+    ],
+    "basis": "Marvel announced this two-part animated event for Halloween 2028. Exact dates are pending. The two parts are grouped under the event title, pending formal episode numbering."
+  },
+  "t-source35": {
+    "label": "Marvel Zombies: The Last Guardian · NYCC announcement",
+    "date": "2026-12-20",
+    "urls": [
+      "https://www.goodmorningamerica.com/news/story/zodiac-marvel-zombies-marvel-studios-showed-nycc-2026-137129744",
+      "https://thewaltdisneycompany.com/news/marvel-zombies-disney-plus/",
+      "https://www.thewrap.com/creative-content/tv-shows/marvel-zombies-zodiac-announcements-nycc/"
+    ],
+    "basis": "Marvel announced this two-part animated event for Halloween 2029. Exact dates are pending. The two parts are grouped under the event title, pending formal episode numbering."
+  }
+}

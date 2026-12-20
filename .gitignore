@@ -1,0 +1,15 @@
+node_modules
+dist
+CROSSCUT.html
+test-results
+playwright-report
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.zip
+.DS_Store
+/crosscut-*.json
+/backups/

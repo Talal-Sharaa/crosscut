@@ -1,0 +1,261 @@
+{
+  "s-first": {
+    "date": "2026-12-20",
+    "label": "Original One-Shots",
+    "basis": "Disney identifies the five shorts. The original US disc and digital dates come from the release tables. Running times follow the Disney+ editions. Story placement follows the compiled Disney+ timeline.",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_One",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_Two",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+      "https://www.disneyplus.com/en-ae/browse/entity-cad91b86-ab50-4fce-882f-ae71c86c2938",
+      "https://www.disneyplus.com/en-dz/browse/entity-b45838e2-aa7a-4985-923d-9fe949e40ece",
+      "https://www.disneyplus.com/en-cc/browse/entity-2cd46937-17fe-4ada-8de4-0972f2763f1c",
+      "https://www.disneyplus.com/browse/entity-5e7f5aa1-b3ea-4cd3-983f-c5cda970fb0a",
+      "https://www.disneyplus.com/en-sh/browse/entity-14988369-345c-4984-9c16-59428bd70609"
+    ]
+  },
+  "s-team": {
+    "date": "2026-12-20",
+    "label": "Team Thor trilogy",
+    "basis": "Disney lists all three mockumentaries as One-Shots. Release dates follow the first public digital editions, which can be later than the displayed production years.",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://en.wikipedia.org/wiki/Team_Thor",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_Three",
+      "https://www.disneyplus.com/browse/entity-abc1bb00-77b3-40e0-b1e6-dad2739f2236",
+      "https://www.disneyplus.com/en-at/browse/entity-6d346cdb-d46c-43af-b6c2-eb47c56b1426",
+      "https://www.disneyplus.com/en-as/browse/entity-4750ff79-de75-4660-9bee-e610ed6bcb56"
+    ]
+  },
+  "s-todo": {
+    "date": "2026-12-20",
+    "label": "Far From Home home release",
+    "basis": "Sony’s MCU feature includes a separately titled short on home video. The digital release predates the disc. A disc review times the short at 202 seconds.",
+    "urls": [
+      "https://www.sonypictures.com/movies/spidermanfarfromhome",
+      "https://www.laughingplace.com/w/news/2019/09/03/spider-man-far-from-home-digital-blu-ray-and-dvd-releases-announced/",
+      "https://www.superherohype.com/movies/468269-spider-man-far-from-home-4k-blu-ray-review",
+      "https://www.marvelmarathon.org/titles/peters-to-do-list/"
+    ]
+  },
+  "s-special": {
+    "date": "2026-12-20",
+    "label": "Special Presentations",
+    "basis": "Disney identifies three original narrative specials. US launch dates and Disney+ durations take priority over guide runtimes. The two 2022 releases fall in Phase Four and the 2026 release in Phase Six.",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "https://press.disneyplus.com/news/trick-or-stream-disney-bundle-is-the-ultimate-home-of-halloween-with-huluween-and-hallowstream",
+      "https://press.disneyplus.com/news/disney-plus-unwraps-trailer-for-the-guardians-of-the-galaxy-holiday-special-marvel-studios-special-presentation",
+      "https://thewaltdisneycompany.com/news/the-punisher-one-last-kill/",
+      "https://www.disneyplus.com/en-ai/browse/entity-ad2fd4e8-062b-45b9-b2c5-8b8779873e48",
+      "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112",
+      "https://www.disneyplus.com/browse/entity-c5b69f75-f159-4749-873d-9a1d1a4eb878",
+      "https://en.wikipedia.org/wiki/Marvel_Studios_Special_Presentations",
+      "https://api.tvmaze.com/shows/64044/episodes?specials=1",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline"
+    ]
+  },
+  "s-whih": {
+    "date": "2026-12-20",
+    "label": "WHIH Newsfront",
+    "basis": "Marvel and Google released fictional news reports tied to two films. The two five-part campaigns use TVmaze numbering and US dates. The campaign table supplies seconds.",
+    "urls": [
+      "https://web.archive.org/web/20160214191926/http://marvel.com/news/movies/24956/marvel_google_take_you_deeper_into_the_world_of_ant-man",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+      "https://en.wikipedia.org/wiki/WHIH_Newsfront",
+      "https://api.tvmaze.com/shows/14254/episodes?specials=1",
+      "https://en.myshows.me/view/episode/15719096/"
+    ]
+  },
+  "s-sling": {
+    "date": "2026-12-20",
+    "label": "ABC digital series",
+    "basis": "ABC Studios and Marvel Television released all six chapters together. TVmaze provides the episode order and runtimes. The series shares the classification of its parent show.",
+    "urls": [
+      "https://www.wnypapers.com/news/article/current/2016/12/13/126973/marvel-television-abc-studios-launch-marvels-agents-of-s.h.i.e.l.d.-slingshot",
+      "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.:_Slingshot",
+      "https://api.tvmaze.com/shows/23460/episodes?specials=1"
+    ]
+  },
+  "s-bugle": {
+    "date": "2026-12-20",
+    "label": "The Daily Bugle",
+    "basis": "Sony’s in-world reports span two MCU campaigns and a separate Sony story. TVmaze and TheTVDB split the 29 videos into four seasons. The campaign table supplies seconds. The earlier US digital premiere takes precedence over later uploads.",
+    "urls": [
+      "https://shortyawards.com/14th/thedailybugleofficial-tiktok",
+      "https://www.sonypictures.com/movies/spidermannowayhome",
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+      "https://en.wikipedia.org/wiki/The_Daily_Bugle_(web_series)",
+      "https://api.tvmaze.com/shows/86539/episodes?specials=1",
+      "https://thetvdb.com/series/the-daily-bugle/seasons/official/1",
+      "https://thetvdb.com/series/the-daily-bugle/seasons/official/2",
+      "https://thetvdb.com/series/the-daily-bugle/seasons/official/3",
+      "https://thetvdb.com/series/the-daily-bugle/seasons/official/4",
+      "https://www.broadwayworld.com/bwwtv/article/SPIDER-MAN-NO-WAY-HOME-Sets-Digital-Blu-Ray-DVD-Release-20220223",
+      "https://www.slashfilm.com/797658/spider-man-no-way-home-to-get-early-digital-release-on-tuesday/"
+    ]
+  },
+  "s-vision": {
+    "date": "2026-12-20",
+    "label": "Interactive What If…?",
+    "basis": "Disney and ILM describe this Apple Vision Pro exclusive as an hour-long interactive story connected to the animated series. It requires interaction and specialized hardware.",
+    "urls": [
+      "https://press.disneyplus.com/news/disney-plus-marvel-studios-ilm-immersive-announce-first-ever-interactive-story-free-for-limited-time",
+      "https://thewaltdisneycompany.com/news/marvel-ilm-apple-vision-pro-immersive-what-if/"
+    ]
+  },
+  "s-legends": {
+    "date": "2026-12-20",
+    "label": "Legends recap guide",
+    "basis": "Disney+ carries the original recaps. Marvel Entertainment continued the series on YouTube. TheTVDB supplies the 26, 21 and 2 episode grouping and runtimes. Marvel’s upload dates take priority.",
+    "urls": [
+      "https://www.disneyplus.com/en-as/browse/entity-713627b6-6ddc-4e21-b789-4ac9c7fe6e0b",
+      "https://www.youtube.com/watch?v=GGZX4Wfbpvw",
+      "https://www.youtube.com/watch?v=3rEo4MmMA-k",
+      "https://www.youtube.com/watch?v=fSM3jGFWF8Q",
+      "https://en.wikipedia.org/wiki/Marvel_Studios:_Legends",
+      "https://thetvdb.com/series/marvel-studios-legends/seasons/official/1",
+      "https://thetvdb.com/series/marvel-studios-legends/seasons/official/2",
+      "https://thetvdb.com/series/marvel-studios-legends/seasons/official/3"
+    ]
+  },
+  "s-assembled": {
+    "date": "2026-12-20",
+    "label": "Assembled production diaries",
+    "basis": "Disney publishes the individual making-of specials. TVmaze groups them as two seasons by phase. The episode inventory includes the Agatha All Along documentary released on YouTube.",
+    "urls": [
+      "https://www.disneyplus.com/en-ni/browse/entity-d39445d7-dc57-4428-9252-10459394b4bd",
+      "https://press.disneyplus.com/news/next-on-disney-plus-february-2023",
+      "https://press.disneyplus.com/news/next-on-disney-plus-september-2023",
+      "https://en.wikipedia.org/wiki/Marvel_Studios:_Assembled",
+      "https://api.tvmaze.com/shows/53613/episodes?specials=1"
+    ]
+  },
+  "s-docs": {
+    "date": "2026-12-20",
+    "label": "Marvel documentary series",
+    "basis": "Disney+ identifies the documentary subjects. TVmaze supplies dates and episode names, with individual runtimes from Apple TV.",
+    "urls": [
+      "https://www.disneyplus.com/browse/entity-d8684463-19f2-456e-b931-9dce0b80d6e7",
+      "https://www.disneyplus.com/browse/entity-362be796-63ad-43bd-8efa-086a42fbb682",
+      "https://api.tvmaze.com/shows/67385/episodes?specials=1",
+      "https://api.tvmaze.com/shows/66694/episodes?specials=1",
+      "https://tv.apple.com/us/season/season-1/umc.cmc.6un5jeg9a204hkyvacdzgjs0n?showId=umc.cmc.5mts7somx5npwojx9sut0tugj",
+      "https://tv.apple.com/us/show/voices-rising-the-music-of-wakanda-forever/umc.cmc.716flx5qabwoa6k6p5ialu2jz"
+    ]
+  },
+  "s-countdown": {
+    "date": "2026-12-20",
+    "label": "Countdown video podcast",
+    "basis": "Disney’s initial guide covers five episodes. Its video shelf and Marvel’s channel confirm the fall continuation. TheTVDB counts eleven regular episodes. The US audio feed supplies dates and approximate runtimes.",
+    "urls": [
+      "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+      "https://www.disneyplus.com/en-jo/browse/page-cfb0556c-d5f9-4022-9bf3-e28af2ced14d",
+      "https://www.youtube.com/watch?v=nSWnovHSDaY",
+      "https://www.youtube.com/watch?v=zgfeAFGjPLI",
+      "https://thetvdb.com/series/countdown-to-avengers-doomsday-official-podcast/seasons/official/1",
+      "https://podcasts.apple.com/us/podcast/podcast/id6803577933/episodes",
+      "https://podcasts.apple.com/us/podcast/bonus-visionquest-with-paul-bettany-james-spader/id6803577933?i=1000801127677"
+    ]
+  },
+  "s-recaps": {
+    "date": "2026-12-20",
+    "label": "Studio retrospectives and previews",
+    "basis": "Disney’s catalog, D23 and Disney+ press materials establish these standalone production features, previews and retrospectives.",
+    "urls": [
+      "https://www.disneyplus.com/browse/entity-b6bfb7a2-db35-44e6-bfa2-788cafed80bf",
+      "https://d23.com/a-to-z/marvel-studios-assembling-universe/",
+      "https://d23.com/a-to-z/marvel-studios-expanding-the-universe/",
+      "https://www.disneyplus.com/browse/entity-9402f415-60f4-4e2d-bc5e-829be8f29ffb",
+      "https://press.disneyplus.com/news/disney-plus-debuts-marvel-studios-a-fans-guide-to-ms-marvel",
+      "https://www.disneyplus.com/browse/entity-e72d0b48-1fae-405e-8136-7345ae283db1"
+    ]
+  },
+  "s-night": {
+    "date": "2026-12-20",
+    "label": "Director by Night",
+    "basis": "The Disney+ catalog and TVmaze list this documentary separately from the fictional Halloween presentation.",
+    "urls": [
+      "https://www.disneyplus.com/en-iq/browse/entity-e32b3173-27ec-4721-bbe3-d0f2d4a88575",
+      "https://api.tvmaze.com/shows/64044/episodes?specials=1"
+    ]
+  },
+  "s-abcnews": {
+    "date": "2026-12-20",
+    "label": "ABC News reporting",
+    "basis": "ABC News and TheTVDB document this 20/20 broadcast about Black Panther. Its runtime excludes the advertising window.",
+    "urls": [
+      "https://www.detpress.com/abc/pressrelease/abc-news-studios-and-rockn-robin-productions-partner-to-explore-the-origins-and-evolution-of-a-pop-culture-superhero-to-global-phenomenon-in-20-20-presents-black-panther-in-search-o/",
+      "https://www.thetvdb.com/series/20-20/episodes/9654966"
+    ]
+  },
+  "s-cross": {
+    "date": "2026-12-20",
+    "label": "Ant-Man promotional spot",
+    "basis": "Marvel published this fictional corporate spot separately. TVmaze treats it as a WHIH special outside the ten reports.",
+    "urls": [
+      "https://www.youtube.com/watch?v=dx0hGW5wlMo",
+      "https://api.tvmaze.com/shows/14254/episodes?specials=1"
+    ]
+  },
+  "s-react": {
+    "date": "2026-12-20",
+    "label": "Free Guy promotional short",
+    "basis": "Ryan Reynolds posted the crossover as a trailer reaction. The video gives no basis for placing Free Guy in the MCU.",
+    "urls": [
+      "https://www.youtube.com/watch?v=g7q60i_Lh_E",
+      "https://www.marvelmarathon.org/titles/deadpool-and-korg-react/"
+    ]
+  },
+  "s-imax": {
+    "date": "2026-12-20",
+    "label": "Inhumans theatrical cut",
+    "basis": "IMAX identifies an 80-minute theatrical presentation before ABC aired the two regular episodes.",
+    "urls": [
+      "https://www.imax.com/movie/marvels-inhumans",
+      "https://www.imax.com/pr/disneyabc-imax-and-marvel-television-form-innovative-production"
+    ]
+  },
+  "s-bringback": {
+    "date": "2026-12-20",
+    "label": "Endgame theatrical bonus presentation",
+    "basis": "The June 2019 event appended bonus footage to the original theatrical run. Contemporary coverage reports the total running time.",
+    "urls": [
+      "https://www.broadwayworld.com/bwwtv/article/AVENGERS-ENDGAME-Returns-to-Theaters-This-Friday-20190625",
+      "https://www.cinemablend.com/news/2475813/avengers-endgame-re-release-spoilers-heres-exactly-what-was-added"
+    ]
+  },
+  "s-spidey": {
+    "date": "2026-12-20",
+    "label": "Spider-Man extended editions",
+    "basis": "US theatrical listings and Sony release announcements supply the return dates. Fandango and BBFC classifications establish the running times for the extended cuts.",
+    "urls": [
+      "https://www.fandango.com/spider-man-far-from-home-extended-cut-219935/movie-overview",
+      "https://www.youtube.com/watch?v=9LsJFHV-pxU",
+      "https://www.bbfc.co.uk/release/spider-man-no-way-home-more-fun-stuff-q29sbgvjdglvbjpwwc0xmdiymzk4",
+      "https://www.youtube.com/watch?v=czuqFS0U4is",
+      "https://www.bbfc.co.uk/release/spider-man-brand-new-brand-new-day-q29sbgvjdglvbjpwwc0xmtizodcy"
+    ]
+  },
+  "s-colour": {
+    "date": "2026-12-20",
+    "label": "Werewolf by Night in Color",
+    "basis": "Marvel Entertainment announced this color edition of its existing presentation for Disney+.",
+    "urls": [
+      "https://www.youtube.com/watch?v=kyaCzFvWbdM",
+      "https://www.disneyplus.com/en-jo/browse/entity-a86520ec-2baf-49e6-be9f-a0eb97af68f1"
+    ]
+  },
+  "s-encore": {
+    "date": "2026-12-20",
+    "label": "Endgame Encore",
+    "basis": "Disney lists the new theatrical package and runtime. Marvel’s trailer gives the US release date.",
+    "urls": [
+      "https://www.youtube.com/watch?v=L2NAh3CIdig",
+      "https://www.disneyplus.com/en-jo/browse/entity-28e07482-7213-4ce6-94ca-bd195963ca81",
+      "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+    ]
+  }
+}

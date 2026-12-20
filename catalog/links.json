@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "l001",
+    "name": "Blade",
+    "format": "film",
+    "continuity": "Blade · New Line",
+    "collections": [
+      "blade",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-blade",
+    "date": "1998-08-21",
+    "reason": "Part of New Line’s original Blade trilogy.",
+    "minutes": 120,
+    "aliases": [
+      "Blade 1998",
+      "Blade 1",
+      "Wesley Snipes"
+    ],
+    "connection": "Wesley Snipes reprises his Blade role in Deadpool & Wolverine. The trilogy supplies the character’s screen history. The precise branch of the returning character is unspecified."
+  },
+  {
+    "id": "l002",
+    "name": "Blade II",
+    "format": "film",
+    "continuity": "Blade · New Line",
+    "collections": [
+      "blade",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-blade",
+    "date": "2002-03-22",
+    "reason": "Part of New Line’s original Blade trilogy.",
+    "minutes": 117,
+    "aliases": [
+      "Blade 2",
+      "Wesley Snipes"
+    ],
+    "connection": "Wesley Snipes reprises his Blade role in Deadpool & Wolverine. The trilogy supplies the character’s screen history. The precise branch of the returning character is unspecified."
+  },
+  {
+    "id": "l003",
+    "name": "Blade: Trinity",
+    "format": "film",
+    "continuity": "Blade · New Line",
+    "collections": [
+      "blade",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-blade",
+    "date": "2004-12-08",
+    "reason": "Part of New Line’s original Blade trilogy.",
+    "minutes": 113,
+    "aliases": [
+      "Blade 3",
+      "Blade III",
+      "Wesley Snipes"
+    ],
+    "connection": "Wesley Snipes reprises his Blade role in Deadpool & Wolverine. The trilogy supplies the character’s screen history. The precise branch of the returning character is unspecified."
+  },
+  {
+    "id": "l010",
+    "name": "X-Men",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x-men",
+    "date": "2000-07-14",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 104,
+    "aliases": [
+      "X Men",
+      "Xmen",
+      "X-Men 1",
+      "X-Men 2000"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l011",
+    "name": "X2",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x2",
+    "date": "2003-05-02",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 133,
+    "aliases": [
+      "X2: X-Men United",
+      "X-Men 2",
+      "X2 X Men United"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l012",
+    "name": "X-Men: The Last Stand",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x-men-the-last-stand",
+    "date": "2006-05-26",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 103,
+    "aliases": [
+      "X-Men 3",
+      "X3",
+      "X Men The Last Stand"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l013",
+    "name": "X-Men Origins: Wolverine",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x-men-origins-wolverine",
+    "date": "2009-05-01",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 107,
+    "aliases": [
+      "Wolverine 1",
+      "X Men Origins"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l014",
+    "name": "X-Men: First Class",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x-men-first-class",
+    "date": "2011-06-03",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 131,
+    "aliases": [
+      "X Men First Class"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l015",
+    "name": "The Wolverine",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-the-wolverine",
+    "date": "2013-07-26",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 126,
+    "aliases": [
+      "Wolverine 2"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l016",
+    "name": "X-Men: Days of Future Past",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x-men-days-of-future-past",
+    "date": "2014-05-23",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 131,
+    "aliases": [
+      "DOFP",
+      "X Men Days of Future Past"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l017",
+    "name": "Deadpool",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-deadpool",
+    "date": "2016-02-12",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 108,
+    "aliases": [
+      "Deadpool 1",
+      "Wade Wilson"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l018",
+    "name": "X-Men: Apocalypse",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-x-men-apocalypse",
+    "date": "2016-05-27",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 143,
+    "aliases": [
+      "X Men Apocalypse"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l019",
+    "name": "Logan",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-logan",
+    "date": "2017-03-03",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 137,
+    "aliases": [
+      "Wolverine 3",
+      "X-23"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l020",
+    "name": "Deadpool 2",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-deadpool-2",
+    "date": "2018-05-18",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 119,
+    "aliases": [
+      "DP2",
+      "Wade Wilson"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l021",
+    "name": "Dark Phoenix",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-dark-phoenix",
+    "date": "2019-06-07",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 113,
+    "aliases": [
+      "X-Men: Dark Phoenix",
+      "X Men Dark Phoenix"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l022",
+    "name": "The New Mutants",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-the-new-mutants",
+    "date": "2020-08-28",
+    "reason": "Part of the Fox X-Men film family, including its parallel timelines.",
+    "minutes": 94,
+    "aliases": [
+      "X-Men: The New Mutants"
+    ],
+    "connection": "Deadpool & Wolverine continues Wade’s film series and builds on events in Logan. Avengers: Doomsday also revisits the original X-Men. Grouping the films does not merge their different timelines."
+  },
+  {
+    "id": "l023",
+    "name": "No Good Deed",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "mutants",
+      "shorts",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-deed",
+    "date": "2017-03-03",
+    "reason": "A standalone Deadpool short released theatrically with Logan.",
+    "minutes": 4,
+    "aliases": [
+      "Deadpool: No Good Deed",
+      "Deadpool 2 teaser"
+    ],
+    "connection": "Ryan Reynolds reprises Wade Wilson in this companion piece ahead of Deadpool 2. The theatrical and online versions share one record."
+  },
+  {
+    "id": "l030",
+    "name": "Spider-Man",
+    "format": "film",
+    "continuity": "Spider-Man · Sam Raimi",
+    "collections": [
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-raimi",
+    "date": "2002-05-03",
+    "reason": "Part of Sam Raimi’s Spider-Man series.",
+    "minutes": 121,
+    "aliases": [
+      "Spider-Man 1",
+      "Spider-Man 2002",
+      "Spiderman",
+      "Sam Raimi",
+      "Tobey Maguire"
+    ],
+    "connection": "Spider-Man: No Way Home brings Tobey Maguire back as this version of Peter Parker, alongside characters and events from his earlier films."
+  },
+  {
+    "id": "l031",
+    "name": "Spider-Man 2",
+    "format": "film",
+    "continuity": "Spider-Man · Sam Raimi",
+    "collections": [
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-raimi",
+    "date": "2004-06-30",
+    "reason": "Part of Sam Raimi’s Spider-Man series.",
+    "minutes": 128,
+    "aliases": [
+      "Spiderman 2",
+      "Sam Raimi",
+      "Tobey Maguire"
+    ],
+    "connection": "Spider-Man: No Way Home brings Tobey Maguire back as this version of Peter Parker, alongside characters and events from his earlier films."
+  },
+  {
+    "id": "l032",
+    "name": "Spider-Man 3",
+    "format": "film",
+    "continuity": "Spider-Man · Sam Raimi",
+    "collections": [
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-raimi",
+    "date": "2007-05-04",
+    "reason": "Part of Sam Raimi’s Spider-Man series.",
+    "minutes": 139,
+    "aliases": [
+      "Spiderman 3",
+      "Sam Raimi",
+      "Tobey Maguire"
+    ],
+    "connection": "Spider-Man: No Way Home brings Tobey Maguire back as this version of Peter Parker, alongside characters and events from his earlier films."
+  },
+  {
+    "id": "l033",
+    "name": "The Amazing Spider-Man",
+    "format": "film",
+    "continuity": "Spider-Man · Marc Webb",
+    "collections": [
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-webb",
+    "date": "2012-07-03",
+    "reason": "Part of Marc Webb’s Spider-Man series.",
+    "minutes": 136,
+    "aliases": [
+      "TASM",
+      "TASM 1",
+      "Amazing Spiderman",
+      "Marc Webb",
+      "Andrew Garfield"
+    ],
+    "connection": "Spider-Man: No Way Home brings Andrew Garfield back as this version of Peter Parker, alongside characters and events from his earlier films."
+  },
+  {
+    "id": "l034",
+    "name": "The Amazing Spider-Man 2",
+    "format": "film",
+    "continuity": "Spider-Man · Marc Webb",
+    "collections": [
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-webb",
+    "date": "2014-05-02",
+    "reason": "Part of Marc Webb’s Spider-Man series.",
+    "minutes": 142,
+    "aliases": [
+      "TASM 2",
+      "TASM2",
+      "Amazing Spiderman 2",
+      "The Rise of Electro",
+      "Marc Webb",
+      "Andrew Garfield"
+    ],
+    "connection": "Spider-Man: No Way Home brings Andrew Garfield back as this version of Peter Parker, alongside characters and events from his earlier films."
+  },
+  {
+    "id": "l040",
+    "name": "Daredevil",
+    "format": "film",
+    "continuity": "Daredevil · Fox",
+    "collections": [
+      "daredevil",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-elektra",
+    "date": "2003-02-14",
+    "reason": "The 2003 film and its 2005 spin-off form a separate Fox series.",
+    "minutes": 103,
+    "aliases": [
+      "Daredevil 2003",
+      "Ben Affleck"
+    ],
+    "connection": "Jennifer Garner’s Elektra, introduced in Daredevil and given her own spin-off, returns in Deadpool & Wolverine. The precise branch remains open."
+  },
+  {
+    "id": "l041",
+    "name": "Elektra",
+    "format": "film",
+    "continuity": "Daredevil · Fox",
+    "collections": [
+      "daredevil",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-elektra",
+    "date": "2005-01-14",
+    "reason": "The 2003 film and its 2005 spin-off form a separate Fox series.",
+    "minutes": 97,
+    "aliases": [
+      "Elektra 2005",
+      "Jennifer Garner"
+    ],
+    "connection": "Jennifer Garner’s Elektra, introduced in Daredevil and given her own spin-off, returns in Deadpool & Wolverine. The precise branch remains open."
+  },
+  {
+    "id": "l042",
+    "name": "Fantastic Four",
+    "format": "film",
+    "continuity": "Fantastic Four · Tim Story",
+    "collections": [
+      "fantastic",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-four",
+    "date": "2005-07-08",
+    "reason": "One of Tim Story’s two Fantastic Four films.",
+    "minutes": 106,
+    "aliases": [
+      "Fantastic Four 2005",
+      "Fantastic 4",
+      "FF 2005"
+    ],
+    "connection": "Deadpool & Wolverine brings back Chris Evans as Johnny Storm from this film series. That role is distinct from his Steve Rogers. The precise branch remains open."
+  },
+  {
+    "id": "l043",
+    "name": "Fantastic Four: Rise of the Silver Surfer",
+    "format": "film",
+    "continuity": "Fantastic Four · Tim Story",
+    "collections": [
+      "fantastic",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "l-four",
+    "date": "2007-06-15",
+    "reason": "One of Tim Story’s two Fantastic Four films.",
+    "minutes": 92,
+    "aliases": [
+      "Fantastic Four 2",
+      "Fantastic 4 2",
+      "FF 2007"
+    ],
+    "connection": "Deadpool & Wolverine brings back Chris Evans as Johnny Storm from this film series. That role is distinct from his Steve Rogers. The precise branch remains open."
+  },
+  {
+    "id": "l044",
+    "name": "Fantastic Four",
+    "format": "film",
+    "continuity": "Fantastic Four · Josh Trank",
+    "collections": [
+      "fantastic",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "l-reboot",
+    "date": "2015-08-07",
+    "reason": "Separate 2015 reboot. No direct story bridge was verified.",
+    "minutes": 100,
+    "aliases": [
+      "Fant4stic",
+      "Fantastic Four 2015",
+      "Fantastic 4 2015",
+      "Josh Trank"
+    ],
+    "connection": "The Johnny Storm role reprised in Deadpool & Wolverine belongs to the earlier Fox films. Studio retrospectives alone do not establish a crossover."
+  },
+  {
+    "id": "l050",
+    "name": "Venom",
+    "format": "film",
+    "continuity": "Venom · Sony",
+    "collections": [
+      "sony",
+      "spider"
+    ],
+    "scope": "linked",
+    "source": "l-venom",
+    "date": "2018-10-05",
+    "reason": "Part of Sony’s live-action Venom trilogy.",
+    "minutes": 112,
+    "aliases": [
+      "Venom 1",
+      "Eddie Brock",
+      "Tom Hardy"
+    ],
+    "connection": "Eddie Brock and Venom cross over in the credits of Let There Be Carnage and Spider-Man: No Way Home. The Last Dance follows the same pair."
+  },
+  {
+    "id": "l051",
+    "name": "Venom: Let There Be Carnage",
+    "format": "film",
+    "continuity": "Venom · Sony",
+    "collections": [
+      "sony",
+      "spider"
+    ],
+    "scope": "linked",
+    "source": "l-venom",
+    "date": "2021-10-01",
+    "reason": "Part of Sony’s live-action Venom trilogy.",
+    "minutes": 97,
+    "aliases": [
+      "Venom 2",
+      "LTBC",
+      "Tom Hardy"
+    ],
+    "connection": "Eddie Brock and Venom cross over in the credits of Let There Be Carnage and Spider-Man: No Way Home. The Last Dance follows the same pair."
+  },
+  {
+    "id": "l052",
+    "name": "Venom: The Last Dance",
+    "format": "film",
+    "continuity": "Venom · Sony",
+    "collections": [
+      "sony",
+      "spider"
+    ],
+    "scope": "linked",
+    "source": "l-venom",
+    "date": "2024-10-25",
+    "reason": "Part of Sony’s live-action Venom trilogy.",
+    "minutes": 110,
+    "aliases": [
+      "Venom 3",
+      "Tom Hardy"
+    ],
+    "connection": "Eddie Brock and Venom cross over in the credits of Let There Be Carnage and Spider-Man: No Way Home. The Last Dance follows the same pair."
+  },
+  {
+    "id": "l053",
+    "name": "Morbius",
+    "format": "film",
+    "continuity": "Venom · Sony",
+    "collections": [
+      "sony",
+      "spider"
+    ],
+    "scope": "linked",
+    "source": "l-morbius",
+    "date": "2022-04-01",
+    "reason": "The director identifies a direct crossover and a shared setting with the Venom films.",
+    "minutes": 104,
+    "connection": "Daniel Espinosa identifies Adrian Toomes as the Vulture from Spider-Man: Homecoming and attributes the move between worlds to the events of No Way Home."
+  },
+  {
+    "id": "l054",
+    "name": "Madame Web",
+    "format": "film",
+    "continuity": "Madame Web · Sony",
+    "collections": [
+      "sony",
+      "spider"
+    ],
+    "scope": "optional",
+    "source": "l-web",
+    "date": "2024-02-14",
+    "reason": "Sony presents a standalone origin. Its precise relationship to other films remains open.",
+    "minutes": 116,
+    "connection": "A familiar family name does not establish which version of Peter Parker this story precedes."
+  },
+  {
+    "id": "l055",
+    "name": "Kraven the Hunter",
+    "format": "film",
+    "continuity": "Kraven · Sony",
+    "collections": [
+      "sony",
+      "spider"
+    ],
+    "scope": "optional",
+    "source": "l-kraven",
+    "date": "2024-12-13",
+    "reason": "Sony’s standalone spin-off has no verified direct story bridge.",
+    "minutes": 127,
+    "connection": "Membership in Sony’s film slate alone does not establish a shared storyline with the Venom trilogy."
+  },
+  {
+    "id": "l060",
+    "name": "Spider-Man: Into the Spider-Verse",
+    "format": "film",
+    "continuity": "Spider-Verse",
+    "collections": [
+      "spiderverse",
+      "animation",
+      "sony",
+      "spider"
+    ],
+    "scope": "optional",
+    "source": "l-verse",
+    "date": "2018-12-14",
+    "reason": "Part of Sony’s animated Spider-Verse. Its direct MCU connection is disputed.",
+    "minutes": 117,
+    "aliases": [
+      "ITSV",
+      "Spider-Verse 1",
+      "Miles Morales"
+    ],
+    "connection": "Across the Spider-Verse refers to Doctor Strange and features a live-action Prowler. Director Kemp Powers described the MCU reference as a nod. The identity of this visitor remains unsettled."
+  },
+  {
+    "id": "l061",
+    "name": "Spider-Man: Across the Spider-Verse",
+    "format": "film",
+    "continuity": "Spider-Verse",
+    "collections": [
+      "spiderverse",
+      "animation",
+      "sony",
+      "spider"
+    ],
+    "scope": "optional",
+    "source": "l-verse",
+    "date": "2023-06-02",
+    "reason": "Part of Sony’s animated Spider-Verse. Its direct MCU connection is disputed.",
+    "minutes": 140,
+    "aliases": [
+      "ATSV",
+      "Spider-Verse 2",
+      "Miles Morales"
+    ],
+    "connection": "Across the Spider-Verse refers to Doctor Strange and features a live-action Prowler. Director Kemp Powers described the MCU reference as a nod. The identity of this visitor remains unsettled."
+  },
+  {
+    "id": "l062",
+    "name": "Spider-Man: Beyond the Spider-Verse",
+    "format": "film",
+    "continuity": "Spider-Verse",
+    "collections": [
+      "spiderverse",
+      "animation",
+      "sony",
+      "spider"
+    ],
+    "scope": "optional",
+    "source": "l-verse",
+    "date": "2027-06-18",
+    "reason": "Part of Sony’s animated Spider-Verse. Its direct MCU connection is disputed.",
+    "aliases": [
+      "BTSV",
+      "Spider-Verse 3",
+      "Miles Morales"
+    ],
+    "connection": "Across the Spider-Verse refers to Doctor Strange and features a live-action Prowler. Director Kemp Powers described the MCU reference as a nod. The identity of this visitor remains unsettled."
+  },
+  {
+    "id": "l063",
+    "name": "Spider-Ham: Caught in a Ham",
+    "format": "short",
+    "continuity": "Spider-Verse",
+    "collections": [
+      "spiderverse",
+      "animation",
+      "sony",
+      "spider",
+      "shorts"
+    ],
+    "scope": "optional",
+    "source": "l-ham",
+    "date": "2019-02-26",
+    "reason": "Part of Sony’s animated Spider-Verse. Its direct MCU connection is disputed.",
+    "minutes": 4,
+    "aliases": [
+      "Peter Porker"
+    ],
+    "connection": "Across the Spider-Verse refers to Doctor Strange and features a live-action Prowler. Director Kemp Powers described the MCU reference as a nod. The identity of this visitor remains unsettled."
+  },
+  {
+    "id": "l064",
+    "name": "The Spider Within: A Spider-Verse Story",
+    "format": "short",
+    "continuity": "Spider-Verse",
+    "collections": [
+      "spiderverse",
+      "animation",
+      "sony",
+      "spider",
+      "shorts"
+    ],
+    "scope": "optional",
+    "source": "l-within",
+    "date": "2024-03-27",
+    "reason": "Part of Sony’s animated Spider-Verse. Its direct MCU connection is disputed.",
+    "minutes": 7,
+    "aliases": [
+      "Miles Morales"
+    ],
+    "connection": "Across the Spider-Verse refers to Doctor Strange and features a live-action Prowler. Director Kemp Powers described the MCU reference as a nod. The identity of this visitor remains unsettled."
+  },
+  {
+    "id": "l070",
+    "name": "Daredevil: Director’s Cut",
+    "format": "film",
+    "continuity": "Daredevil · Fox",
+    "collections": [
+      "extras",
+      "daredevil",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-70",
+    "date": "2004-11-30",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 133,
+    "aliases": [
+      "Daredevil"
+    ]
+  },
+  {
+    "id": "l071",
+    "name": "Blade: Trinity — Unrated",
+    "format": "film",
+    "continuity": "Blade · New Line",
+    "collections": [
+      "extras",
+      "blade",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-71",
+    "date": "2005-04-26",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 123,
+    "aliases": [
+      "Blade: Trinity"
+    ]
+  },
+  {
+    "id": "l072",
+    "name": "Elektra: Director’s Cut",
+    "format": "film",
+    "continuity": "Daredevil · Fox",
+    "collections": [
+      "extras",
+      "daredevil",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-72",
+    "date": "2005-10-18",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 100,
+    "aliases": [
+      "Elektra"
+    ]
+  },
+  {
+    "id": "l073",
+    "name": "Spider-Man 2.1: Extended Cut",
+    "format": "film",
+    "continuity": "Spider-Man · Sam Raimi",
+    "collections": [
+      "extras",
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-73",
+    "date": "2007-04-17",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 136,
+    "aliases": [
+      "Spider-Man 2"
+    ]
+  },
+  {
+    "id": "l074",
+    "name": "Fantastic Four: Extended Edition",
+    "format": "film",
+    "continuity": "Fantastic Four · Tim Story",
+    "collections": [
+      "extras",
+      "fantastic",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-74",
+    "date": "2007-06-05",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 125,
+    "aliases": [
+      "Fantastic Four"
+    ]
+  },
+  {
+    "id": "l075",
+    "name": "The Wolverine: Unleashed Extended Edition",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-75",
+    "date": "2013-11-19",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 138,
+    "aliases": [
+      "The Wolverine"
+    ]
+  },
+  {
+    "id": "l076",
+    "name": "X-Men: Days of Future Past — The Rogue Cut",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-76",
+    "date": "2015-07-14",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 148,
+    "aliases": [
+      "X-Men: Days of Future Past"
+    ]
+  },
+  {
+    "id": "l077",
+    "name": "Logan Noir",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-77",
+    "date": "2017-05-16",
+    "reason": "A black-and-white presentation of Logan.",
+    "minutes": 137,
+    "aliases": [
+      "Logan"
+    ]
+  },
+  {
+    "id": "l078",
+    "name": "Spider-Man 3: Editor’s Cut",
+    "format": "film",
+    "continuity": "Spider-Man · Sam Raimi",
+    "collections": [
+      "extras",
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-78",
+    "date": "2017-06-13",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 137,
+    "aliases": [
+      "Spider-Man 3"
+    ]
+  },
+  {
+    "id": "l079",
+    "name": "Deadpool 2: Super Duper Cut",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-79",
+    "date": "2018-08-07",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 133,
+    "aliases": [
+      "Deadpool 2"
+    ]
+  },
+  {
+    "id": "l080",
+    "name": "Once Upon a Deadpool",
+    "format": "film",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "legacy"
+    ],
+    "scope": "extras",
+    "source": "l-cut-80",
+    "date": "2018-12-12",
+    "reason": "The PG-13 reworking of Deadpool 2 with new framing scenes.",
+    "minutes": 118,
+    "aliases": [
+      "Deadpool 2"
+    ]
+  },
+  {
+    "id": "l081",
+    "name": "Spider-Man: Into the Spider-Verse — Alternate Universe Mode",
+    "format": "film",
+    "continuity": "Spider-Verse",
+    "collections": [
+      "extras",
+      "spiderverse",
+      "animation",
+      "sony",
+      "spider"
+    ],
+    "scope": "extras",
+    "source": "l-cut-81",
+    "date": "2019-02-26",
+    "reason": "A different edit of a film already listed separately.",
+    "minutes": 143,
+    "aliases": [
+      "Spider-Man: Into the Spider-Verse"
+    ]
+  },
+  {
+    "id": "l090",
+    "name": "X-Men: The Mutant Watch",
+    "format": "special",
+    "continuity": "Behind the scenes",
+    "collections": [
+      "extras",
+      "mutants",
+      "specials"
+    ],
+    "scope": "extras",
+    "source": "l-mutantwatch",
+    "date": "2000-07-11",
+    "reason": "A making-of special from HBO First Look with fictional framing scenes.",
+    "minutes": 22,
+    "aliases": [
+      "HBO First Look"
+    ]
+  },
+  {
+    "id": "l091",
+    "name": "Trask Industries: Your Future",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-91",
+    "date": "2013-07-30",
+    "reason": "A promotional piece for X-Men: Days of Future Past.",
+    "aliases": [
+      "X-Men: Days of Future Past"
+    ]
+  },
+  {
+    "id": "l092",
+    "name": "The Bent Bullet: JFK and the Mutant Conspiracy",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-92",
+    "date": "2013-11-25",
+    "reason": "A promotional piece for X-Men: Days of Future Past.",
+    "aliases": [
+      "X-Men: Days of Future Past"
+    ]
+  },
+  {
+    "id": "l093",
+    "name": "In the Footsteps of... En Sabah Nur",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-93",
+    "date": "2016-04-18",
+    "reason": "A promotional piece for X-Men: Apocalypse.",
+    "aliases": [
+      "X-Men: Apocalypse"
+    ]
+  },
+  {
+    "id": "l094",
+    "name": "Xavier’s School for Gifted Youngsters TV Commercial",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-94",
+    "date": "2016-05-19",
+    "reason": "A promotional piece for X-Men: Apocalypse.",
+    "aliases": [
+      "X-Men: Apocalypse"
+    ]
+  },
+  {
+    "id": "l095",
+    "name": "Fables of the Flush & Fabulous",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-95",
+    "date": "2016-05-25",
+    "reason": "A promotional piece for X-Men: Apocalypse.",
+    "aliases": [
+      "X-Men: Apocalypse"
+    ]
+  },
+  {
+    "id": "l096",
+    "name": "Xavier’s School for Gifted Youngsters — Voicemail Messages",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-96",
+    "date": "2016-05-27",
+    "reason": "A promotional piece for X-Men: Apocalypse.",
+    "aliases": [
+      "X-Men: Apocalypse"
+    ]
+  },
+  {
+    "id": "l097",
+    "name": "Sunseeker",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-97",
+    "date": "2017-02-09",
+    "reason": "A promotional piece for Logan.",
+    "aliases": [
+      "Logan"
+    ]
+  },
+  {
+    "id": "l098",
+    "name": "Laura.mov",
+    "format": "short",
+    "continuity": "Fox X-Men",
+    "collections": [
+      "extras",
+      "mutants",
+      "shorts"
+    ],
+    "scope": "extras",
+    "source": "l-fox-web-98",
+    "date": "2017-02-15",
+    "reason": "A promotional piece for Logan.",
+    "aliases": [
+      "Logan"
+    ]
+  }
+]

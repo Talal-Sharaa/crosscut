@@ -1,0 +1,888 @@
+[
+  {
+    "id": "f001",
+    "name": "Iron Man",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase1",
+    "date": "2008-05-02",
+    "minutes": 126,
+    "phase": 1,
+    "story": 500,
+    "aliases": [
+      "Iron Man 1",
+      "IM1"
+    ],
+    "reason": "Marvel Studios opened the MCU with this Phase One feature."
+  },
+  {
+    "id": "f002",
+    "name": "The Incredible Hulk",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-hulk",
+    "date": "2008-06-13",
+    "minutes": 112,
+    "phase": 1,
+    "story": 700,
+    "aliases": [
+      "Hulk 2008",
+      "TIH"
+    ],
+    "reason": "Disney lists the 2008 film as the second Phase One feature. Universal handled its theatrical release.",
+    "connection": "The closing meeting between Tony Stark and General Ross connects Iron Man to this film. The Consultant revisits that encounter."
+  },
+  {
+    "id": "f003",
+    "name": "Iron Man 2",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase1",
+    "date": "2010-05-07",
+    "minutes": 125,
+    "phase": 1,
+    "story": 600,
+    "aliases": [
+      "Iron Man II",
+      "IM2"
+    ],
+    "reason": "Tony Stark’s second film belongs to Phase One."
+  },
+  {
+    "id": "f004",
+    "name": "Thor",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase1",
+    "date": "2011-05-06",
+    "minutes": 114,
+    "phase": 1,
+    "story": 900,
+    "aliases": [
+      "Thor 1"
+    ],
+    "reason": "The first Asgard feature appears in Disney’s Phase One lineup."
+  },
+  {
+    "id": "f005",
+    "name": "Captain America: The First Avenger",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase1",
+    "date": "2011-07-22",
+    "minutes": 124,
+    "phase": 1,
+    "story": 200,
+    "aliases": [
+      "Captain America 1",
+      "Cap 1",
+      "TFA"
+    ],
+    "reason": "Steve Rogers’ first solo feature belongs to Phase One."
+  },
+  {
+    "id": "f006",
+    "name": "The Avengers",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase1",
+    "date": "2012-05-04",
+    "minutes": 143,
+    "phase": 1,
+    "story": 1100,
+    "aliases": [
+      "Marvel’s The Avengers",
+      "Avengers Assemble",
+      "Avengers 1"
+    ],
+    "reason": "The first Avengers feature closes Phase One.",
+    "connection": "Nick Fury assembles the heroes introduced in Iron Man, The Incredible Hulk, Thor and Captain America. The events in New York also set up Item 47."
+  },
+  {
+    "id": "f007",
+    "name": "Iron Man 3",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase2",
+    "date": "2013-05-03",
+    "minutes": 130,
+    "phase": 2,
+    "story": 1400,
+    "aliases": [
+      "Iron Man Three",
+      "Iron Man III",
+      "IM3"
+    ],
+    "reason": "The third Iron Man feature opens Disney’s Phase Two lineup."
+  },
+  {
+    "id": "f008",
+    "name": "Thor: The Dark World",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase2",
+    "date": "2013-11-08",
+    "minutes": 112,
+    "phase": 2,
+    "story": 1300,
+    "aliases": [
+      "Thor 2",
+      "TDW"
+    ],
+    "reason": "The second Thor film belongs to Phase Two."
+  },
+  {
+    "id": "f009",
+    "name": "Captain America: The Winter Soldier",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase2",
+    "date": "2014-04-04",
+    "minutes": 136,
+    "phase": 2,
+    "story": 1600,
+    "aliases": [
+      "Captain America 2",
+      "Cap 2",
+      "TWS"
+    ],
+    "reason": "The second Captain America film belongs to Phase Two."
+  },
+  {
+    "id": "f010",
+    "name": "Guardians of the Galaxy",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase2",
+    "date": "2014-08-01",
+    "minutes": 121,
+    "phase": 2,
+    "story": 1700,
+    "aliases": [
+      "Guardians of the Galaxy Vol. 1",
+      "GOTG",
+      "GOTG 1"
+    ],
+    "reason": "The Guardians’ first feature appears in Disney’s Phase Two lineup."
+  },
+  {
+    "id": "f011",
+    "name": "Avengers: Age of Ultron",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase2",
+    "date": "2015-05-01",
+    "minutes": 141,
+    "phase": 2,
+    "story": 2300,
+    "aliases": [
+      "Avengers 2",
+      "AOU"
+    ],
+    "reason": "The second Avengers feature belongs to Phase Two."
+  },
+  {
+    "id": "f012",
+    "name": "Ant-Man",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase2",
+    "date": "2015-07-17",
+    "minutes": 117,
+    "phase": 2,
+    "story": 2400,
+    "aliases": [
+      "Ant Man 1",
+      "Antman"
+    ],
+    "reason": "Scott Lang’s first feature closes Phase Two."
+  },
+  {
+    "id": "f013",
+    "name": "Captain America: Civil War",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2016-05-06",
+    "minutes": 147,
+    "phase": 3,
+    "story": 2900,
+    "aliases": [
+      "Captain America 3",
+      "Cap 3",
+      "CACW"
+    ],
+    "reason": "The third Captain America film opens Phase Three.",
+    "connection": "Tom Holland’s Peter Parker joins Tony Stark’s side here before returning home in Spider-Man: Homecoming."
+  },
+  {
+    "id": "f014",
+    "name": "Doctor Strange",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2016-11-04",
+    "minutes": 115,
+    "phase": 3,
+    "story": 3400,
+    "aliases": [
+      "Dr Strange",
+      "Doctor Strange 1"
+    ],
+    "reason": "Stephen Strange’s first film belongs to Phase Three."
+  },
+  {
+    "id": "f015",
+    "name": "Guardians of the Galaxy Vol. 2",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2017-05-05",
+    "minutes": 136,
+    "phase": 3,
+    "story": 1800,
+    "aliases": [
+      "Guardians of the Galaxy 2",
+      "GOTG 2",
+      "GOTG2"
+    ],
+    "reason": "The Guardians’ second feature appears in Phase Three."
+  },
+  {
+    "id": "f016",
+    "name": "Spider-Man: Homecoming",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "spider",
+      "sony"
+    ],
+    "scope": "core",
+    "source": "f-spider",
+    "date": "2017-07-07",
+    "minutes": 133,
+    "phase": 3,
+    "story": 3200,
+    "aliases": [
+      "Spider Man Homecoming",
+      "Tom Holland 1",
+      "Spider-Man MCU 1"
+    ],
+    "reason": "Sony identifies Homecoming as the first solo Spider-Man film in the MCU.",
+    "connection": "This story follows Peter Parker’s return to Queens after Captain America: Civil War. Tony Stark continues as his mentor."
+  },
+  {
+    "id": "f017",
+    "name": "Thor: Ragnarok",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2017-11-03",
+    "minutes": 130,
+    "phase": 3,
+    "story": 3900,
+    "aliases": [
+      "Thor 3"
+    ],
+    "reason": "The third Thor feature appears in Phase Three."
+  },
+  {
+    "id": "f018",
+    "name": "Black Panther",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2018-02-16",
+    "minutes": 134,
+    "phase": 3,
+    "story": 3100,
+    "aliases": [
+      "Black Panther 1",
+      "BP1"
+    ],
+    "reason": "Wakanda’s first standalone feature belongs to Phase Three."
+  },
+  {
+    "id": "f019",
+    "name": "Avengers: Infinity War",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2018-04-27",
+    "minutes": 149,
+    "phase": 3,
+    "story": 4300,
+    "aliases": [
+      "Avengers 3",
+      "IW"
+    ],
+    "reason": "Disney places the third Avengers feature in Phase Three.",
+    "connection": "The Avengers and the Guardians converge as Thanos pursues the Infinity Stones. Endgame follows the consequences."
+  },
+  {
+    "id": "f020",
+    "name": "Ant-Man and the Wasp",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2018-07-06",
+    "minutes": 118,
+    "phase": 3,
+    "story": 4200,
+    "aliases": [
+      "Ant-Man 2",
+      "Ant Man and the Wasp",
+      "AMATW"
+    ],
+    "reason": "The second Ant-Man feature belongs to Phase Three."
+  },
+  {
+    "id": "f021",
+    "name": "Captain Marvel",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2019-03-08",
+    "minutes": 124,
+    "phase": 3,
+    "story": 400,
+    "aliases": [
+      "Captain Marvel 1"
+    ],
+    "reason": "Carol Danvers’ first standalone feature belongs to Phase Three."
+  },
+  {
+    "id": "f022",
+    "name": "Avengers: Endgame",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase3",
+    "date": "2019-04-26",
+    "minutes": 181,
+    "phase": 3,
+    "story": 4400,
+    "aliases": [
+      "Avengers 4",
+      "End Game"
+    ],
+    "reason": "Disney places the fourth Avengers film in Phase Three.",
+    "connection": "The Avengers return to face the consequences of Infinity War. The aftermath shapes WandaVision and Spider-Man: Far From Home."
+  },
+  {
+    "id": "f023",
+    "name": "Spider-Man: Far From Home",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "spider",
+      "sony"
+    ],
+    "scope": "core",
+    "source": "f-spider",
+    "date": "2019-07-02",
+    "minutes": 129,
+    "phase": 3,
+    "story": 5100,
+    "aliases": [
+      "FFH",
+      "Tom Holland 2",
+      "Spider-Man MCU 2"
+    ],
+    "reason": "Sony identifies the second MCU Spider-Man feature as the closing film of the Infinity Saga.",
+    "connection": "Peter is still grieving Tony Stark about eight months after Avengers: Endgame."
+  },
+  {
+    "id": "f024",
+    "name": "Black Widow",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase4",
+    "date": "2021-07-09",
+    "minutes": 133,
+    "phase": 4,
+    "story": 3000,
+    "aliases": [
+      "Natasha Romanoff"
+    ],
+    "reason": "The first feature in Phase Four takes place earlier in the story.",
+    "connection": "Natasha’s story takes place after Captain America: Civil War and before Avengers: Infinity War."
+  },
+  {
+    "id": "f025",
+    "name": "Shang-Chi and the Legend of the Ten Rings",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase4",
+    "date": "2021-09-03",
+    "minutes": 132,
+    "phase": 4,
+    "story": 4900,
+    "aliases": [
+      "Shang Chi",
+      "Shang-Chi and the Legend of the 10 Rings"
+    ],
+    "reason": "Marvel Studios introduced Shang-Chi in Phase Four."
+  },
+  {
+    "id": "f026",
+    "name": "Eternals",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase4",
+    "date": "2021-11-05",
+    "minutes": 157,
+    "phase": 4,
+    "story": 5200,
+    "aliases": [
+      "The Eternals"
+    ],
+    "reason": "Disney places the first Eternals feature in Phase Four."
+  },
+  {
+    "id": "f027",
+    "name": "Spider-Man: No Way Home",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "spider",
+      "sony"
+    ],
+    "scope": "core",
+    "source": "f-spider",
+    "date": "2021-12-17",
+    "minutes": 148,
+    "phase": 4,
+    "story": 5300,
+    "aliases": [
+      "NWH",
+      "Tom Holland 3",
+      "Spider-Man MCU 3"
+    ],
+    "reason": "Sony identifies the third MCU Spider-Man feature as part of the Multiverse Saga.",
+    "connection": "After Far From Home, Doctor Strange’s spell draws in the Spider-Men of the Raimi and Webb films and adversaries from both series."
+  },
+  {
+    "id": "f028",
+    "name": "Doctor Strange in the Multiverse of Madness",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase4",
+    "date": "2022-05-06",
+    "minutes": 126,
+    "phase": 4,
+    "story": 5400,
+    "aliases": [
+      "Doctor Strange 2",
+      "Dr Strange 2",
+      "DS2",
+      "MoM"
+    ],
+    "reason": "The second Doctor Strange feature belongs to Phase Four.",
+    "connection": "Wanda Maximoff’s choices after WandaVision bring her into conflict with Stephen Strange."
+  },
+  {
+    "id": "f029",
+    "name": "Thor: Love and Thunder",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase4",
+    "date": "2022-07-08",
+    "minutes": 119,
+    "phase": 4,
+    "story": 6100,
+    "aliases": [
+      "Thor 4",
+      "Love & Thunder"
+    ],
+    "reason": "The fourth Thor feature appears in Disney’s Phase Four lineup."
+  },
+  {
+    "id": "f030",
+    "name": "Black Panther: Wakanda Forever",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase4",
+    "date": "2022-11-11",
+    "minutes": 163,
+    "phase": 4,
+    "story": 5700,
+    "aliases": [
+      "Black Panther 2",
+      "BP2"
+    ],
+    "reason": "The second Black Panther film closes Phase Four’s theatrical lineup."
+  },
+  {
+    "id": "f031",
+    "name": "Ant-Man and the Wasp: Quantumania",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase5",
+    "date": "2023-02-17",
+    "minutes": 125,
+    "phase": 5,
+    "story": 6500,
+    "aliases": [
+      "Ant-Man 3",
+      "Ant Man 3"
+    ],
+    "reason": "The third Ant-Man feature opens Phase Five."
+  },
+  {
+    "id": "f032",
+    "name": "Guardians of the Galaxy Vol. 3",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase5",
+    "date": "2023-05-05",
+    "minutes": 149,
+    "phase": 5,
+    "story": 6600,
+    "aliases": [
+      "Guardians of the Galaxy 3",
+      "GOTG 3",
+      "GOTG3"
+    ],
+    "reason": "The Guardians’ third feature belongs to Phase Five."
+  },
+  {
+    "id": "f033",
+    "name": "The Marvels",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase5",
+    "date": "2023-11-10",
+    "minutes": 105,
+    "phase": 5,
+    "story": 6800,
+    "aliases": [
+      "Captain Marvel 2"
+    ],
+    "reason": "Disney lists this Captain Marvel follow-up in Phase Five."
+  },
+  {
+    "id": "f034",
+    "name": "Deadpool & Wolverine",
+    "format": "film",
+    "continuity": "MCU · Multiverse",
+    "collections": [
+      "mcu",
+      "mutants"
+    ],
+    "scope": "core",
+    "source": "f-mutants",
+    "date": "2024-07-26",
+    "minutes": 128,
+    "phase": 5,
+    "story": 7100,
+    "aliases": [
+      "Deadpool and Wolverine",
+      "Deadpool 3",
+      "DP3",
+      "D&W"
+    ],
+    "reason": "One Phase Five crossover appears in both the MCU and X-Men collections.",
+    "connection": "The Wade Wilson of Deadpool and Deadpool 2 seeks a Wolverine after the events of Logan. The Wolverine who travels with him comes from a different timeline."
+  },
+  {
+    "id": "f035",
+    "name": "Captain America: Brave New World",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase5",
+    "date": "2025-02-14",
+    "minutes": 118,
+    "phase": 5,
+    "story": 7500,
+    "aliases": [
+      "Captain America 4",
+      "Cap 4",
+      "New World Order",
+      "BNW"
+    ],
+    "reason": "The fourth Captain America film belongs to Phase Five."
+  },
+  {
+    "id": "f036",
+    "name": "Thunderbolts*",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-phase5",
+    "date": "2025-05-02",
+    "minutes": 126,
+    "phase": 5,
+    "story": 7600,
+    "aliases": [
+      "Thunderbolts"
+    ],
+    "reason": "Disney lists this ensemble feature last in Phase Five."
+  },
+  {
+    "id": "f037",
+    "name": "The Fantastic Four: First Steps",
+    "format": "film",
+    "continuity": "MCU · First Steps universe",
+    "collections": [
+      "mcu",
+      "fantastic"
+    ],
+    "scope": "core",
+    "source": "f-firststeps",
+    "date": "2025-07-25",
+    "minutes": 115,
+    "phase": 6,
+    "story": 7700,
+    "aliases": [
+      "Fantastic 4 First Steps",
+      "Fantastic Four 2025",
+      "FF First Steps"
+    ],
+    "reason": "The Phase Six opener takes place in a separate retro-futuristic world."
+  },
+  {
+    "id": "f038",
+    "name": "Spider-Man: Brand New Day",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "spider",
+      "sony"
+    ],
+    "scope": "core",
+    "source": "f-brandnew",
+    "date": "2026-07-31",
+    "minutes": 145,
+    "phase": 6,
+    "story": 8050,
+    "aliases": [
+      "Spider Man Brand New Day",
+      "BND",
+      "Spider-Man 4",
+      "Tom Holland 4",
+      "Spider-Man MCU 4"
+    ],
+    "reason": "Sony confirms the fourth MCU Spider-Man film. Editorial story placement beside VisionQuest follows the showrunner’s timing.",
+    "connection": "The story picks up four years after No Way Home, with the consequences of Doctor Strange’s final spell still in place."
+  },
+  {
+    "id": "f039",
+    "name": "Avengers: Doomsday",
+    "format": "film",
+    "continuity": "MCU · Multiverse",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-doomsday",
+    "date": "2026-12-18",
+    "minutes": 150,
+    "phase": 6,
+    "story": 8200,
+    "aliases": [
+      "Avengers 5",
+      "Doomsday"
+    ],
+    "reason": "Disney identifies this Phase Six release as MCU feature 39. Editorial story placement follows VisionQuest.",
+    "connection": "Doomsday brings together the Avengers, the world introduced in The Fantastic Four: First Steps and characters from the X-Men films."
+  },
+  {
+    "id": "f040",
+    "name": "Avengers: Secret Wars",
+    "format": "film",
+    "continuity": "MCU · Multiverse",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-next",
+    "date": "2027-12-17",
+    "phase": 6,
+    "aliases": [
+      "Avengers 6"
+    ],
+    "reason": "Disney lists this scheduled Avengers film in Phase Six."
+  },
+  {
+    "id": "f041",
+    "name": "Untitled X-Men film",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "mutants"
+    ],
+    "scope": "core",
+    "source": "f-next",
+    "date": "2028-05-05",
+    "aliases": [
+      "X-Men 2028",
+      "X-Men reboot"
+    ],
+    "reason": "Marvel Studios announced a new X-Men film for 2028. The title remains provisional."
+  },
+  {
+    "id": "f042",
+    "name": "Ghost Rider",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-next",
+    "date": "2028-07-28",
+    "aliases": [
+      "Ghost Rider 2028"
+    ],
+    "reason": "Marvel Studios announced this new feature for its 2028 slate."
+  },
+  {
+    "id": "f043",
+    "name": "Black Panther 3",
+    "format": "film",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "f-next",
+    "date": "2028-12-15",
+    "aliases": [
+      "Black Panther III",
+      "BP3"
+    ],
+    "reason": "Marvel Studios announced the third Black Panther feature for 2028."
+  }
+]

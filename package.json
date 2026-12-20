@@ -1,0 +1,36 @@
+{
+  "name": "crosscut",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "check": "tsc --noEmit",
+    "catalog": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "npm run check && npm run catalog && vite build && node scripts/pack.mjs",
+    "preview": "vite preview",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "lucide-react": "0.562.0",
+    "zod": "4.3.6",
+    "@fontsource/barlow-condensed": "5.2.8",
+    "@fontsource-variable/dm-sans": "5.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "fake-indexeddb": "6.2.5",
+    "prettier": "3.8.1",
+    "@playwright/test": "1.57.0"
+  }
+}

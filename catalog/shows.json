@@ -1,0 +1,5207 @@
+[
+  {
+    "id": "t001",
+    "name": "Daredevil",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "defenders",
+      "television",
+      "daredevil"
+    ],
+    "scope": "core",
+    "source": "t-source1",
+    "reason": "Disney+ places all three seasons of the original Netflix series on its MCU timeline.",
+    "aliases": [
+      "Marvel's Daredevil",
+      "Daredevil Netflix",
+      "DD"
+    ],
+    "connection": "Matt Murdock and Wilson Fisk return in Daredevil: Born Again.",
+    "seasons": [
+      {
+        "id": "t001s1",
+        "number": 1,
+        "story": 2100,
+        "episodes": [
+          {
+            "id": "t-e117670",
+            "number": 1,
+            "name": "Into the Ring",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117671",
+            "number": 2,
+            "name": "Cut Man",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117672",
+            "number": 3,
+            "name": "Rabbit in a Snowstorm",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117673",
+            "number": 4,
+            "name": "In the Blood",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117674",
+            "number": 5,
+            "name": "World on Fire",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117675",
+            "number": 6,
+            "name": "Condemned",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117676",
+            "number": 7,
+            "name": "Stick",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117677",
+            "number": 8,
+            "name": "Shadows in the Glass",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117678",
+            "number": 9,
+            "name": "Speak of the Devil",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117679",
+            "number": 10,
+            "name": "Nelson v. Murdock",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117680",
+            "number": 11,
+            "name": "The Path of the Righteous",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117681",
+            "number": 12,
+            "name": "The Ones We Leave Behind",
+            "date": "2015-04-10",
+            "minutes": 60
+          },
+          {
+            "id": "t-e117682",
+            "number": 13,
+            "name": "Daredevil",
+            "date": "2015-04-10",
+            "minutes": 60
+          }
+        ]
+      },
+      {
+        "id": "t001s2",
+        "number": 2,
+        "story": 2500,
+        "episodes": [
+          {
+            "id": "t-e558708",
+            "number": 1,
+            "name": "Bang",
+            "date": "2016-03-18",
+            "minutes": 48
+          },
+          {
+            "id": "t-e559235",
+            "number": 2,
+            "name": "Dogs to a Gunfight",
+            "date": "2016-03-18",
+            "minutes": 50
+          },
+          {
+            "id": "t-e559236",
+            "number": 3,
+            "name": "New York's Finest",
+            "date": "2016-03-18",
+            "minutes": 48
+          },
+          {
+            "id": "t-e559237",
+            "number": 4,
+            "name": "Penny and Dime",
+            "date": "2016-03-18",
+            "minutes": 60
+          },
+          {
+            "id": "t-e559238",
+            "number": 5,
+            "name": "Kinbaku",
+            "date": "2016-03-18",
+            "minutes": 56
+          },
+          {
+            "id": "t-e559239",
+            "number": 6,
+            "name": "Regrets Only",
+            "date": "2016-03-18",
+            "minutes": 56
+          },
+          {
+            "id": "t-e559240",
+            "number": 7,
+            "name": "Semper Fidelis",
+            "date": "2016-03-18",
+            "minutes": 56
+          },
+          {
+            "id": "t-e559241",
+            "number": 8,
+            "name": "Guilty as Sin",
+            "date": "2016-03-18",
+            "minutes": 54
+          },
+          {
+            "id": "t-e559242",
+            "number": 9,
+            "name": "Seven Minutes in Heaven",
+            "date": "2016-03-18",
+            "minutes": 59
+          },
+          {
+            "id": "t-e559243",
+            "number": 10,
+            "name": "The Man in the Box",
+            "date": "2016-03-18",
+            "minutes": 60
+          },
+          {
+            "id": "t-e559244",
+            "number": 11,
+            "name": ".380",
+            "date": "2016-03-18",
+            "minutes": 55
+          },
+          {
+            "id": "t-e559245",
+            "number": 12,
+            "name": "The Dark at the End of the Tunnel",
+            "date": "2016-03-18",
+            "minutes": 52
+          },
+          {
+            "id": "t-e559246",
+            "number": 13,
+            "name": "A Cold Day in Hell's Kitchen",
+            "date": "2016-03-18",
+            "minutes": 57
+          }
+        ]
+      },
+      {
+        "id": "t001s3",
+        "number": 3,
+        "story": 3800,
+        "episodes": [
+          {
+            "id": "t-e1533790",
+            "number": 1,
+            "name": "Resurrection",
+            "date": "2018-10-19",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1548988",
+            "number": 2,
+            "name": "Please",
+            "date": "2018-10-19",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1548989",
+            "number": 3,
+            "name": "No Good Deed",
+            "date": "2018-10-19",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1548990",
+            "number": 4,
+            "name": "Blindsided",
+            "date": "2018-10-19",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1548991",
+            "number": 5,
+            "name": "The Perfect Game",
+            "date": "2018-10-19",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1548992",
+            "number": 6,
+            "name": "The Devil You Know",
+            "date": "2018-10-19",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1548993",
+            "number": 7,
+            "name": "Aftermath",
+            "date": "2018-10-19",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1548994",
+            "number": 8,
+            "name": "Upstairs/Downstairs",
+            "date": "2018-10-19",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1548995",
+            "number": 9,
+            "name": "Revelations",
+            "date": "2018-10-19",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1548996",
+            "number": 10,
+            "name": "Karen",
+            "date": "2018-10-19",
+            "minutes": 46
+          },
+          {
+            "id": "t-e1548997",
+            "number": 11,
+            "name": "Reunion",
+            "date": "2018-10-19",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1548998",
+            "number": 12,
+            "name": "One Last Shot",
+            "date": "2018-10-19",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1548999",
+            "number": 13,
+            "name": "A New Napkin",
+            "date": "2018-10-19",
+            "minutes": 54
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t002",
+    "name": "Jessica Jones",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "defenders",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source2",
+    "reason": "All three Jessica Jones seasons appear in the Disney+ MCU timeline.",
+    "aliases": [
+      "Marvel's Jessica Jones",
+      "AKA Jessica Jones",
+      "Jessica Jones Netflix"
+    ],
+    "connection": "Jessica Jones returns in the second season of Daredevil: Born Again.",
+    "seasons": [
+      {
+        "id": "t002s1",
+        "number": 1,
+        "story": 2200,
+        "episodes": [
+          {
+            "id": "t-e206179",
+            "number": 1,
+            "name": "AKA Ladies Night",
+            "date": "2015-11-20",
+            "minutes": 52
+          },
+          {
+            "id": "t-e206178",
+            "number": 2,
+            "name": "AKA Crush Syndrome",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206177",
+            "number": 3,
+            "name": "AKA It's Called Whiskey",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206176",
+            "number": 4,
+            "name": "AKA 99 Friends",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206175",
+            "number": 5,
+            "name": "AKA The Sandwich Saved Me",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206174",
+            "number": 6,
+            "name": "AKA You're a Winner!",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206173",
+            "number": 7,
+            "name": "AKA Top Shelf Perverts",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206172",
+            "number": 8,
+            "name": "AKA WWJD?",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206171",
+            "number": 9,
+            "name": "AKA Sin Bin",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206170",
+            "number": 10,
+            "name": "AKA 1,000 Cuts",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206169",
+            "number": 11,
+            "name": "AKA I've Got the Blues",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206168",
+            "number": 12,
+            "name": "AKA Take a Bloody Number",
+            "date": "2015-11-20",
+            "minutes": 60
+          },
+          {
+            "id": "t-e206167",
+            "number": 13,
+            "name": "AKA Smile",
+            "date": "2015-11-20",
+            "minutes": 60
+          }
+        ]
+      },
+      {
+        "id": "t002s2",
+        "number": 2,
+        "story": 3500,
+        "episodes": [
+          {
+            "id": "t-e1370989",
+            "number": 1,
+            "name": "AKA Start at the Beginning",
+            "date": "2018-03-08",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1418945",
+            "number": 2,
+            "name": "AKA Freak Accident",
+            "date": "2018-03-08",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1418946",
+            "number": 3,
+            "name": "AKA Sole Survivor",
+            "date": "2018-03-08",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1418947",
+            "number": 4,
+            "name": "AKA God Help the Hobo",
+            "date": "2018-03-08",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1418948",
+            "number": 5,
+            "name": "AKA The Octopus",
+            "date": "2018-03-08",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1418949",
+            "number": 6,
+            "name": "AKA Facetime",
+            "date": "2018-03-08",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1418950",
+            "number": 7,
+            "name": "AKA I Want Your Cray Cray",
+            "date": "2018-03-08",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1418951",
+            "number": 8,
+            "name": "AKA Ain't We Got Fun",
+            "date": "2018-03-08",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1418952",
+            "number": 9,
+            "name": "AKA Shark in the Bathtub, Monster in the Bed",
+            "date": "2018-03-08",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1418953",
+            "number": 10,
+            "name": "AKA Pork Chop",
+            "date": "2018-03-08",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1418954",
+            "number": 11,
+            "name": "AKA Three Lives and Counting",
+            "date": "2018-03-08",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1418955",
+            "number": 12,
+            "name": "AKA Pray for My Patsy",
+            "date": "2018-03-08",
+            "minutes": 47
+          },
+          {
+            "id": "t-e1418956",
+            "number": 13,
+            "name": "AKA Playland",
+            "date": "2018-03-08",
+            "minutes": 53
+          }
+        ]
+      },
+      {
+        "id": "t002s3",
+        "number": 3,
+        "story": 4100,
+        "episodes": [
+          {
+            "id": "t-e1661807",
+            "number": 1,
+            "name": "A.K.A The Perfect Burger",
+            "date": "2019-06-14",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1669561",
+            "number": 2,
+            "name": "A.K.A You're Welcome",
+            "date": "2019-06-14",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1669562",
+            "number": 3,
+            "name": "A.K.A I Have No Spleen",
+            "date": "2019-06-14",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1669563",
+            "number": 4,
+            "name": "A.K.A Customer Service is Standing By",
+            "date": "2019-06-14",
+            "minutes": 46
+          },
+          {
+            "id": "t-e1669564",
+            "number": 5,
+            "name": "A.K.A I Wish",
+            "date": "2019-06-14",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1669565",
+            "number": 6,
+            "name": "A.K.A Sorry Face",
+            "date": "2019-06-14",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1669566",
+            "number": 7,
+            "name": "A.K.A The Double Half-Wappinger",
+            "date": "2019-06-14",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1669567",
+            "number": 8,
+            "name": "A.K.A Camera Friendly",
+            "date": "2019-06-14",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1669568",
+            "number": 9,
+            "name": "A.K.A I Did Something Today",
+            "date": "2019-06-14",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1669569",
+            "number": 10,
+            "name": "A.K.A Hero Pants",
+            "date": "2019-06-14",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1669570",
+            "number": 11,
+            "name": "A.K.A Hellcat",
+            "date": "2019-06-14",
+            "minutes": 48
+          },
+          {
+            "id": "t-e1669571",
+            "number": 12,
+            "name": "A.K.A A Lotta Worms",
+            "date": "2019-06-14",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1669572",
+            "number": 13,
+            "name": "A.K.A Everything",
+            "date": "2019-06-14",
+            "minutes": 51
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t003",
+    "name": "Luke Cage",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "defenders",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source3",
+    "reason": "Disney+ places both Luke Cage seasons on its MCU timeline.",
+    "aliases": [
+      "Marvel's Luke Cage",
+      "Luke Cage Netflix"
+    ],
+    "connection": "Luke Cage first meets Jessica in Jessica Jones and later joins The Defenders.",
+    "seasons": [
+      {
+        "id": "t003s1",
+        "number": 1,
+        "story": 2600,
+        "episodes": [
+          {
+            "id": "t-e580677",
+            "number": 1,
+            "name": "Moment of Truth",
+            "date": "2016-09-30",
+            "minutes": 54
+          },
+          {
+            "id": "t-e651650",
+            "number": 2,
+            "name": "Code of the Streets",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651651",
+            "number": 3,
+            "name": "Who's Gonna Take the Weight?",
+            "date": "2016-09-30",
+            "minutes": 56
+          },
+          {
+            "id": "t-e651652",
+            "number": 4,
+            "name": "Step in the Arena",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651653",
+            "number": 5,
+            "name": "Just to Get a Rep",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651654",
+            "number": 6,
+            "name": "Suckas Need Bodyguards",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651655",
+            "number": 7,
+            "name": "Manifest",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651656",
+            "number": 8,
+            "name": "Blowin' Up the Spot",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651657",
+            "number": 9,
+            "name": "DWYCK",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e651658",
+            "number": 10,
+            "name": "Take It Personal",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e664022",
+            "number": 11,
+            "name": "Now You're Mine",
+            "date": "2016-09-30",
+            "minutes": 60
+          },
+          {
+            "id": "t-e664023",
+            "number": 12,
+            "name": "Soliloquy of Chaos",
+            "date": "2016-09-30",
+            "minutes": 61
+          },
+          {
+            "id": "t-e664024",
+            "number": 13,
+            "name": "You Know My Steez",
+            "date": "2016-09-30",
+            "minutes": 45
+          }
+        ]
+      },
+      {
+        "id": "t003s2",
+        "number": 2,
+        "story": 3600,
+        "episodes": [
+          {
+            "id": "t-e1421660",
+            "number": 1,
+            "name": "Soul Brother #1",
+            "date": "2018-06-22",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1459805",
+            "number": 2,
+            "name": "Straighten It Out",
+            "date": "2018-06-22",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1459806",
+            "number": 3,
+            "name": "Wig Out",
+            "date": "2018-06-22",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1459807",
+            "number": 4,
+            "name": "I Get Physical",
+            "date": "2018-06-22",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1459808",
+            "number": 5,
+            "name": "All Souled Out",
+            "date": "2018-06-22",
+            "minutes": 58
+          },
+          {
+            "id": "t-e1459809",
+            "number": 6,
+            "name": "The Basement",
+            "date": "2018-06-22",
+            "minutes": 64
+          },
+          {
+            "id": "t-e1459810",
+            "number": 7,
+            "name": "On and On",
+            "date": "2018-06-22",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1459811",
+            "number": 8,
+            "name": "If It Ain't Rough, It Ain't Right",
+            "date": "2018-06-22",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1459812",
+            "number": 9,
+            "name": "For Pete's Sake",
+            "date": "2018-06-22",
+            "minutes": 59
+          },
+          {
+            "id": "t-e1459813",
+            "number": 10,
+            "name": "The Main Ingredient",
+            "date": "2018-06-22",
+            "minutes": 59
+          },
+          {
+            "id": "t-e1459814",
+            "number": 11,
+            "name": "The Creator",
+            "date": "2018-06-22",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1459815",
+            "number": 12,
+            "name": "Can't Front on Me",
+            "date": "2018-06-22",
+            "minutes": 62
+          },
+          {
+            "id": "t-e1459816",
+            "number": 13,
+            "name": "They Reminisce Over You",
+            "date": "2018-06-22",
+            "minutes": 69
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t004",
+    "name": "Iron Fist",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "defenders",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source4",
+    "reason": "Both Iron Fist seasons are in the Disney+ MCU timeline.",
+    "aliases": [
+      "Marvel's Iron Fist",
+      "Iron Fist Netflix"
+    ],
+    "connection": "Danny Rand’s story continues in The Defenders before his second solo season.",
+    "seasons": [
+      {
+        "id": "t004s1",
+        "number": 1,
+        "story": 2700,
+        "episodes": [
+          {
+            "id": "t-e950707",
+            "number": 1,
+            "name": "Snow Gives Way",
+            "date": "2017-03-17",
+            "minutes": 57
+          },
+          {
+            "id": "t-e1040807",
+            "number": 2,
+            "name": "Shadow Hawk Takes Flight",
+            "date": "2017-03-17",
+            "minutes": 61
+          },
+          {
+            "id": "t-e1040808",
+            "number": 3,
+            "name": "Rolling Thunder Cannon Punch",
+            "date": "2017-03-17",
+            "minutes": 59
+          },
+          {
+            "id": "t-e1040809",
+            "number": 4,
+            "name": "Eight Diagram Dragon Palm",
+            "date": "2017-03-17",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1040811",
+            "number": 5,
+            "name": "Under Leaf Pluck Lotus",
+            "date": "2017-03-17",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1040812",
+            "number": 6,
+            "name": "Immortal Emerges from Cave",
+            "date": "2017-03-17",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1040813",
+            "number": 7,
+            "name": "Felling Tree with Roots",
+            "date": "2017-03-17",
+            "minutes": 58
+          },
+          {
+            "id": "t-e1040814",
+            "number": 8,
+            "name": "The Blessing of Many Fractures",
+            "date": "2017-03-17",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1040815",
+            "number": 9,
+            "name": "The Mistress of All Agonies",
+            "date": "2017-03-17",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1040816",
+            "number": 10,
+            "name": "Black Tiger Steals Heart",
+            "date": "2017-03-17",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1040817",
+            "number": 11,
+            "name": "Lead Horse Back to Stable",
+            "date": "2017-03-17",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1040818",
+            "number": 12,
+            "name": "Bar the Big Boss",
+            "date": "2017-03-17",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1040819",
+            "number": 13,
+            "name": "Dragon Plays with Fire",
+            "date": "2017-03-17",
+            "minutes": 53
+          }
+        ]
+      },
+      {
+        "id": "t004s2",
+        "number": 2,
+        "story": 3700,
+        "episodes": [
+          {
+            "id": "t-e1499037",
+            "number": 1,
+            "name": "The Fury of Iron Fist",
+            "date": "2018-09-07",
+            "minutes": 57
+          },
+          {
+            "id": "t-e1506176",
+            "number": 2,
+            "name": "The City's Not for Burning",
+            "date": "2018-09-07",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1506177",
+            "number": 3,
+            "name": "This Deadly Secret...",
+            "date": "2018-09-07",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1506178",
+            "number": 4,
+            "name": "Target: Iron Fist",
+            "date": "2018-09-07",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1506179",
+            "number": 5,
+            "name": "Heart of the Dragon",
+            "date": "2018-09-07",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1506180",
+            "number": 6,
+            "name": "The Dragon Dies at Dawn",
+            "date": "2018-09-07",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1506181",
+            "number": 7,
+            "name": "Morning of the Mindstorm",
+            "date": "2018-09-07",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1506182",
+            "number": 8,
+            "name": "Citadel on the Edge of Vengeance",
+            "date": "2018-09-07",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1506183",
+            "number": 9,
+            "name": "War Without End",
+            "date": "2018-09-07",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1506184",
+            "number": 10,
+            "name": "A Duel of Iron",
+            "date": "2018-09-07",
+            "minutes": 52
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t005",
+    "name": "The Defenders",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "defenders",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source5",
+    "reason": "This eight-episode Netflix series has its own place in the Disney+ MCU timeline.",
+    "aliases": [
+      "Marvel's The Defenders",
+      "Defenders Saga",
+      "Defenders Netflix"
+    ],
+    "connection": "Daredevil, Jessica Jones, Luke Cage and Iron Fist join forces in New York.",
+    "seasons": [
+      {
+        "id": "t005s1",
+        "number": 1,
+        "story": 2800,
+        "episodes": [
+          {
+            "id": "t-e408715",
+            "number": 1,
+            "name": "The H Word",
+            "date": "2017-08-18",
+            "minutes": 52
+          },
+          {
+            "id": "t-e408720",
+            "number": 2,
+            "name": "Mean Right Hook",
+            "date": "2017-08-18",
+            "minutes": 45
+          },
+          {
+            "id": "t-e1121988",
+            "number": 3,
+            "name": "Worst Behavior",
+            "date": "2017-08-18",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1121989",
+            "number": 4,
+            "name": "Royal Dragon",
+            "date": "2017-08-18",
+            "minutes": 45
+          },
+          {
+            "id": "t-e1121990",
+            "number": 5,
+            "name": "Take Shelter",
+            "date": "2017-08-18",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1121991",
+            "number": 6,
+            "name": "Ashes, Ashes",
+            "date": "2017-08-18",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1121992",
+            "number": 7,
+            "name": "Fish in the Jailhouse",
+            "date": "2017-08-18",
+            "minutes": 46
+          },
+          {
+            "id": "t-e1121993",
+            "number": 8,
+            "name": "The Defenders",
+            "date": "2017-08-18",
+            "minutes": 56
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t006",
+    "name": "The Punisher",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "defenders",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source6",
+    "reason": "Disney+ includes both seasons of The Punisher in its MCU timeline.",
+    "aliases": [
+      "Marvel's The Punisher",
+      "Punisher Netflix"
+    ],
+    "connection": "Frank Castle first appears in Daredevil season two and returns in Born Again.",
+    "seasons": [
+      {
+        "id": "t006s1",
+        "number": 1,
+        "story": 3300,
+        "episodes": [
+          {
+            "id": "t-e1314520",
+            "number": 1,
+            "name": "3AM",
+            "date": "2017-11-17",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1338986",
+            "number": 2,
+            "name": "Two Dead Men",
+            "date": "2017-11-17",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1352182",
+            "number": 3,
+            "name": "Kandahar",
+            "date": "2017-11-17",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1352183",
+            "number": 4,
+            "name": "Resupply",
+            "date": "2017-11-17",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1352184",
+            "number": 5,
+            "name": "Gunner",
+            "date": "2017-11-17",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1352185",
+            "number": 6,
+            "name": "The Judas Goat",
+            "date": "2017-11-17",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1312372",
+            "number": 7,
+            "name": "Crosshairs",
+            "date": "2017-11-17",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1312371",
+            "number": 8,
+            "name": "Cold Steel",
+            "date": "2017-11-17",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1312370",
+            "number": 9,
+            "name": "Front Toward Enemy",
+            "date": "2017-11-17",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1312369",
+            "number": 10,
+            "name": "Virtue of the Vicious",
+            "date": "2017-11-17",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1312368",
+            "number": 11,
+            "name": "Danger Close",
+            "date": "2017-11-17",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1312367",
+            "number": 12,
+            "name": "Home",
+            "date": "2017-11-17",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1312366",
+            "number": 13,
+            "name": "Memento Mori",
+            "date": "2017-11-17",
+            "minutes": 55
+          }
+        ]
+      },
+      {
+        "id": "t006s2",
+        "number": 2,
+        "story": 4000,
+        "episodes": [
+          {
+            "id": "t-e1585983",
+            "number": 1,
+            "name": "Roadhouse Blues",
+            "date": "2019-01-18",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1593302",
+            "number": 2,
+            "name": "Fight or Flight",
+            "date": "2019-01-18",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1593303",
+            "number": 3,
+            "name": "Trouble the Water",
+            "date": "2019-01-18",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1593304",
+            "number": 4,
+            "name": "Scar Tissue",
+            "date": "2019-01-18",
+            "minutes": 57
+          },
+          {
+            "id": "t-e1593305",
+            "number": 5,
+            "name": "One-Eyed Jacks",
+            "date": "2019-01-18",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1593306",
+            "number": 6,
+            "name": "Nakazat",
+            "date": "2019-01-18",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1593307",
+            "number": 7,
+            "name": "One Bad Day",
+            "date": "2019-01-18",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1593308",
+            "number": 8,
+            "name": "My Brother's Keeper",
+            "date": "2019-01-18",
+            "minutes": 48
+          },
+          {
+            "id": "t-e1593309",
+            "number": 9,
+            "name": "Flustercluck",
+            "date": "2019-01-18",
+            "minutes": 58
+          },
+          {
+            "id": "t-e1593310",
+            "number": 10,
+            "name": "The Dark Hearts of Men",
+            "date": "2019-01-18",
+            "minutes": 47
+          },
+          {
+            "id": "t-e1593311",
+            "number": 11,
+            "name": "The Abyss",
+            "date": "2019-01-18",
+            "minutes": 55
+          },
+          {
+            "id": "t-e1593312",
+            "number": 12,
+            "name": "Collision Course",
+            "date": "2019-01-18",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1593313",
+            "number": 13,
+            "name": "The Whirlwind",
+            "date": "2019-01-18",
+            "minutes": 57
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t007",
+    "name": "WandaVision",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source7",
+    "reason": "The first Marvel Studios series on Disney+ opens the Phase Four TV slate.",
+    "aliases": [
+      "Wanda Vision"
+    ],
+    "connection": "The events in Westview lead into Agatha All Along and VisionQuest.",
+    "seasons": [
+      {
+        "id": "t007s1",
+        "number": 1,
+        "phase": 4,
+        "story": 4800,
+        "episodes": [
+          {
+            "id": "t-e1969172",
+            "number": 1,
+            "name": "Filmed Before a Live Studio Audience",
+            "date": "2021-01-15",
+            "minutes": 27
+          },
+          {
+            "id": "t-e2001015",
+            "number": 2,
+            "name": "Don't Touch That Dial",
+            "date": "2021-01-15",
+            "minutes": 34
+          },
+          {
+            "id": "t-e2004701",
+            "number": 3,
+            "name": "Now in Color",
+            "date": "2021-01-22",
+            "minutes": 30
+          },
+          {
+            "id": "t-e2008161",
+            "number": 4,
+            "name": "We Interrupt This Program",
+            "date": "2021-01-29",
+            "minutes": 33
+          },
+          {
+            "id": "t-e2008163",
+            "number": 5,
+            "name": "On a Very Special Episode…",
+            "date": "2021-02-05",
+            "minutes": 38
+          },
+          {
+            "id": "t-e2008164",
+            "number": 6,
+            "name": "All-New Halloween Spooktacular!",
+            "date": "2021-02-12",
+            "minutes": 35
+          },
+          {
+            "id": "t-e2008165",
+            "number": 7,
+            "name": "Breaking the Fourth Wall",
+            "date": "2021-02-19",
+            "minutes": 34
+          },
+          {
+            "id": "t-e2008166",
+            "number": 8,
+            "name": "Previously On",
+            "date": "2021-02-26",
+            "minutes": 43
+          },
+          {
+            "id": "t-e2008167",
+            "number": 9,
+            "name": "The Series Finale",
+            "date": "2021-03-05",
+            "minutes": 47
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t008",
+    "name": "The Falcon and the Winter Soldier",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source8",
+    "reason": "Disney includes this six-part Marvel Studios series in the MCU release guide.",
+    "aliases": [
+      "TFATWS",
+      "FATWS",
+      "Falcon and Winter Soldier"
+    ],
+    "connection": "Sam Wilson’s journey continues in Captain America: Brave New World.",
+    "seasons": [
+      {
+        "id": "t008s1",
+        "number": 1,
+        "phase": 4,
+        "story": 5000,
+        "episodes": [
+          {
+            "id": "t-e1984013",
+            "number": 1,
+            "name": "New World Order",
+            "date": "2021-03-19",
+            "minutes": 47
+          },
+          {
+            "id": "t-e2053381",
+            "number": 2,
+            "name": "The Star Spangled Man",
+            "date": "2021-03-26",
+            "minutes": 47
+          },
+          {
+            "id": "t-e2053593",
+            "number": 3,
+            "name": "Power Broker",
+            "date": "2021-04-02",
+            "minutes": 51
+          },
+          {
+            "id": "t-e2053594",
+            "number": 4,
+            "name": "The Whole World Is Watching",
+            "date": "2021-04-09",
+            "minutes": 51
+          },
+          {
+            "id": "t-e2053595",
+            "number": 5,
+            "name": "Truth",
+            "date": "2021-04-16",
+            "minutes": 57
+          },
+          {
+            "id": "t-e2053596",
+            "number": 6,
+            "name": "One World, One People",
+            "date": "2021-04-23",
+            "minutes": 49
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t009",
+    "name": "Loki",
+    "format": "series",
+    "continuity": "MCU · branching timelines",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source9",
+    "reason": "Disney+ gives each season a separate place in its MCU viewing order.",
+    "aliases": [
+      "Loki Laufeyson"
+    ],
+    "connection": "The 2012 escape in Avengers: Endgame launches this branch of Loki’s story.",
+    "seasons": [
+      {
+        "id": "t009s1",
+        "number": 1,
+        "phase": 4,
+        "story": 4500,
+        "episodes": [
+          {
+            "id": "t-e1984092",
+            "number": 1,
+            "name": "Glorious Purpose",
+            "date": "2021-06-09",
+            "minutes": 50
+          },
+          {
+            "id": "t-e2095474",
+            "number": 2,
+            "name": "The Variant",
+            "date": "2021-06-16",
+            "minutes": 53
+          },
+          {
+            "id": "t-e2095475",
+            "number": 3,
+            "name": "Lamentis",
+            "date": "2021-06-23",
+            "minutes": 41
+          },
+          {
+            "id": "t-e2095476",
+            "number": 4,
+            "name": "The Nexus Event",
+            "date": "2021-06-30",
+            "minutes": 48
+          },
+          {
+            "id": "t-e2095477",
+            "number": 5,
+            "name": "Journey Into Mystery",
+            "date": "2021-07-07",
+            "minutes": 48
+          },
+          {
+            "id": "t-e2095478",
+            "number": 6,
+            "name": "For All Time. Always.",
+            "date": "2021-07-14",
+            "minutes": 45
+          }
+        ]
+      },
+      {
+        "id": "t009s2",
+        "number": 2,
+        "phase": 5,
+        "story": 6900,
+        "episodes": [
+          {
+            "id": "t-e2550051",
+            "number": 1,
+            "name": "Ouroboros",
+            "date": "2023-10-05",
+            "minutes": 48
+          },
+          {
+            "id": "t-e2648012",
+            "number": 2,
+            "name": "Breaking Brad",
+            "date": "2023-10-12",
+            "minutes": 52
+          },
+          {
+            "id": "t-e2648013",
+            "number": 3,
+            "name": "1893",
+            "date": "2023-10-19",
+            "minutes": 54
+          },
+          {
+            "id": "t-e2648014",
+            "number": 4,
+            "name": "Heart of the TVA",
+            "date": "2023-10-26",
+            "minutes": 51
+          },
+          {
+            "id": "t-e2648015",
+            "number": 5,
+            "name": "Science/Fiction",
+            "date": "2023-11-02",
+            "minutes": 45
+          },
+          {
+            "id": "t-e2648016",
+            "number": 6,
+            "name": "Glorious Purpose",
+            "date": "2023-11-09",
+            "minutes": 59
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t010",
+    "name": "What If...?",
+    "format": "series",
+    "continuity": "MCU · alternate stories",
+    "collections": [
+      "mcu",
+      "animation"
+    ],
+    "scope": "core",
+    "source": "t-source10",
+    "reason": "Marvel Studios explores alternative versions of MCU events in this animated anthology.",
+    "aliases": [
+      "What If…?",
+      "Marvel Studios What If"
+    ],
+    "connection": "The Watcher follows branching realities, including the outbreak revisited by Marvel Zombies.",
+    "seasons": [
+      {
+        "id": "t010s1",
+        "number": 1,
+        "phase": 4,
+        "story": 4600,
+        "episodes": [
+          {
+            "id": "t-e2127192",
+            "number": 1,
+            "name": "What If… Captain Carter Were the First Avenger?",
+            "date": "2021-08-11",
+            "minutes": 33
+          },
+          {
+            "id": "t-e2127214",
+            "number": 2,
+            "name": "What If… T'Challa Became a Star-Lord?",
+            "date": "2021-08-18",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2127216",
+            "number": 3,
+            "name": "What If... The World Lost its Mightiest Heroes?",
+            "date": "2021-08-25",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2127217",
+            "number": 4,
+            "name": "What If… Doctor Strange Lost His Heart Instead of His Hands?",
+            "date": "2021-09-01",
+            "minutes": 36
+          },
+          {
+            "id": "t-e2127218",
+            "number": 5,
+            "name": "What If... Zombies!?",
+            "date": "2021-09-08",
+            "minutes": 30
+          },
+          {
+            "id": "t-e2127220",
+            "number": 6,
+            "name": "What If… Killmonger Rescued Tony Stark?",
+            "date": "2021-09-15",
+            "minutes": 33
+          },
+          {
+            "id": "t-e2127221",
+            "number": 7,
+            "name": "What If… Thor Were an Only Child?",
+            "date": "2021-09-22",
+            "minutes": 33
+          },
+          {
+            "id": "t-e2127222",
+            "number": 8,
+            "name": "What If... Ultron Won?",
+            "date": "2021-09-29",
+            "minutes": 30
+          },
+          {
+            "id": "t-e2127223",
+            "number": 9,
+            "name": "What If... The Watcher Broke His Oath?",
+            "date": "2021-10-06",
+            "minutes": 35
+          }
+        ]
+      },
+      {
+        "id": "t010s2",
+        "number": 2,
+        "phase": 5,
+        "story": 7000,
+        "episodes": [
+          {
+            "id": "t-e2688549",
+            "number": 1,
+            "name": "What If... Nebula Joined the Nova Corps?",
+            "date": "2023-12-22",
+            "minutes": 29
+          },
+          {
+            "id": "t-e2688554",
+            "number": 2,
+            "name": "What If... Peter Quill Attacked Earth's Mightiest Heroes?",
+            "date": "2023-12-23",
+            "minutes": 30
+          },
+          {
+            "id": "t-e2688560",
+            "number": 3,
+            "name": "What If... Happy Hogan Saved Christmas?",
+            "date": "2023-12-24",
+            "minutes": 27
+          },
+          {
+            "id": "t-e2688571",
+            "number": 4,
+            "name": "What If... Iron Man Crashed into the Grandmaster?",
+            "date": "2023-12-25",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2463475",
+            "number": 5,
+            "name": "What If... Captain Carter Fought the Hydra Stomper?",
+            "date": "2023-12-26",
+            "minutes": 31
+          },
+          {
+            "id": "t-e2688573",
+            "number": 6,
+            "name": "What If... Kahhori Reshaped the World?",
+            "date": "2023-12-27",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2688574",
+            "number": 7,
+            "name": "What If... Hela Found the Ten Rings?",
+            "date": "2023-12-28",
+            "minutes": 29
+          },
+          {
+            "id": "t-e2688575",
+            "number": 8,
+            "name": "What If... The Avengers Assembled in 1602?",
+            "date": "2023-12-29",
+            "minutes": 30
+          },
+          {
+            "id": "t-e2688576",
+            "number": 9,
+            "name": "What If... Strange Supreme Intervened?",
+            "date": "2023-12-30",
+            "minutes": 31
+          }
+        ]
+      },
+      {
+        "id": "t010s3",
+        "number": 3,
+        "phase": 5,
+        "story": 7300,
+        "episodes": [
+          {
+            "id": "t-e3040310",
+            "number": 1,
+            "name": "What If... The Hulk Fought the Mech Avengers?",
+            "date": "2024-12-22",
+            "minutes": 29
+          },
+          {
+            "id": "t-e3041374",
+            "number": 2,
+            "name": "What If... Agatha Went to Hollywood?",
+            "date": "2024-12-23",
+            "minutes": 28
+          },
+          {
+            "id": "t-e3049924",
+            "number": 3,
+            "name": "What If... The Red Guardian Stopped the Winter Soldier?",
+            "date": "2024-12-24",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3049925",
+            "number": 4,
+            "name": "What If... Howard the Duck Got Hitched?",
+            "date": "2024-12-25",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3049926",
+            "number": 5,
+            "name": "What If... The Emergence Destroyed the Earth?",
+            "date": "2024-12-26",
+            "minutes": 31
+          },
+          {
+            "id": "t-e3049927",
+            "number": 6,
+            "name": "What If... 1872?",
+            "date": "2024-12-27",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3049928",
+            "number": 7,
+            "name": "What If... The Watcher Disappeared?",
+            "date": "2024-12-28",
+            "minutes": 25
+          },
+          {
+            "id": "t-e3049929",
+            "number": 8,
+            "name": "What If... What If?",
+            "date": "2024-12-29",
+            "minutes": 32
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t011",
+    "name": "Hawkeye",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source11",
+    "reason": "Disney lists the six-part Marvel Studios series among its MCU releases.",
+    "aliases": [
+      "Hawkeye series"
+    ],
+    "connection": "Maya Lopez and Wilson Fisk appear here before Echo.",
+    "seasons": [
+      {
+        "id": "t011s1",
+        "number": 1,
+        "phase": 4,
+        "story": 5500,
+        "episodes": [
+          {
+            "id": "t-e2138092",
+            "number": 1,
+            "name": "Never Meet Your Heroes",
+            "date": "2021-11-24",
+            "minutes": 47
+          },
+          {
+            "id": "t-e2194111",
+            "number": 2,
+            "name": "Hide and Seek",
+            "date": "2021-11-24",
+            "minutes": 49
+          },
+          {
+            "id": "t-e2195971",
+            "number": 3,
+            "name": "Echoes",
+            "date": "2021-12-01",
+            "minutes": 44
+          },
+          {
+            "id": "t-e2196300",
+            "number": 4,
+            "name": "Partners, Am I Right?",
+            "date": "2021-12-08",
+            "minutes": 41
+          },
+          {
+            "id": "t-e2196301",
+            "number": 5,
+            "name": "Ronin",
+            "date": "2021-12-15",
+            "minutes": 45
+          },
+          {
+            "id": "t-e2196302",
+            "number": 6,
+            "name": "So This Is Christmas?",
+            "date": "2021-12-22",
+            "minutes": 62
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t012",
+    "name": "Moon Knight",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source12",
+    "reason": "Disney includes the Marvel Studios limited series in its MCU guide.",
+    "aliases": [
+      "Moonknight"
+    ],
+    "connection": "A different version of Moon Knight appears in Marvel Zombies.",
+    "seasons": [
+      {
+        "id": "t012s1",
+        "number": 1,
+        "phase": 4,
+        "story": 5600,
+        "episodes": [
+          {
+            "id": "t-e2259875",
+            "number": 1,
+            "name": "The Goldfish Problem",
+            "date": "2022-03-30",
+            "minutes": 47
+          },
+          {
+            "id": "t-e2304469",
+            "number": 2,
+            "name": "Summon the Suit",
+            "date": "2022-04-06",
+            "minutes": 52
+          },
+          {
+            "id": "t-e2307772",
+            "number": 3,
+            "name": "The Friendly Type",
+            "date": "2022-04-13",
+            "minutes": 53
+          },
+          {
+            "id": "t-e2307773",
+            "number": 4,
+            "name": "The Tomb",
+            "date": "2022-04-20",
+            "minutes": 53
+          },
+          {
+            "id": "t-e2307774",
+            "number": 5,
+            "name": "Asylum",
+            "date": "2022-04-27",
+            "minutes": 50
+          },
+          {
+            "id": "t-e2307775",
+            "number": 6,
+            "name": "Gods and Monsters",
+            "date": "2022-05-04",
+            "minutes": 43
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t013",
+    "name": "Ms. Marvel",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source13",
+    "reason": "This Marvel Studios series appears in Disney’s Phase Four viewing order.",
+    "aliases": [
+      "Ms Marvel",
+      "Kamala Khan"
+    ],
+    "connection": "Kamala Khan joins Carol Danvers and Monica Rambeau in The Marvels.",
+    "seasons": [
+      {
+        "id": "t013s1",
+        "number": 1,
+        "phase": 4,
+        "story": 6000,
+        "episodes": [
+          {
+            "id": "t-e2296095",
+            "number": 1,
+            "name": "Generation Why",
+            "date": "2022-06-08",
+            "minutes": 47
+          },
+          {
+            "id": "t-e2312017",
+            "number": 2,
+            "name": "Crushed",
+            "date": "2022-06-15",
+            "minutes": 49
+          },
+          {
+            "id": "t-e2332737",
+            "number": 3,
+            "name": "Destined",
+            "date": "2022-06-22",
+            "minutes": 45
+          },
+          {
+            "id": "t-e2332743",
+            "number": 4,
+            "name": "Seeing Red",
+            "date": "2022-06-29",
+            "minutes": 45
+          },
+          {
+            "id": "t-e2340312",
+            "number": 5,
+            "name": "Time and Again",
+            "date": "2022-07-06",
+            "minutes": 40
+          },
+          {
+            "id": "t-e2340313",
+            "number": 6,
+            "name": "No Normal",
+            "date": "2022-07-13",
+            "minutes": 49
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t014",
+    "name": "I Am Groot",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "animation",
+      "shorts"
+    ],
+    "scope": "core",
+    "source": "t-source14",
+    "reason": "Disney lists two seasons of five animated shorts. Each short counts once.",
+    "aliases": [
+      "I am Groot shorts",
+      "Baby Groot"
+    ],
+    "connection": "Disney places both seasons near Guardians of the Galaxy Vol. 2. The official timeline book sets the first short a little earlier.",
+    "seasons": [
+      {
+        "id": "t014s1",
+        "number": 1,
+        "phase": 4,
+        "story": 1900,
+        "episodes": [
+          {
+            "id": "t-e2339961",
+            "number": 1,
+            "name": "Groot's First Steps",
+            "date": "2022-08-10",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2341078",
+            "number": 2,
+            "name": "The Little Guy",
+            "date": "2022-08-10",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2341079",
+            "number": 3,
+            "name": "Groot's Pursuit",
+            "date": "2022-08-10",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2341080",
+            "number": 4,
+            "name": "Groot Takes a Bath",
+            "date": "2022-08-10",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2341081",
+            "number": 5,
+            "name": "Magnum Opus",
+            "date": "2022-08-10",
+            "minutes": 4
+          }
+        ]
+      },
+      {
+        "id": "t014s2",
+        "number": 2,
+        "phase": 5,
+        "story": 2000,
+        "episodes": [
+          {
+            "id": "t-e2615900",
+            "number": 1,
+            "name": "Are You My Groot?",
+            "date": "2023-09-06",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2624299",
+            "number": 2,
+            "name": "Groot Noses Around",
+            "date": "2023-09-06",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2624300",
+            "number": 3,
+            "name": "Groot's Snow Day",
+            "date": "2023-09-06",
+            "minutes": 5
+          },
+          {
+            "id": "t-e2624301",
+            "number": 4,
+            "name": "Groot's Sweet Treat",
+            "date": "2023-09-06",
+            "minutes": 4
+          },
+          {
+            "id": "t-e2624302",
+            "number": 5,
+            "name": "Groot and the Great Prophecy",
+            "date": "2023-09-06",
+            "minutes": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t015",
+    "name": "She-Hulk: Attorney at Law",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source15",
+    "reason": "Disney includes this nine-part Marvel Studios comedy in the MCU guide.",
+    "aliases": [
+      "She Hulk",
+      "She-Hulk Attorney at Law"
+    ],
+    "connection": "Bruce Banner trains his cousin Jennifer, and Matt Murdock visits Los Angeles.",
+    "seasons": [
+      {
+        "id": "t015s1",
+        "number": 1,
+        "phase": 4,
+        "story": 5900,
+        "episodes": [
+          {
+            "id": "t-e2354151",
+            "number": 1,
+            "name": "A Normal Amount of Rage",
+            "date": "2022-08-18",
+            "minutes": 38
+          },
+          {
+            "id": "t-e2354144",
+            "number": 2,
+            "name": "Superhuman Law",
+            "date": "2022-08-25",
+            "minutes": 28
+          },
+          {
+            "id": "t-e2354142",
+            "number": 3,
+            "name": "The People vs. Emil Blonsky",
+            "date": "2022-09-01",
+            "minutes": 35
+          },
+          {
+            "id": "t-e2354141",
+            "number": 4,
+            "name": "Is This Not Real Magic?",
+            "date": "2022-09-08",
+            "minutes": 34
+          },
+          {
+            "id": "t-e2354145",
+            "number": 5,
+            "name": "Mean, Green, and Straight Poured into These Jeans",
+            "date": "2022-09-15",
+            "minutes": 31
+          },
+          {
+            "id": "t-e2354146",
+            "number": 6,
+            "name": "Just Jen",
+            "date": "2022-09-22",
+            "minutes": 29
+          },
+          {
+            "id": "t-e2354148",
+            "number": 7,
+            "name": "The Retreat",
+            "date": "2022-09-29",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2354150",
+            "number": 8,
+            "name": "Ribbit and Rip it",
+            "date": "2022-10-06",
+            "minutes": 34
+          },
+          {
+            "id": "t-e2328682",
+            "number": 9,
+            "name": "Whose Show Is This?",
+            "date": "2022-10-13",
+            "minutes": 35
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t016",
+    "name": "Secret Invasion",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source16",
+    "reason": "Disney includes the Marvel Studios limited series in its MCU guide.",
+    "connection": "Nick Fury and Talos return after Captain Marvel and Spider-Man: Far From Home.",
+    "seasons": [
+      {
+        "id": "t016s1",
+        "number": 1,
+        "phase": 5,
+        "story": 6700,
+        "episodes": [
+          {
+            "id": "t-e2513565",
+            "number": 1,
+            "name": "Resurrection",
+            "date": "2023-06-21",
+            "minutes": 55
+          },
+          {
+            "id": "t-e2514248",
+            "number": 2,
+            "name": "Promises",
+            "date": "2023-06-28",
+            "minutes": 58
+          },
+          {
+            "id": "t-e2514249",
+            "number": 3,
+            "name": "Betrayed",
+            "date": "2023-07-05",
+            "minutes": 42
+          },
+          {
+            "id": "t-e2514250",
+            "number": 4,
+            "name": "Beloved",
+            "date": "2023-07-12",
+            "minutes": 36
+          },
+          {
+            "id": "t-e2514251",
+            "number": 5,
+            "name": "Harvest",
+            "date": "2023-07-19",
+            "minutes": 37
+          },
+          {
+            "id": "t-e2514252",
+            "number": 6,
+            "name": "Home",
+            "date": "2023-07-26",
+            "minutes": 36
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t017",
+    "name": "Echo",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu"
+    ],
+    "scope": "core",
+    "source": "t-source17",
+    "reason": "This Marvel Spotlight series has a place on the Disney+ MCU timeline.",
+    "aliases": [
+      "Marvel Spotlight Echo"
+    ],
+    "connection": "The series follows Maya Lopez after the events of Hawkeye.",
+    "seasons": [
+      {
+        "id": "t017s1",
+        "number": 1,
+        "phase": 5,
+        "story": 5800,
+        "episodes": [
+          {
+            "id": "t-e2680293",
+            "number": 1,
+            "name": "Chafa",
+            "date": "2024-01-09",
+            "minutes": 49
+          },
+          {
+            "id": "t-e2680266",
+            "number": 2,
+            "name": "Lowak",
+            "date": "2024-01-09",
+            "minutes": 39
+          },
+          {
+            "id": "t-e2680267",
+            "number": 3,
+            "name": "Tuklo",
+            "date": "2024-01-09",
+            "minutes": 42
+          },
+          {
+            "id": "t-e2680269",
+            "number": 4,
+            "name": "Taloa",
+            "date": "2024-01-09",
+            "minutes": 38
+          },
+          {
+            "id": "t-e2680270",
+            "number": 5,
+            "name": "Maya",
+            "date": "2024-01-09",
+            "minutes": 35
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t018",
+    "name": "Agatha All Along",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source18",
+    "reason": "Disney includes this Marvel Television series in the MCU guide.",
+    "aliases": [
+      "Agatha House of Harkness",
+      "Agatha Coven of Chaos"
+    ],
+    "connection": "Agatha’s story picks up in Westview following WandaVision.",
+    "seasons": [
+      {
+        "id": "t018s1",
+        "number": 1,
+        "phase": 5,
+        "story": 7200,
+        "episodes": [
+          {
+            "id": "t-e2869513",
+            "number": 1,
+            "name": "Seekest Thou the Road",
+            "date": "2024-09-18",
+            "minutes": 40
+          },
+          {
+            "id": "t-e2869514",
+            "number": 2,
+            "name": "Circle Sewn with Fate Unlock Thy Hidden Gate",
+            "date": "2024-09-18",
+            "minutes": 42
+          },
+          {
+            "id": "t-e2975675",
+            "number": 3,
+            "name": "Through Many Miles of Tricks and Trials",
+            "date": "2024-09-25",
+            "minutes": 36
+          },
+          {
+            "id": "t-e2975676",
+            "number": 4,
+            "name": "If I Can't Reach You Let My Song Teach You",
+            "date": "2024-10-02",
+            "minutes": 41
+          },
+          {
+            "id": "t-e2975677",
+            "number": 5,
+            "name": "Darkest Hour, Wake Thy Power",
+            "date": "2024-10-09",
+            "minutes": 30
+          },
+          {
+            "id": "t-e2975678",
+            "number": 6,
+            "name": "Familiar by Thy Side",
+            "date": "2024-10-16",
+            "minutes": 47
+          },
+          {
+            "id": "t-e2982007",
+            "number": 7,
+            "name": "Death's Hand in Mine",
+            "date": "2024-10-23",
+            "minutes": 35
+          },
+          {
+            "id": "t-e2982008",
+            "number": 8,
+            "name": "Follow Me My Friend To Glory at the End",
+            "date": "2024-10-30",
+            "minutes": 46
+          },
+          {
+            "id": "t-e2982009",
+            "number": 9,
+            "name": "Maiden Mother Crone",
+            "date": "2024-10-30",
+            "minutes": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t019",
+    "name": "Daredevil: Born Again",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "television",
+      "daredevil"
+    ],
+    "scope": "core",
+    "source": "t-source19",
+    "reason": "The Disney+ MCU timeline lists both released seasons separately from the Netflix run.",
+    "aliases": [
+      "DD Born Again",
+      "DDBA"
+    ],
+    "connection": "Matt Murdock and Wilson Fisk continue their conflict from the original Daredevil series.",
+    "ongoing": true,
+    "seasons": [
+      {
+        "id": "t019s1",
+        "number": 1,
+        "phase": 5,
+        "story": 7400,
+        "episodes": [
+          {
+            "id": "t-e3031760",
+            "number": 1,
+            "name": "Heaven’s Half Hour",
+            "date": "2025-03-04",
+            "minutes": 58
+          },
+          {
+            "id": "t-e3147630",
+            "number": 2,
+            "name": "Optics",
+            "date": "2025-03-04",
+            "minutes": 47
+          },
+          {
+            "id": "t-e3160192",
+            "number": 3,
+            "name": "The Hollow of His Hand",
+            "date": "2025-03-11",
+            "minutes": 44
+          },
+          {
+            "id": "t-e3160193",
+            "number": 4,
+            "name": "Sic Semper Systema",
+            "date": "2025-03-18",
+            "minutes": 52
+          },
+          {
+            "id": "t-e3160194",
+            "number": 5,
+            "name": "With Interest",
+            "date": "2025-03-25",
+            "minutes": 40
+          },
+          {
+            "id": "t-e3160195",
+            "number": 6,
+            "name": "Excessive Force",
+            "date": "2025-03-25",
+            "minutes": 42
+          },
+          {
+            "id": "t-e3160197",
+            "number": 7,
+            "name": "Art for Art’s Sake",
+            "date": "2025-04-01",
+            "minutes": 40
+          },
+          {
+            "id": "t-e3160198",
+            "number": 8,
+            "name": "Isle of Joy",
+            "date": "2025-04-08",
+            "minutes": 49
+          },
+          {
+            "id": "t-e3160200",
+            "number": 9,
+            "name": "Straight to Hell",
+            "date": "2025-04-15",
+            "minutes": 57
+          }
+        ]
+      },
+      {
+        "id": "t019s2",
+        "number": 2,
+        "phase": 6,
+        "story": 7900,
+        "episodes": [
+          {
+            "id": "t-e3449248",
+            "number": 1,
+            "name": "The Northern Star",
+            "date": "2026-03-24",
+            "minutes": 51
+          },
+          {
+            "id": "t-e3562592",
+            "number": 2,
+            "name": "Shoot the Moon",
+            "date": "2026-03-31",
+            "minutes": 46
+          },
+          {
+            "id": "t-e3562593",
+            "number": 3,
+            "name": "The Scales & the Sword",
+            "date": "2026-03-31",
+            "minutes": 47
+          },
+          {
+            "id": "t-e3562594",
+            "number": 4,
+            "name": "Gloves Off",
+            "date": "2026-04-07",
+            "minutes": 51
+          },
+          {
+            "id": "t-e3562595",
+            "number": 5,
+            "name": "The Grand Design",
+            "date": "2026-04-14",
+            "minutes": 50
+          },
+          {
+            "id": "t-e3562596",
+            "number": 6,
+            "name": "Requiem",
+            "date": "2026-04-21",
+            "minutes": 49
+          },
+          {
+            "id": "t-e3562597",
+            "number": 7,
+            "name": "The Hateful Darkness",
+            "date": "2026-04-28",
+            "minutes": 44
+          },
+          {
+            "id": "t-e3562598",
+            "number": 8,
+            "name": "The Southern Cross",
+            "date": "2026-05-05",
+            "minutes": 51
+          }
+        ]
+      },
+      {
+        "id": "t019s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "t019s3u01",
+            "number": 1
+          },
+          {
+            "id": "t019s3u02",
+            "number": 2
+          },
+          {
+            "id": "t019s3u03",
+            "number": 3
+          },
+          {
+            "id": "t019s3u04",
+            "number": 4
+          },
+          {
+            "id": "t019s3u05",
+            "number": 5
+          },
+          {
+            "id": "t019s3u06",
+            "number": 6
+          },
+          {
+            "id": "t019s3u07",
+            "number": 7
+          },
+          {
+            "id": "t019s3u08",
+            "number": 8
+          }
+        ],
+        "phase": 6
+      }
+    ]
+  },
+  {
+    "id": "t020",
+    "name": "Ironheart",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source20",
+    "reason": "This six-part Marvel Television series appears in the Disney+ MCU timeline.",
+    "aliases": [
+      "Iron Heart"
+    ],
+    "connection": "Riri Williams returns after Black Panther: Wakanda Forever.",
+    "seasons": [
+      {
+        "id": "t020s1",
+        "number": 1,
+        "phase": 5,
+        "story": 6200,
+        "episodes": [
+          {
+            "id": "t-e3040314",
+            "number": 1,
+            "name": "Take Me Home",
+            "date": "2025-06-24",
+            "minutes": 41
+          },
+          {
+            "id": "t-e3041369",
+            "number": 2,
+            "name": "Will the Real Natalie Please Stand Up?",
+            "date": "2025-06-24",
+            "minutes": 50
+          },
+          {
+            "id": "t-e3041370",
+            "number": 3,
+            "name": "We in Danger, Girl",
+            "date": "2025-06-24",
+            "minutes": 56
+          },
+          {
+            "id": "t-e3278249",
+            "number": 4,
+            "name": "Bad Magic",
+            "date": "2025-07-01",
+            "minutes": 53
+          },
+          {
+            "id": "t-e3278258",
+            "number": 5,
+            "name": "Karma's a Glitch",
+            "date": "2025-07-01",
+            "minutes": 60
+          },
+          {
+            "id": "t-e3278268",
+            "number": 6,
+            "name": "The Past Is the Past",
+            "date": "2025-07-01",
+            "minutes": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t021",
+    "name": "Eyes of Wakanda",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "animation"
+    ],
+    "scope": "core",
+    "source": "t-source21",
+    "reason": "Disney places this animated anthology at the opening of its MCU viewing order.",
+    "aliases": [
+      "Eyes Of Wakanda"
+    ],
+    "connection": "The anthology follows Wakandan missions across several eras. Its viewing position groups the four stories together.",
+    "seasons": [
+      {
+        "id": "t021s1",
+        "number": 1,
+        "phase": 6,
+        "story": 100,
+        "episodes": [
+          {
+            "id": "t-e3040319",
+            "number": 1,
+            "name": "Into the Lion's Den",
+            "date": "2025-08-01",
+            "minutes": 31
+          },
+          {
+            "id": "t-e3041375",
+            "number": 2,
+            "name": "Legends and Lies",
+            "date": "2025-08-01",
+            "minutes": 31
+          },
+          {
+            "id": "t-e3041376",
+            "number": 3,
+            "name": "Lost and Found",
+            "date": "2025-08-01",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3041377",
+            "number": 4,
+            "name": "The Last Panther",
+            "date": "2025-08-01",
+            "minutes": 29
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t022",
+    "name": "Marvel Zombies",
+    "format": "series",
+    "continuity": "MCU · alternate stories",
+    "collections": [
+      "mcu",
+      "animation"
+    ],
+    "scope": "core",
+    "source": "t-source22",
+    "reason": "Disney identifies this four-part Marvel Animation story as an alternate MCU scenario.",
+    "aliases": [
+      "Marvel Animation Zombies"
+    ],
+    "connection": "Disney describes a new exploration of the outbreak in What If...? season one, episode five. Details differ between the two stories.",
+    "seasons": [
+      {
+        "id": "t022s1",
+        "number": 1,
+        "phase": 6,
+        "story": 4700,
+        "episodes": [
+          {
+            "id": "t-e3257653",
+            "number": 1,
+            "name": "Episode 1",
+            "date": "2025-09-24",
+            "minutes": 37
+          },
+          {
+            "id": "t-e3331134",
+            "number": 2,
+            "name": "Episode 2",
+            "date": "2025-09-24",
+            "minutes": 33
+          },
+          {
+            "id": "t-e3331135",
+            "number": 3,
+            "name": "Episode 3",
+            "date": "2025-09-24",
+            "minutes": 32
+          },
+          {
+            "id": "t-e3331136",
+            "number": 4,
+            "name": "Episode 4",
+            "date": "2025-09-24",
+            "minutes": 31
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t023",
+    "name": "Your Friendly Neighborhood Spider-Man",
+    "format": "series",
+    "continuity": "Animated Spider-Man",
+    "collections": [
+      "animation",
+      "spider"
+    ],
+    "scope": "optional",
+    "source": "t-source23",
+    "reason": "Disney places this animated retelling outside the MCU. Its links to the films are thematic.",
+    "aliases": [
+      "Spider-Man Freshman Year",
+      "Spider-Man Sophomore Year",
+      "YFNSM"
+    ],
+    "connection": "The series reimagines Peter’s high-school years with Norman Osborn as a mentor. It does not establish a meeting with the film version of Peter.",
+    "ongoing": true,
+    "seasons": [
+      {
+        "id": "t023s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e3040313",
+            "number": 1,
+            "name": "Amazing Fantasy",
+            "date": "2025-01-29",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3115593",
+            "number": 2,
+            "name": "The Parker Luck",
+            "date": "2025-01-29",
+            "minutes": 29
+          },
+          {
+            "id": "t-e3115594",
+            "number": 3,
+            "name": "Secret Identity Crisis",
+            "date": "2025-02-05",
+            "minutes": 32
+          },
+          {
+            "id": "t-e3115595",
+            "number": 4,
+            "name": "Hitting the Big Time",
+            "date": "2025-02-05",
+            "minutes": 33
+          },
+          {
+            "id": "t-e3115596",
+            "number": 5,
+            "name": "The Unicorn Unleashed",
+            "date": "2025-02-05",
+            "minutes": 31
+          },
+          {
+            "id": "t-e3115597",
+            "number": 6,
+            "name": "Duel with the Devil",
+            "date": "2025-02-12",
+            "minutes": 29
+          },
+          {
+            "id": "t-e3115598",
+            "number": 7,
+            "name": "Scorpion Rising",
+            "date": "2025-02-12",
+            "minutes": 29
+          },
+          {
+            "id": "t-e3115599",
+            "number": 8,
+            "name": "Tangled Web",
+            "date": "2025-02-12",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3115600",
+            "number": 9,
+            "name": "Hero or Menace",
+            "date": "2025-02-19",
+            "minutes": 31
+          },
+          {
+            "id": "t-e3115601",
+            "number": 10,
+            "name": "If This Be My Destiny...",
+            "date": "2025-02-19",
+            "minutes": 33
+          }
+        ]
+      },
+      {
+        "id": "t023s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "t-e3784253",
+            "number": 1,
+            "date": "2027-01-13"
+          },
+          {
+            "id": "t023s2u02",
+            "number": 2
+          },
+          {
+            "id": "t023s2u03",
+            "number": 3
+          },
+          {
+            "id": "t023s2u04",
+            "number": 4
+          },
+          {
+            "id": "t023s2u05",
+            "number": 5
+          },
+          {
+            "id": "t023s2u06",
+            "number": 6
+          },
+          {
+            "id": "t023s2u07",
+            "number": 7
+          },
+          {
+            "id": "t023s2u08",
+            "number": 8
+          },
+          {
+            "id": "t023s2u09",
+            "number": 9
+          },
+          {
+            "id": "t023s2u10",
+            "number": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t024",
+    "name": "Wonder Man",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source24",
+    "reason": "This eight-part Marvel Spotlight series appears in the Disney+ MCU timeline.",
+    "aliases": [
+      "Marvel Spotlight Wonder Man"
+    ],
+    "connection": "Trevor Slattery returns after Iron Man 3, All Hail the King and Shang-Chi.",
+    "seasons": [
+      {
+        "id": "t024s1",
+        "number": 1,
+        "phase": 6,
+        "story": 7800,
+        "episodes": [
+          {
+            "id": "t-e3394714",
+            "number": 1,
+            "name": "Matinee",
+            "date": "2026-01-27",
+            "minutes": 35
+          },
+          {
+            "id": "t-e3521230",
+            "number": 2,
+            "name": "Self-Tape",
+            "date": "2026-01-27",
+            "minutes": 34
+          },
+          {
+            "id": "t-e3521231",
+            "number": 3,
+            "name": "Pacoima",
+            "date": "2026-01-27",
+            "minutes": 34
+          },
+          {
+            "id": "t-e3521232",
+            "number": 4,
+            "name": "Doorman",
+            "date": "2026-01-27",
+            "minutes": 32
+          },
+          {
+            "id": "t-e3521233",
+            "number": 5,
+            "name": "Found Footage",
+            "date": "2026-01-27",
+            "minutes": 25
+          },
+          {
+            "id": "t-e3521234",
+            "number": 6,
+            "name": "Callback",
+            "date": "2026-01-27",
+            "minutes": 36
+          },
+          {
+            "id": "t-e3521235",
+            "number": 7,
+            "name": "Kathy Friedman",
+            "date": "2026-01-27",
+            "minutes": 35
+          },
+          {
+            "id": "t-e3521236",
+            "number": 8,
+            "name": "Yucca Valley",
+            "date": "2026-01-27",
+            "minutes": 34
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t025",
+    "name": "X-Men '97",
+    "format": "series",
+    "continuity": "X-Men animated",
+    "collections": [
+      "animation",
+      "mutants"
+    ],
+    "scope": "optional",
+    "source": "t-source25",
+    "reason": "Disney identifies this as a continuation of the 1990s animated series. An MCU crossover remains unverified.",
+    "aliases": [
+      "X-Men 1997",
+      "X-Men 97"
+    ],
+    "connection": "The story picks up after the original X-Men cartoon. A Watcher cameo alone cannot confirm that this is the same Watcher as in What If...?",
+    "ongoing": true,
+    "seasons": [
+      {
+        "id": "t025s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e2760697",
+            "number": 1,
+            "name": "To Me, My X-Men",
+            "date": "2024-03-20",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2791747",
+            "number": 2,
+            "name": "Mutant Liberation Begins",
+            "date": "2024-03-20",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2791748",
+            "number": 3,
+            "name": "Fire Made Flesh",
+            "date": "2024-03-27",
+            "minutes": 32
+          },
+          {
+            "id": "t-e2791749",
+            "number": 4,
+            "name": "Motendo / Lifedeath - Part 1",
+            "date": "2024-04-03",
+            "minutes": 29
+          },
+          {
+            "id": "t-e2791750",
+            "number": 5,
+            "name": "Remember It",
+            "date": "2024-04-10",
+            "minutes": 36
+          },
+          {
+            "id": "t-e2791751",
+            "number": 6,
+            "name": "Lifedeath - Part 2",
+            "date": "2024-04-17",
+            "minutes": 33
+          },
+          {
+            "id": "t-e2791752",
+            "number": 7,
+            "name": "Bright Eyes",
+            "date": "2024-04-24",
+            "minutes": 34
+          },
+          {
+            "id": "t-e2791753",
+            "number": 8,
+            "name": "Tolerance is Extinction - Part 1",
+            "date": "2024-05-01",
+            "minutes": 34
+          },
+          {
+            "id": "t-e2791754",
+            "number": 9,
+            "name": "Tolerance is Extinction - Part 2",
+            "date": "2024-05-08",
+            "minutes": 31
+          },
+          {
+            "id": "t-e2791755",
+            "number": 10,
+            "name": "Tolerance is Extinction - Part 3",
+            "date": "2024-05-15",
+            "minutes": 42
+          }
+        ]
+      },
+      {
+        "id": "t025s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "t-e3626980",
+            "number": 1,
+            "name": "Days of Past Future",
+            "date": "2026-07-01",
+            "minutes": 33
+          },
+          {
+            "id": "t-e3651107",
+            "number": 2,
+            "name": "A Force to be Reckoned With",
+            "date": "2026-07-01",
+            "minutes": 29
+          },
+          {
+            "id": "t-e3651108",
+            "number": 3,
+            "name": "Rise of Apocalypse – Part 1",
+            "date": "2026-07-01",
+            "minutes": 29
+          },
+          {
+            "id": "t-e3652065",
+            "number": 4,
+            "name": "Rise of Apocalypse – Part 2",
+            "date": "2026-07-08",
+            "minutes": 35
+          },
+          {
+            "id": "t-e3652066",
+            "number": 5,
+            "name": "Weapon X, Lies, and DVDs",
+            "date": "2026-07-15",
+            "minutes": 31
+          },
+          {
+            "id": "t-e3652067",
+            "number": 6,
+            "name": "Danger.exe",
+            "date": "2026-07-22",
+            "minutes": 33
+          },
+          {
+            "id": "t-e3652068",
+            "number": 7,
+            "name": "Strange Land, Savage Heart",
+            "date": "2026-07-29",
+            "minutes": 30
+          },
+          {
+            "id": "t-e3652069",
+            "number": 8,
+            "name": "The Dead Man's Hand",
+            "date": "2026-08-05",
+            "minutes": 34
+          },
+          {
+            "id": "t-e3652070",
+            "number": 9,
+            "name": "Survival of the Fittest",
+            "date": "2026-08-12",
+            "minutes": 32
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t026",
+    "name": "VisionQuest",
+    "format": "series",
+    "continuity": "MCU",
+    "collections": [
+      "mcu",
+      "television"
+    ],
+    "scope": "core",
+    "source": "t-source26",
+    "reason": "Disney identifies this limited series as part of the MCU.",
+    "aliases": [
+      "Vision Quest"
+    ],
+    "connection": "VisionQuest closes Disney’s trilogy beginning with WandaVision and continuing through Agatha All Along.",
+    "seasons": [
+      {
+        "id": "t026s1",
+        "number": 1,
+        "phase": 6,
+        "story": 8100,
+        "episodes": [
+          {
+            "id": "t-e3616304",
+            "number": 1,
+            "name": "No Strings",
+            "date": "2026-10-13",
+            "minutes": 53
+          },
+          {
+            "id": "t-e3616305",
+            "number": 2,
+            "name": "Theseus",
+            "date": "2026-10-13",
+            "minutes": 45
+          },
+          {
+            "id": "t-e3616306",
+            "number": 3,
+            "name": "Reboot",
+            "date": "2026-10-20",
+            "minutes": 52
+          },
+          {
+            "id": "t-e3616307",
+            "number": 4,
+            "name": "Malware",
+            "date": "2026-10-20",
+            "minutes": 48
+          },
+          {
+            "id": "t-e3616308",
+            "number": 5,
+            "name": "Firewall",
+            "date": "2026-10-27",
+            "minutes": 46
+          },
+          {
+            "id": "t-e3616309",
+            "number": 6,
+            "name": "Deadlock",
+            "date": "2026-10-27",
+            "minutes": 54
+          },
+          {
+            "id": "t-e3616310",
+            "number": 7,
+            "name": "Immolation",
+            "date": "2026-11-03",
+            "minutes": 62
+          },
+          {
+            "id": "t-e3616311",
+            "number": 8,
+            "name": "Forever",
+            "date": "2026-11-10",
+            "minutes": 69
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t027",
+    "name": "Agents of S.H.I.E.L.D.",
+    "format": "series",
+    "continuity": "ABC • disputed",
+    "collections": [
+      "television",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "t-source27",
+    "reason": "A confirmed film tie-in earns a place in the goal. The full series’ timeline is disputed.",
+    "aliases": [
+      "Marvel's Agents of S.H.I.E.L.D.",
+      "Agents of SHIELD",
+      "AoS",
+      "Shield"
+    ],
+    "connection": "Marvel’s Uprising promotion explicitly ties the first season to the fallout of Captain America: The Winter Soldier. The later seasons diverge from the films.",
+    "seasons": [
+      {
+        "id": "t027s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e1643",
+            "number": 1,
+            "name": "Pilot",
+            "date": "2013-09-24",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1644",
+            "number": 2,
+            "name": "0-8-4",
+            "date": "2013-10-01",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1645",
+            "number": 3,
+            "name": "The Asset",
+            "date": "2013-10-08",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1646",
+            "number": 4,
+            "name": "Eye Spy",
+            "date": "2013-10-15",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1647",
+            "number": 5,
+            "name": "Girl in the Flower Dress",
+            "date": "2013-10-22",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1648",
+            "number": 6,
+            "name": "FZZT",
+            "date": "2013-11-05",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1649",
+            "number": 7,
+            "name": "The Hub",
+            "date": "2013-11-12",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1650",
+            "number": 8,
+            "name": "The Well",
+            "date": "2013-11-19",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1651",
+            "number": 9,
+            "name": "Repairs",
+            "date": "2013-11-26",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1652",
+            "number": 10,
+            "name": "The Bridge",
+            "date": "2013-12-10",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1653",
+            "number": 11,
+            "name": "The Magical Place",
+            "date": "2014-01-07",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1654",
+            "number": 12,
+            "name": "Seeds",
+            "date": "2014-01-14",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1655",
+            "number": 13,
+            "name": "T.R.A.C.K.S.",
+            "date": "2014-02-04",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1656",
+            "number": 14,
+            "name": "T.A.H.I.T.I.",
+            "date": "2014-03-04",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1657",
+            "number": 15,
+            "name": "Yes Men",
+            "date": "2014-03-11",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1658",
+            "number": 16,
+            "name": "End of the Beginning",
+            "date": "2014-04-01",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1659",
+            "number": 17,
+            "name": "Turn, Turn, Turn",
+            "date": "2014-04-08",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1660",
+            "number": 18,
+            "name": "Providence",
+            "date": "2014-04-15",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1661",
+            "number": 19,
+            "name": "The Only Light in the Darkness",
+            "date": "2014-04-22",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1662",
+            "number": 20,
+            "name": "Nothing Personal",
+            "date": "2014-04-29",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1663",
+            "number": 21,
+            "name": "Ragtag",
+            "date": "2014-05-06",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1664",
+            "number": 22,
+            "name": "Beginning of the End",
+            "date": "2014-05-13",
+            "minutes": 43
+          }
+        ]
+      },
+      {
+        "id": "t027s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "t-e1665",
+            "number": 1,
+            "name": "Shadows",
+            "date": "2014-09-23",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1666",
+            "number": 2,
+            "name": "Heavy Is the Head",
+            "date": "2014-09-30",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1667",
+            "number": 3,
+            "name": "Making Friends and Influencing People",
+            "date": "2014-10-07",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1668",
+            "number": 4,
+            "name": "Face My Enemy",
+            "date": "2014-10-14",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1669",
+            "number": 5,
+            "name": "A Hen in the Wolf House",
+            "date": "2014-10-21",
+            "minutes": 43
+          },
+          {
+            "id": "t-e14416",
+            "number": 6,
+            "name": "A Fractured House",
+            "date": "2014-10-28",
+            "minutes": 42
+          },
+          {
+            "id": "t-e38906",
+            "number": 7,
+            "name": "The Writing on the Wall",
+            "date": "2014-11-11",
+            "minutes": 43
+          },
+          {
+            "id": "t-e39407",
+            "number": 8,
+            "name": "The Things We Bury",
+            "date": "2014-11-18",
+            "minutes": 43
+          },
+          {
+            "id": "t-e45238",
+            "number": 9,
+            "name": "...Ye Who Enter Here",
+            "date": "2014-12-02",
+            "minutes": 43
+          },
+          {
+            "id": "t-e45239",
+            "number": 10,
+            "name": "What They Become",
+            "date": "2014-12-09",
+            "minutes": 43
+          },
+          {
+            "id": "t-e46274",
+            "number": 11,
+            "name": "Aftershocks",
+            "date": "2015-03-03",
+            "minutes": 43
+          },
+          {
+            "id": "t-e141795",
+            "number": 12,
+            "name": "Who You Really Are",
+            "date": "2015-03-10",
+            "minutes": 42
+          },
+          {
+            "id": "t-e141796",
+            "number": 13,
+            "name": "One of Us",
+            "date": "2015-03-17",
+            "minutes": 43
+          },
+          {
+            "id": "t-e142346",
+            "number": 14,
+            "name": "Love in the Time of HYDRA",
+            "date": "2015-03-24",
+            "minutes": 43
+          },
+          {
+            "id": "t-e142347",
+            "number": 15,
+            "name": "One Door Closes",
+            "date": "2015-03-31",
+            "minutes": 43
+          },
+          {
+            "id": "t-e151461",
+            "number": 16,
+            "name": "Afterlife",
+            "date": "2015-04-07",
+            "minutes": 43
+          },
+          {
+            "id": "t-e151462",
+            "number": 17,
+            "name": "Melinda",
+            "date": "2015-04-14",
+            "minutes": 43
+          },
+          {
+            "id": "t-e153323",
+            "number": 18,
+            "name": "The Frenemy of My Enemy",
+            "date": "2015-04-21",
+            "minutes": 43
+          },
+          {
+            "id": "t-e153395",
+            "number": 19,
+            "name": "The Dirty Half Dozen",
+            "date": "2015-04-28",
+            "minutes": 41
+          },
+          {
+            "id": "t-e153396",
+            "number": 20,
+            "name": "Scars",
+            "date": "2015-05-05",
+            "minutes": 43
+          },
+          {
+            "id": "t-e153397",
+            "number": 21,
+            "name": "S.O.S.: Part 1",
+            "date": "2015-05-12",
+            "minutes": 43
+          },
+          {
+            "id": "t-e153398",
+            "number": 22,
+            "name": "S.O.S.: Part 2",
+            "date": "2015-05-12",
+            "minutes": 43
+          }
+        ]
+      },
+      {
+        "id": "t027s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "t-e167570",
+            "number": 1,
+            "name": "Laws of Nature",
+            "date": "2015-09-29",
+            "minutes": 43
+          },
+          {
+            "id": "t-e250013",
+            "number": 2,
+            "name": "Purpose in the Machine",
+            "date": "2015-10-06",
+            "minutes": 43
+          },
+          {
+            "id": "t-e280706",
+            "number": 3,
+            "name": "A Wanted (Inhu)man",
+            "date": "2015-10-13",
+            "minutes": 41
+          },
+          {
+            "id": "t-e334512",
+            "number": 4,
+            "name": "Devils You Know",
+            "date": "2015-10-20",
+            "minutes": 43
+          },
+          {
+            "id": "t-e363110",
+            "number": 5,
+            "name": "4,722 Hours",
+            "date": "2015-10-27",
+            "minutes": 43
+          },
+          {
+            "id": "t-e379111",
+            "number": 6,
+            "name": "Among Us Hide…",
+            "date": "2015-11-03",
+            "minutes": 43
+          },
+          {
+            "id": "t-e400123",
+            "number": 7,
+            "name": "Chaos Theory",
+            "date": "2015-11-10",
+            "minutes": 43
+          },
+          {
+            "id": "t-e406992",
+            "number": 8,
+            "name": "Many Heads, One Tale",
+            "date": "2015-11-17",
+            "minutes": 43
+          },
+          {
+            "id": "t-e461933",
+            "number": 9,
+            "name": "Closure",
+            "date": "2015-12-01",
+            "minutes": 43
+          },
+          {
+            "id": "t-e461934",
+            "number": 10,
+            "name": "Maveth",
+            "date": "2015-12-08",
+            "minutes": 43
+          },
+          {
+            "id": "t-e470641",
+            "number": 11,
+            "name": "Bouncing Back",
+            "date": "2016-03-08",
+            "minutes": 43
+          },
+          {
+            "id": "t-e628886",
+            "number": 12,
+            "name": "The Inside Man",
+            "date": "2016-03-15",
+            "minutes": 43
+          },
+          {
+            "id": "t-e637838",
+            "number": 13,
+            "name": "Parting Shot",
+            "date": "2016-03-22",
+            "minutes": 43
+          },
+          {
+            "id": "t-e637839",
+            "number": 14,
+            "name": "Watchdogs",
+            "date": "2016-03-29",
+            "minutes": 42
+          },
+          {
+            "id": "t-e663303",
+            "number": 15,
+            "name": "Spacetime",
+            "date": "2016-04-05",
+            "minutes": 43
+          },
+          {
+            "id": "t-e663305",
+            "number": 16,
+            "name": "Paradise Lost",
+            "date": "2016-04-12",
+            "minutes": 43
+          },
+          {
+            "id": "t-e686681",
+            "number": 17,
+            "name": "The Team",
+            "date": "2016-04-19",
+            "minutes": 43
+          },
+          {
+            "id": "t-e692367",
+            "number": 18,
+            "name": "The Singularity",
+            "date": "2016-04-26",
+            "minutes": 43
+          },
+          {
+            "id": "t-e692368",
+            "number": 19,
+            "name": "Failed Experiments",
+            "date": "2016-05-03",
+            "minutes": 41
+          },
+          {
+            "id": "t-e692369",
+            "number": 20,
+            "name": "Emancipation",
+            "date": "2016-05-10",
+            "minutes": 43
+          },
+          {
+            "id": "t-e692370",
+            "number": 21,
+            "name": "Absolution",
+            "date": "2016-05-17",
+            "minutes": 43
+          },
+          {
+            "id": "t-e692371",
+            "number": 22,
+            "name": "Ascension",
+            "date": "2016-05-17",
+            "minutes": 43
+          }
+        ]
+      },
+      {
+        "id": "t027s4",
+        "number": 4,
+        "episodes": [
+          {
+            "id": "t-e848217",
+            "number": 1,
+            "name": "The Ghost",
+            "date": "2016-09-20",
+            "minutes": 43
+          },
+          {
+            "id": "t-e887967",
+            "number": 2,
+            "name": "Meet the New Boss",
+            "date": "2016-09-27",
+            "minutes": 43
+          },
+          {
+            "id": "t-e887968",
+            "number": 3,
+            "name": "Uprising",
+            "date": "2016-10-11",
+            "minutes": 44
+          },
+          {
+            "id": "t-e887969",
+            "number": 4,
+            "name": "Let Me Stand Next to Your Fire",
+            "date": "2016-10-18",
+            "minutes": 44
+          },
+          {
+            "id": "t-e945961",
+            "number": 5,
+            "name": "Lockup",
+            "date": "2016-10-25",
+            "minutes": 43
+          },
+          {
+            "id": "t-e961165",
+            "number": 6,
+            "name": "The Good Samaritan",
+            "date": "2016-11-01",
+            "minutes": 43
+          },
+          {
+            "id": "t-e978673",
+            "number": 7,
+            "name": "Deals with Our Devils",
+            "date": "2016-11-29",
+            "minutes": 44
+          },
+          {
+            "id": "t-e995494",
+            "number": 8,
+            "name": "The Laws of Inferno Dynamics",
+            "date": "2016-12-06",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1008012",
+            "number": 9,
+            "name": "Broken Promises",
+            "date": "2017-01-10",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1026483",
+            "number": 10,
+            "name": "The Patriot",
+            "date": "2017-01-17",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1029665",
+            "number": 11,
+            "name": "Wake Up",
+            "date": "2017-01-24",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1039837",
+            "number": 12,
+            "name": "Hot Potato Soup",
+            "date": "2017-01-31",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1029667",
+            "number": 13,
+            "name": "BOOM",
+            "date": "2017-02-07",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1029668",
+            "number": 14,
+            "name": "The Man Behind the Shield",
+            "date": "2017-02-14",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1056672",
+            "number": 15,
+            "name": "Self Control",
+            "date": "2017-02-21",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1076018",
+            "number": 16,
+            "name": "What If...",
+            "date": "2017-04-04",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1109704",
+            "number": 17,
+            "name": "Identity and Change",
+            "date": "2017-04-11",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1117442",
+            "number": 18,
+            "name": "No Regrets",
+            "date": "2017-04-18",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1117443",
+            "number": 19,
+            "name": "All the Madame's Men",
+            "date": "2017-04-25",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1117444",
+            "number": 20,
+            "name": "Farewell, Cruel World!",
+            "date": "2017-05-02",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1117445",
+            "number": 21,
+            "name": "The Return",
+            "date": "2017-05-09",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1117446",
+            "number": 22,
+            "name": "World's End",
+            "date": "2017-05-16",
+            "minutes": 44
+          }
+        ]
+      },
+      {
+        "id": "t027s5",
+        "number": 5,
+        "episodes": [
+          {
+            "id": "t-e1327188",
+            "number": 1,
+            "name": "Orientation (Part One)",
+            "date": "2017-12-01",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1354781",
+            "number": 2,
+            "name": "Orientation (Part Two)",
+            "date": "2017-12-01",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1357412",
+            "number": 3,
+            "name": "A Life Spent",
+            "date": "2017-12-08",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1359476",
+            "number": 4,
+            "name": "A Life Earned",
+            "date": "2017-12-15",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1359477",
+            "number": 5,
+            "name": "Rewind",
+            "date": "2017-12-22",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1369076",
+            "number": 6,
+            "name": "Fun & Games",
+            "date": "2018-01-05",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1369077",
+            "number": 7,
+            "name": "Together or Not at All",
+            "date": "2018-01-12",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1369078",
+            "number": 8,
+            "name": "The Last Day",
+            "date": "2018-01-19",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1369079",
+            "number": 9,
+            "name": "Best Laid Plans",
+            "date": "2018-01-26",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1388410",
+            "number": 10,
+            "name": "Past Life",
+            "date": "2018-02-02",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1369081",
+            "number": 11,
+            "name": "All the Comforts of Home",
+            "date": "2018-03-02",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1369082",
+            "number": 12,
+            "name": "The Real Deal",
+            "date": "2018-03-09",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1415224",
+            "number": 13,
+            "name": "Principia",
+            "date": "2018-03-16",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1418891",
+            "number": 14,
+            "name": "The Devil Complex",
+            "date": "2018-03-23",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1422615",
+            "number": 15,
+            "name": "Rise and Shine",
+            "date": "2018-03-30",
+            "minutes": 44
+          },
+          {
+            "id": "t-e1427045",
+            "number": 16,
+            "name": "Inside Voices",
+            "date": "2018-04-06",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1431607",
+            "number": 17,
+            "name": "The Honeymoon",
+            "date": "2018-04-13",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1436806",
+            "number": 18,
+            "name": "All Roads Lead…",
+            "date": "2018-04-20",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1440707",
+            "number": 19,
+            "name": "Option Two",
+            "date": "2018-04-27",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1445218",
+            "number": 20,
+            "name": "The One Who Will Save Us All",
+            "date": "2018-05-04",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1445219",
+            "number": 21,
+            "name": "The Force of Gravity",
+            "date": "2018-05-11",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1445220",
+            "number": 22,
+            "name": "The End",
+            "date": "2018-05-18",
+            "minutes": 43
+          }
+        ]
+      },
+      {
+        "id": "t027s6",
+        "number": 6,
+        "episodes": [
+          {
+            "id": "t-e1499431",
+            "number": 1,
+            "name": "Missing Pieces",
+            "date": "2019-05-10",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1645659",
+            "number": 2,
+            "name": "Window of Opportunity",
+            "date": "2019-05-17",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1645660",
+            "number": 3,
+            "name": "Fear and Loathing on the Planet of Kitson",
+            "date": "2019-05-24",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1648578",
+            "number": 4,
+            "name": "Code Yellow",
+            "date": "2019-05-31",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1648579",
+            "number": 5,
+            "name": "The Other Thing",
+            "date": "2019-06-14",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1648344",
+            "number": 6,
+            "name": "Inescapable",
+            "date": "2019-06-21",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1664981",
+            "number": 7,
+            "name": "Toldja",
+            "date": "2019-06-28",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1668279",
+            "number": 8,
+            "name": "Collision Course (Part I)",
+            "date": "2019-07-05",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1668280",
+            "number": 9,
+            "name": "Collision Course (Part II)",
+            "date": "2019-07-12",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1668558",
+            "number": 10,
+            "name": "Leap",
+            "date": "2019-07-19",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1672839",
+            "number": 11,
+            "name": "From the Ashes",
+            "date": "2019-07-26",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1673318",
+            "number": 12,
+            "name": "The Sign",
+            "date": "2019-08-02",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1678212",
+            "number": 13,
+            "name": "New Life",
+            "date": "2019-08-02",
+            "minutes": 43
+          }
+        ]
+      },
+      {
+        "id": "t027s7",
+        "number": 7,
+        "episodes": [
+          {
+            "id": "t-e1839278",
+            "number": 1,
+            "name": "The New Deal",
+            "date": "2020-05-27",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839329",
+            "number": 2,
+            "name": "Know Your Onions",
+            "date": "2020-06-03",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1839330",
+            "number": 3,
+            "name": "Alien Commies from the Future!",
+            "date": "2020-06-10",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1839331",
+            "number": 4,
+            "name": "Out of the Past",
+            "date": "2020-06-17",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839332",
+            "number": 5,
+            "name": "A Trout in the Milk",
+            "date": "2020-06-24",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1839333",
+            "number": 6,
+            "name": "Adapt or Die",
+            "date": "2020-07-01",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839334",
+            "number": 7,
+            "name": "The Totally Excellent Adventures of Mack and the D",
+            "date": "2020-07-08",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839335",
+            "number": 8,
+            "name": "After, Before",
+            "date": "2020-07-15",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1839336",
+            "number": 9,
+            "name": "As I Have Always Been",
+            "date": "2020-07-22",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839337",
+            "number": 10,
+            "name": "Stolen",
+            "date": "2020-07-29",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1839338",
+            "number": 11,
+            "name": "Brand New Day",
+            "date": "2020-08-05",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839339",
+            "number": 12,
+            "name": "The End Is at Hand",
+            "date": "2020-08-12",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1839340",
+            "number": 13,
+            "name": "What We're Fighting For",
+            "date": "2020-08-12",
+            "minutes": 43
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t028",
+    "name": "Agent Carter",
+    "format": "series",
+    "continuity": "ABC • disputed",
+    "collections": [
+      "television",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "t-source28",
+    "reason": "A confirmed character crossover earns a place in the goal. The series’ timeline is disputed.",
+    "aliases": [
+      "Marvel's Agent Carter",
+      "Agent Carter ABC",
+      "Peggy Carter series"
+    ],
+    "connection": "The Russo brothers confirmed bringing Agent Carter’s Edwin Jarvis to Avengers: Endgame. The MCU timeline’s Agent Carter entry refers to the separate One-Shot.",
+    "seasons": [
+      {
+        "id": "t028s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e40907",
+            "number": 1,
+            "name": "Now Is Not the End",
+            "date": "2015-01-06",
+            "minutes": 43
+          },
+          {
+            "id": "t-e102478",
+            "number": 2,
+            "name": "Bridge and Tunnel",
+            "date": "2015-01-06",
+            "minutes": 41
+          },
+          {
+            "id": "t-e102479",
+            "number": 3,
+            "name": "Time and Tide",
+            "date": "2015-01-13",
+            "minutes": 41
+          },
+          {
+            "id": "t-e103727",
+            "number": 4,
+            "name": "The Blitzkrieg Button",
+            "date": "2015-01-27",
+            "minutes": 41
+          },
+          {
+            "id": "t-e103728",
+            "number": 5,
+            "name": "The Iron Ceiling",
+            "date": "2015-02-03",
+            "minutes": 43
+          },
+          {
+            "id": "t-e103729",
+            "number": 6,
+            "name": "A Sin to Err",
+            "date": "2015-02-10",
+            "minutes": 41
+          },
+          {
+            "id": "t-e103730",
+            "number": 7,
+            "name": "Snafu",
+            "date": "2015-02-17",
+            "minutes": 41
+          },
+          {
+            "id": "t-e103731",
+            "number": 8,
+            "name": "Valediction",
+            "date": "2015-02-24",
+            "minutes": 43
+          }
+        ]
+      },
+      {
+        "id": "t028s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "t-e470630",
+            "number": 1,
+            "name": "The Lady in the Lake",
+            "date": "2016-01-19",
+            "minutes": 42
+          },
+          {
+            "id": "t-e538529",
+            "number": 2,
+            "name": "A View in the Dark",
+            "date": "2016-01-19",
+            "minutes": 43
+          },
+          {
+            "id": "t-e538530",
+            "number": 3,
+            "name": "Better Angels",
+            "date": "2016-01-26",
+            "minutes": 43
+          },
+          {
+            "id": "t-e570396",
+            "number": 4,
+            "name": "Smoke & Mirrors",
+            "date": "2016-02-02",
+            "minutes": 43
+          },
+          {
+            "id": "t-e581527",
+            "number": 5,
+            "name": "The Atomic Job",
+            "date": "2016-02-09",
+            "minutes": 42
+          },
+          {
+            "id": "t-e591584",
+            "number": 6,
+            "name": "Life of the Party",
+            "date": "2016-02-16",
+            "minutes": 43
+          },
+          {
+            "id": "t-e597701",
+            "number": 7,
+            "name": "Monsters",
+            "date": "2016-02-16",
+            "minutes": 43
+          },
+          {
+            "id": "t-e597702",
+            "number": 8,
+            "name": "The Edge of Mystery",
+            "date": "2016-02-23",
+            "minutes": 43
+          },
+          {
+            "id": "t-e597703",
+            "number": 9,
+            "name": "A Little Song and Dance",
+            "date": "2016-02-23",
+            "minutes": 42
+          },
+          {
+            "id": "t-e597704",
+            "number": 10,
+            "name": "Hollywood Ending",
+            "date": "2016-03-01",
+            "minutes": 41
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t029",
+    "name": "Inhumans",
+    "format": "series",
+    "continuity": "ABC • disputed",
+    "collections": [
+      "television",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "t-source29",
+    "reason": "A similar film character leaves the link between this ABC series and the MCU unconfirmed.",
+    "aliases": [
+      "Marvel's Inhumans"
+    ],
+    "connection": "Black Bolt in Doctor Strange in the Multiverse of Madness belongs to another reality. Reusing the same performer cannot establish that this version came from the ABC series.",
+    "seasons": [
+      {
+        "id": "t029s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e992915",
+            "number": 1,
+            "name": "Behold... The Inhumans",
+            "date": "2017-09-29",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1229506",
+            "number": 2,
+            "name": "Those Who Would Destroy Us",
+            "date": "2017-09-29",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1301179",
+            "number": 3,
+            "name": "Divide and Conquer",
+            "date": "2017-10-06",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1301180",
+            "number": 4,
+            "name": "Make Way for... Medusa",
+            "date": "2017-10-13",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1301181",
+            "number": 5,
+            "name": "Something Inhuman This Way Comes",
+            "date": "2017-10-20",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1301182",
+            "number": 6,
+            "name": "The Gentleman's Name Is Gorgon",
+            "date": "2017-10-27",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1301183",
+            "number": 7,
+            "name": "Havoc in the Hidden Land",
+            "date": "2017-11-03",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1301186",
+            "number": 8,
+            "name": "... And Finally: Black Bolt",
+            "date": "2017-11-10",
+            "minutes": 43
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t030",
+    "name": "Cloak & Dagger",
+    "format": "series",
+    "continuity": "Marvel TV · young adult",
+    "collections": [
+      "television",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "t-source30",
+    "reason": "A Marvel Television crossover is documented. Its place in the MCU remains disputed.",
+    "aliases": [
+      "Marvel's Cloak & Dagger",
+      "Cloak and Dagger"
+    ],
+    "connection": "Tandy and Tyrone return in Runaways season three. Their crossover links those shows without establishing a main-timeline appearance.",
+    "seasons": [
+      {
+        "id": "t030s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e1392574",
+            "number": 1,
+            "name": "First Light",
+            "date": "2018-06-07",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1392575",
+            "number": 2,
+            "name": "Suicide Sprints",
+            "date": "2018-06-07",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1447816",
+            "number": 3,
+            "name": "Stained Glass",
+            "date": "2018-06-14",
+            "minutes": 40
+          },
+          {
+            "id": "t-e1447817",
+            "number": 4,
+            "name": "Call/Response",
+            "date": "2018-06-21",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1472013",
+            "number": 5,
+            "name": "Princeton Offense",
+            "date": "2018-06-28",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1472023",
+            "number": 6,
+            "name": "Funhouse Mirrors",
+            "date": "2018-07-05",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1472024",
+            "number": 7,
+            "name": "Lotus Eaters",
+            "date": "2018-07-12",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1472025",
+            "number": 8,
+            "name": "Ghost Stories",
+            "date": "2018-07-19",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1472026",
+            "number": 9,
+            "name": "Back Breaker",
+            "date": "2018-07-26",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1472027",
+            "number": 10,
+            "name": "Colony Collapse",
+            "date": "2018-08-02",
+            "minutes": 42
+          }
+        ]
+      },
+      {
+        "id": "t030s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "t-e1605111",
+            "number": 1,
+            "name": "Restless Energy",
+            "date": "2019-04-04",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1605112",
+            "number": 2,
+            "name": "White Lines",
+            "date": "2019-04-04",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1618698",
+            "number": 3,
+            "name": "Shadow Selves",
+            "date": "2019-04-11",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1618699",
+            "number": 4,
+            "name": "Rabbit Hold",
+            "date": "2019-04-18",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1618700",
+            "number": 5,
+            "name": "Alignment Chart",
+            "date": "2019-04-25",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1637552",
+            "number": 6,
+            "name": "B Sides",
+            "date": "2019-05-02",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1637553",
+            "number": 7,
+            "name": "Vikingtown Sound",
+            "date": "2019-05-09",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1637555",
+            "number": 8,
+            "name": "Two Player",
+            "date": "2019-05-16",
+            "minutes": 42
+          },
+          {
+            "id": "t-e1637554",
+            "number": 9,
+            "name": "Blue Note",
+            "date": "2019-05-23",
+            "minutes": 41
+          },
+          {
+            "id": "t-e1637556",
+            "number": 10,
+            "name": "Level Up",
+            "date": "2019-05-30",
+            "minutes": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t031",
+    "name": "Runaways",
+    "format": "series",
+    "continuity": "Marvel TV · young adult",
+    "collections": [
+      "television",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "t-source31",
+    "reason": "A Marvel Television crossover is documented. Its place in the MCU remains disputed.",
+    "aliases": [
+      "Marvel's Runaways"
+    ],
+    "connection": "The third season brings in Tandy and Tyrone from Cloak & Dagger. The crossover establishes a link between those series.",
+    "seasons": [
+      {
+        "id": "t031s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e914876",
+            "number": 1,
+            "name": "Reunion",
+            "date": "2017-11-21",
+            "minutes": 53
+          },
+          {
+            "id": "t-e1282610",
+            "number": 2,
+            "name": "Rewind",
+            "date": "2017-11-21",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1344022",
+            "number": 3,
+            "name": "Destiny",
+            "date": "2017-11-21",
+            "minutes": 46
+          },
+          {
+            "id": "t-e1355314",
+            "number": 4,
+            "name": "Fifteen",
+            "date": "2017-11-28",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1363305",
+            "number": 5,
+            "name": "Kingdom",
+            "date": "2017-12-05",
+            "minutes": 47
+          },
+          {
+            "id": "t-e1363710",
+            "number": 6,
+            "name": "Metamorphosis",
+            "date": "2017-12-12",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1363711",
+            "number": 7,
+            "name": "Refraction",
+            "date": "2017-12-19",
+            "minutes": 54
+          },
+          {
+            "id": "t-e1371822",
+            "number": 8,
+            "name": "Tsunami",
+            "date": "2017-12-26",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1371824",
+            "number": 9,
+            "name": "Doomsday",
+            "date": "2018-01-02",
+            "minutes": 45
+          },
+          {
+            "id": "t-e1371825",
+            "number": 10,
+            "name": "Hostile",
+            "date": "2018-01-09",
+            "minutes": 60
+          }
+        ]
+      },
+      {
+        "id": "t031s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "t-e1513084",
+            "number": 1,
+            "name": "Gimme Shelter",
+            "date": "2018-12-21",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1514917",
+            "number": 2,
+            "name": "Radio On",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514918",
+            "number": 3,
+            "name": "Double Zeros",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514919",
+            "number": 4,
+            "name": "Old School",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514920",
+            "number": 5,
+            "name": "Rock Bottom",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514921",
+            "number": 6,
+            "name": "Bury Another",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514922",
+            "number": 7,
+            "name": "Last Rites",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514923",
+            "number": 8,
+            "name": "Past Life",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514924",
+            "number": 9,
+            "name": "Big Shot",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514925",
+            "number": 10,
+            "name": "Hostile Takeover",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514926",
+            "number": 11,
+            "name": "Last Waltz",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514927",
+            "number": 12,
+            "name": "Earth Angel",
+            "date": "2018-12-21",
+            "minutes": 60
+          },
+          {
+            "id": "t-e1514928",
+            "number": 13,
+            "name": "Split Up",
+            "date": "2018-12-21",
+            "minutes": 60
+          }
+        ]
+      },
+      {
+        "id": "t031s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "t-e1688613",
+            "number": 1,
+            "name": "Smoke and Mirrors",
+            "date": "2019-12-13",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1728055",
+            "number": 2,
+            "name": "The Great Escape",
+            "date": "2019-12-13",
+            "minutes": 45
+          },
+          {
+            "id": "t-e1728056",
+            "number": 3,
+            "name": "Lord of Lies",
+            "date": "2019-12-13",
+            "minutes": 51
+          },
+          {
+            "id": "t-e1728058",
+            "number": 4,
+            "name": "Rite of Thunder",
+            "date": "2019-12-13",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1728059",
+            "number": 5,
+            "name": "Enter the Dreamland",
+            "date": "2019-12-13",
+            "minutes": 48
+          },
+          {
+            "id": "t-e1728061",
+            "number": 6,
+            "name": "Merry Meet Again",
+            "date": "2019-12-13",
+            "minutes": 49
+          },
+          {
+            "id": "t-e1728062",
+            "number": 7,
+            "name": "Left-Hand Path",
+            "date": "2019-12-13",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1728063",
+            "number": 8,
+            "name": "Devil's Torture Chamber",
+            "date": "2019-12-13",
+            "minutes": 43
+          },
+          {
+            "id": "t-e1728064",
+            "number": 9,
+            "name": "The Broken Circle",
+            "date": "2019-12-13",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1728065",
+            "number": 10,
+            "name": "Cheat the Gallows",
+            "date": "2019-12-13",
+            "minutes": 49
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t032",
+    "name": "Helstrom",
+    "format": "series",
+    "continuity": "Helstrom",
+    "collections": [
+      "television",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "t-source32",
+    "reason": "Hulu released this Marvel Television adaptation. Its place in the MCU remains unconfirmed.",
+    "aliases": [
+      "Hellstrom"
+    ],
+    "seasons": [
+      {
+        "id": "t032s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t-e1902942",
+            "number": 1,
+            "name": "Mother's Little Helpers",
+            "date": "2020-10-16",
+            "minutes": 56
+          },
+          {
+            "id": "t-e1902943",
+            "number": 2,
+            "name": "Viaticum",
+            "date": "2020-10-16",
+            "minutes": 48
+          },
+          {
+            "id": "t-e1902944",
+            "number": 3,
+            "name": "The One Who Got Away",
+            "date": "2020-10-16",
+            "minutes": 45
+          },
+          {
+            "id": "t-e1902945",
+            "number": 4,
+            "name": "Containment",
+            "date": "2020-10-16",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1902946",
+            "number": 5,
+            "name": "Committed",
+            "date": "2020-10-16",
+            "minutes": 45
+          },
+          {
+            "id": "t-e1902947",
+            "number": 6,
+            "name": "Leviathan",
+            "date": "2020-10-16",
+            "minutes": 48
+          },
+          {
+            "id": "t-e1902948",
+            "number": 7,
+            "name": "Scars",
+            "date": "2020-10-16",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1902949",
+            "number": 8,
+            "name": "Underneath",
+            "date": "2020-10-16",
+            "minutes": 50
+          },
+          {
+            "id": "t-e1902950",
+            "number": 9,
+            "name": "Vessels",
+            "date": "2020-10-16",
+            "minutes": 52
+          },
+          {
+            "id": "t-e1902951",
+            "number": 10,
+            "name": "Hell Storm",
+            "date": "2020-10-16",
+            "minutes": 54
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t033",
+    "name": "Marvel Zombies: Winter Soldier",
+    "format": "series",
+    "continuity": "MCU · alternate stories",
+    "collections": [
+      "mcu",
+      "animation",
+      "specials"
+    ],
+    "scope": "core",
+    "source": "t-source33",
+    "reason": "Marvel announced this two-part animated event for Halloween 2027. Exact dates are pending.",
+    "ongoing": true,
+    "seasons": [
+      {
+        "id": "t033s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t033s1u01",
+            "number": 1
+          },
+          {
+            "id": "t033s1u02",
+            "number": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t034",
+    "name": "Marvel Zombies: Fist of Khonshu",
+    "format": "series",
+    "continuity": "MCU · alternate stories",
+    "collections": [
+      "mcu",
+      "animation",
+      "specials"
+    ],
+    "scope": "core",
+    "source": "t-source34",
+    "reason": "Marvel announced this two-part animated event for Halloween 2028. Exact dates are pending.",
+    "ongoing": true,
+    "seasons": [
+      {
+        "id": "t034s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t034s1u01",
+            "number": 1
+          },
+          {
+            "id": "t034s1u02",
+            "number": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t035",
+    "name": "Marvel Zombies: The Last Guardian",
+    "format": "series",
+    "continuity": "MCU · alternate stories",
+    "collections": [
+      "mcu",
+      "animation",
+      "specials"
+    ],
+    "scope": "core",
+    "source": "t-source35",
+    "reason": "Marvel announced this two-part animated event for Halloween 2029. Exact dates are pending.",
+    "ongoing": true,
+    "seasons": [
+      {
+        "id": "t035s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "t035s1u01",
+            "number": 1
+          },
+          {
+            "id": "t035s1u02",
+            "number": 2
+          }
+        ]
+      }
+    ]
+  }
+]

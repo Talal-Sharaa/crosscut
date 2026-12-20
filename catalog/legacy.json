@@ -1,0 +1,3300 @@
+[
+  {
+    "id": "x455",
+    "name": "Blade: The Series",
+    "aliases": [
+      "Blade 2006",
+      "Blade House of Chthon",
+      "Blade TV",
+      "Blade The House of Chthon"
+    ],
+    "format": "series",
+    "continuity": "Blade · New Line",
+    "collections": [
+      "blade",
+      "legacy"
+    ],
+    "scope": "linked",
+    "source": "x-455",
+    "reason": "The 2006 television sequel continues the New Line film series.",
+    "connection": "David Goyer continued the story after Blade: Trinity with Kirk Jones in the role. Wesley Snipes returns as Blade in Deadpool & Wolverine. The series belongs to that earlier film family.",
+    "seasons": [
+      {
+        "id": "x455s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe42571",
+            "number": 1,
+            "name": "Pilot, Part 1",
+            "date": "2006-06-28",
+            "minutes": 44
+          },
+          {
+            "id": "xe42572",
+            "number": 2,
+            "name": "Pilot, Part 2",
+            "date": "2006-06-28",
+            "minutes": 44
+          },
+          {
+            "id": "xe42573",
+            "number": 3,
+            "name": "Death Goes On",
+            "date": "2006-07-05",
+            "minutes": 45
+          },
+          {
+            "id": "xe42574",
+            "number": 4,
+            "name": "Descent",
+            "date": "2006-07-12",
+            "minutes": 43
+          },
+          {
+            "id": "xe42575",
+            "number": 5,
+            "name": "Bloodlines",
+            "date": "2006-07-19",
+            "minutes": 43
+          },
+          {
+            "id": "xe42576",
+            "number": 6,
+            "name": "The Evil Within",
+            "date": "2006-07-26",
+            "minutes": 44
+          },
+          {
+            "id": "xe42577",
+            "number": 7,
+            "name": "Delivery",
+            "date": "2006-08-02",
+            "minutes": 42
+          },
+          {
+            "id": "xe42578",
+            "number": 8,
+            "name": "Sacrifice",
+            "date": "2006-08-09",
+            "minutes": 42
+          },
+          {
+            "id": "xe42579",
+            "number": 9,
+            "name": "Turn of the Screw",
+            "date": "2006-08-16",
+            "minutes": 45
+          },
+          {
+            "id": "xe42580",
+            "number": 10,
+            "name": "Angels & Demons",
+            "date": "2006-08-23",
+            "minutes": 45
+          },
+          {
+            "id": "xe42581",
+            "number": 11,
+            "name": "Hunters",
+            "date": "2006-08-30",
+            "minutes": 45
+          },
+          {
+            "id": "xe42582",
+            "number": 12,
+            "name": "Monsters",
+            "date": "2006-09-06",
+            "minutes": 45
+          },
+          {
+            "id": "xe42583",
+            "number": 13,
+            "name": "Conclave",
+            "date": "2006-09-13",
+            "minutes": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x472",
+    "name": "X-Men: The Animated Series",
+    "aliases": [
+      "X-Men",
+      "X-Men 1992",
+      "X-Men TAS",
+      "XTAS"
+    ],
+    "format": "series",
+    "continuity": "X-Men animated continuity",
+    "collections": [
+      "mutants",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-472",
+    "reason": "Disney confirms the 1992 series and its revival share a story. A direct link to the MCU remains unconfirmed.",
+    "connection": "X-Men ’97 continues immediately after Graduation Day. Director Jake Castorena left open whether its Watcher is the one from What If…?.",
+    "seasons": [
+      {
+        "id": "x472s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe43169",
+            "number": 1,
+            "name": "Night of the Sentinels Part I",
+            "date": "1992-10-31",
+            "minutes": 21
+          },
+          {
+            "id": "xe43170",
+            "number": 2,
+            "name": "Night of the Sentinels Part II",
+            "date": "1992-11-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe43171",
+            "number": 3,
+            "name": "Enter Magneto",
+            "date": "1992-11-27",
+            "minutes": 21
+          },
+          {
+            "id": "xe43172",
+            "number": 4,
+            "name": "Deadly Reunions",
+            "date": "1993-01-23",
+            "minutes": 21
+          },
+          {
+            "id": "xe43173",
+            "number": 5,
+            "name": "Captive Hearts",
+            "date": "1993-01-30",
+            "minutes": 22
+          },
+          {
+            "id": "xe43174",
+            "number": 6,
+            "name": "Cold Vengeance",
+            "date": "1993-02-06",
+            "minutes": 22
+          },
+          {
+            "id": "xe1984102",
+            "number": 7,
+            "name": "Slave Island",
+            "date": "1993-02-13",
+            "minutes": 21
+          },
+          {
+            "id": "xe43177",
+            "number": 8,
+            "name": "The Cure",
+            "date": "1993-02-20",
+            "minutes": 22
+          },
+          {
+            "id": "xe43178",
+            "number": 9,
+            "name": "Come the Apocalypse",
+            "date": "1993-02-27",
+            "minutes": 21
+          },
+          {
+            "id": "xe43176",
+            "number": 10,
+            "name": "The Unstoppable Juggernaut",
+            "date": "1993-03-06",
+            "minutes": 22
+          },
+          {
+            "id": "xe43179",
+            "number": 11,
+            "name": "Days of Future Past Part I",
+            "date": "1993-03-13",
+            "minutes": 21
+          },
+          {
+            "id": "xe43180",
+            "number": 12,
+            "name": "Days of Future Past Part II",
+            "date": "1993-03-20",
+            "minutes": 22
+          },
+          {
+            "id": "xe43181",
+            "number": 13,
+            "name": "The Final Decision",
+            "date": "1993-03-27",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "x472s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe43182",
+            "number": 1,
+            "name": "Till Death Do Us Part, Part One",
+            "date": "1993-10-23",
+            "minutes": 22
+          },
+          {
+            "id": "xe43183",
+            "number": 2,
+            "name": "Till Death Do Us Part, Part Two",
+            "date": "1993-10-30",
+            "minutes": 21
+          },
+          {
+            "id": "xe43184",
+            "number": 3,
+            "name": "Whatever It Takes",
+            "date": "1993-11-06",
+            "minutes": 22
+          },
+          {
+            "id": "xe43185",
+            "number": 4,
+            "name": "Red Dawn",
+            "date": "1993-11-13",
+            "minutes": 22
+          },
+          {
+            "id": "xe43186",
+            "number": 5,
+            "name": "Repo Man",
+            "date": "1993-11-20",
+            "minutes": 22
+          },
+          {
+            "id": "xe43187",
+            "number": 6,
+            "name": "X-Ternally Yours",
+            "date": "1993-12-04",
+            "minutes": 22
+          },
+          {
+            "id": "xe43188",
+            "number": 7,
+            "name": "Time Fugitives - Part One",
+            "date": "1993-12-11",
+            "minutes": 22
+          },
+          {
+            "id": "xe43189",
+            "number": 8,
+            "name": "Time Fugitives - Part Two",
+            "date": "1993-12-18",
+            "minutes": 22
+          },
+          {
+            "id": "xe43190",
+            "number": 9,
+            "name": "A Rogue's Tale",
+            "date": "1994-01-08",
+            "minutes": 22
+          },
+          {
+            "id": "xe43191",
+            "number": 10,
+            "name": "Beauty & the Beast",
+            "date": "1994-01-15",
+            "minutes": 22
+          },
+          {
+            "id": "xe43192",
+            "number": 11,
+            "name": "Mojovision",
+            "date": "1994-02-05",
+            "minutes": 22
+          },
+          {
+            "id": "xe43193",
+            "number": 12,
+            "name": "Reunion - Part One",
+            "date": "1994-02-12",
+            "minutes": 22
+          },
+          {
+            "id": "xe43194",
+            "number": 13,
+            "name": "Reunion - Part Two",
+            "date": "1994-02-19",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "x472s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "xe43195",
+            "number": 1,
+            "name": "Out of the Past - Part I",
+            "date": "1994-07-29",
+            "minutes": 22
+          },
+          {
+            "id": "xe43196",
+            "number": 2,
+            "name": "Out of the Past - Part II",
+            "date": "1994-08-05",
+            "minutes": 22
+          },
+          {
+            "id": "xe43197",
+            "number": 3,
+            "name": "The Phoenix Saga - Part I Sacrifice",
+            "date": "1994-09-05",
+            "minutes": 22
+          },
+          {
+            "id": "xe43198",
+            "number": 4,
+            "name": "The Phoenix Saga - Part II The Dark Shroud",
+            "date": "1994-09-06",
+            "minutes": 21
+          },
+          {
+            "id": "xe43199",
+            "number": 5,
+            "name": "The Phoenix Saga - Part III Cry of the Banshee",
+            "date": "1994-09-07",
+            "minutes": 22
+          },
+          {
+            "id": "xe43200",
+            "number": 6,
+            "name": "The Phoenix Saga - Part IV The Starjammers",
+            "date": "1994-09-08",
+            "minutes": 22
+          },
+          {
+            "id": "xe43201",
+            "number": 7,
+            "name": "The Phoenix Saga - Part V Child of Light",
+            "date": "1994-09-09",
+            "minutes": 21
+          },
+          {
+            "id": "xe43202",
+            "number": 8,
+            "name": "Savage Land, Strange Heart - Part One",
+            "date": "1994-09-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe43203",
+            "number": 9,
+            "name": "Savage Land, Strange Heart - Part Two",
+            "date": "1994-09-17",
+            "minutes": 22
+          },
+          {
+            "id": "xe43204",
+            "number": 10,
+            "name": "Obsession",
+            "date": "1994-09-24",
+            "minutes": 21
+          },
+          {
+            "id": "xe43205",
+            "number": 11,
+            "name": "The Dark Phoenix - Part I Dazzled",
+            "date": "1994-11-12",
+            "minutes": 21
+          },
+          {
+            "id": "xe43206",
+            "number": 12,
+            "name": "The Dark Phoenix - Part II The Inner Circle",
+            "date": "1994-11-12",
+            "minutes": 22
+          },
+          {
+            "id": "xe43207",
+            "number": 13,
+            "name": "The Dark Phoenix - Part III The Dark Phoenix",
+            "date": "1994-11-19",
+            "minutes": 21
+          },
+          {
+            "id": "xe43208",
+            "number": 14,
+            "name": "The Dark Phoenix - Part IV The Fate of the Phoenix",
+            "date": "1994-11-26",
+            "minutes": 21
+          },
+          {
+            "id": "xe43209",
+            "number": 15,
+            "name": "Cold Comfort",
+            "date": "1995-02-04",
+            "minutes": 21
+          },
+          {
+            "id": "xe43210",
+            "number": 16,
+            "name": "Orphan's End",
+            "date": "1995-02-25",
+            "minutes": 21
+          },
+          {
+            "id": "xe43211",
+            "number": 17,
+            "name": "The Juggernaut Returns",
+            "date": "1995-05-06",
+            "minutes": 21
+          },
+          {
+            "id": "xe43212",
+            "number": 18,
+            "name": "Nightcrawler",
+            "date": "1995-05-13",
+            "minutes": 21
+          },
+          {
+            "id": "xe43213",
+            "number": 19,
+            "name": "Weapon X, Lies, and Video Tape",
+            "date": "1995-06-11",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "x472s4",
+        "number": 4,
+        "episodes": [
+          {
+            "id": "xe43214",
+            "number": 1,
+            "name": "One Man's Worth - Part 1",
+            "date": "1995-09-09",
+            "minutes": 22
+          },
+          {
+            "id": "xe43215",
+            "number": 2,
+            "name": "One Man's Worth Part II",
+            "date": "1995-09-16",
+            "minutes": 21
+          },
+          {
+            "id": "xe43216",
+            "number": 3,
+            "name": "Courage",
+            "date": "1995-09-23",
+            "minutes": 22
+          },
+          {
+            "id": "xe43217",
+            "number": 4,
+            "name": "Proteus Part I",
+            "date": "1995-09-30",
+            "minutes": 21
+          },
+          {
+            "id": "xe43218",
+            "number": 5,
+            "name": "Proteus Part II",
+            "date": "1995-10-07",
+            "minutes": 22
+          },
+          {
+            "id": "xe43219",
+            "number": 6,
+            "name": "Sanctuary Part I",
+            "date": "1995-10-21",
+            "minutes": 22
+          },
+          {
+            "id": "xe43220",
+            "number": 7,
+            "name": "Sanctuary Part II",
+            "date": "1995-10-28",
+            "minutes": 22
+          },
+          {
+            "id": "xe43221",
+            "number": 8,
+            "name": "Beyond Good & Evil Part 1",
+            "date": "1995-11-04",
+            "minutes": 21
+          },
+          {
+            "id": "xe43222",
+            "number": 9,
+            "name": "Beyond Good and Evil Part Two",
+            "date": "1995-11-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe43223",
+            "number": 10,
+            "name": "Beyond Good and Evil Part 3",
+            "date": "1995-11-18",
+            "minutes": 21
+          },
+          {
+            "id": "xe43224",
+            "number": 11,
+            "name": "Beyond Good and Evil Part 4",
+            "date": "1995-11-25",
+            "minutes": 21
+          },
+          {
+            "id": "xe43225",
+            "number": 12,
+            "name": "Have Yourself a Morlock Little X-Mas",
+            "date": "1995-12-23",
+            "minutes": 21
+          },
+          {
+            "id": "xe43226",
+            "number": 13,
+            "name": "Lotus and the Steel",
+            "date": "1996-02-03",
+            "minutes": 20
+          },
+          {
+            "id": "xe43227",
+            "number": 14,
+            "name": "Love in Vain",
+            "date": "1996-02-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe43228",
+            "number": 15,
+            "name": "Secrets, Not Long Buried",
+            "date": "1996-02-17",
+            "minutes": 20
+          },
+          {
+            "id": "xe43229",
+            "number": 16,
+            "name": "Xavier Remembers",
+            "date": "1996-04-27",
+            "minutes": 21
+          },
+          {
+            "id": "xe43230",
+            "number": 17,
+            "name": "Family Ties",
+            "date": "1996-05-04",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "x472s5",
+        "number": 5,
+        "episodes": [
+          {
+            "id": "xe43231",
+            "number": 1,
+            "name": "The Phalanx Covenant Part One",
+            "date": "1996-09-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe43232",
+            "number": 2,
+            "name": "The Phalanx Covenant Part II",
+            "date": "1996-09-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe43233",
+            "number": 3,
+            "name": "A Deal with the Devil",
+            "date": "1996-09-14",
+            "minutes": 21
+          },
+          {
+            "id": "xe43234",
+            "number": 4,
+            "name": "No Mutant is an Island",
+            "date": "1996-09-21",
+            "minutes": 21
+          },
+          {
+            "id": "xe43235",
+            "number": 5,
+            "name": "Longshot",
+            "date": "1996-10-05",
+            "minutes": 21
+          },
+          {
+            "id": "xe43236",
+            "number": 6,
+            "name": "Bloodlines",
+            "date": "1996-10-26",
+            "minutes": 21
+          },
+          {
+            "id": "xe43237",
+            "number": 7,
+            "name": "Storm Front Part I",
+            "date": "1996-11-02",
+            "minutes": 21
+          },
+          {
+            "id": "xe43238",
+            "number": 8,
+            "name": "Storm Front Part II",
+            "date": "1996-11-09",
+            "minutes": 21
+          },
+          {
+            "id": "xe43239",
+            "number": 9,
+            "name": "Jubilee's Fairytale Theatre",
+            "date": "1996-11-16",
+            "minutes": 21
+          },
+          {
+            "id": "xe43240",
+            "number": 10,
+            "name": "The Fifth Horseman",
+            "date": "1997-02-08",
+            "minutes": 21
+          },
+          {
+            "id": "xe43241",
+            "number": 11,
+            "name": "Old Soldiers",
+            "date": "1997-02-22",
+            "minutes": 21
+          },
+          {
+            "id": "xe43242",
+            "number": 12,
+            "name": "Hidden Agendas",
+            "date": "1997-09-06",
+            "minutes": 21
+          },
+          {
+            "id": "xe43243",
+            "number": 13,
+            "name": "Descent",
+            "date": "1997-09-13",
+            "minutes": 21
+          },
+          {
+            "id": "xe43244",
+            "number": 14,
+            "name": "Graduation Day",
+            "date": "1997-09-20",
+            "minutes": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x1611",
+    "name": "Spider-Man: The Animated Series",
+    "aliases": [
+      "Spider-Man 1994",
+      "Spider-Man TAS",
+      "Spider-Man",
+      "Spider-Man 94"
+    ],
+    "format": "series",
+    "continuity": "X-Men animated continuity",
+    "collections": [
+      "spider",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-1611",
+    "reason": "This 1994 series shares a story with the animated X-Men. That link stays within the animated continuity.",
+    "connection": "The two-part Mutant Agenda story features the animated X-Men. Writer Beau DeMayo identified the Spider-Man in X-Men ’97 as the 1994 version.",
+    "seasons": [
+      {
+        "id": "x1611s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe141632",
+            "number": 1,
+            "name": "Night of the Lizard",
+            "date": "1994-11-19",
+            "minutes": 20
+          },
+          {
+            "id": "xe141633",
+            "number": 2,
+            "name": "The Spider Slayer",
+            "date": "1995-02-04",
+            "minutes": 21
+          },
+          {
+            "id": "xe141634",
+            "number": 3,
+            "name": "Return of the Spider Slayers",
+            "date": "1995-02-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe141635",
+            "number": 4,
+            "name": "Doctor Octopus: Armed and Dangerous",
+            "date": "1995-02-18",
+            "minutes": 21
+          },
+          {
+            "id": "xe141636",
+            "number": 5,
+            "name": "The Menace of Mysterio",
+            "date": "1995-02-25",
+            "minutes": 20
+          },
+          {
+            "id": "xe141637",
+            "number": 6,
+            "name": "The Sting of the Scorpion",
+            "date": "1995-03-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe141638",
+            "number": 7,
+            "name": "Kraven the Hunter",
+            "date": "1995-04-01",
+            "minutes": 20
+          },
+          {
+            "id": "xe141639",
+            "number": 8,
+            "name": "The Alien Costume, Part One",
+            "date": "1995-04-29",
+            "minutes": 21
+          },
+          {
+            "id": "xe141640",
+            "number": 9,
+            "name": "The Alien Costume, Part Two",
+            "date": "1995-05-06",
+            "minutes": 21
+          },
+          {
+            "id": "xe141641",
+            "number": 10,
+            "name": "The Alien Costume, Part Three",
+            "date": "1995-05-13",
+            "minutes": 21
+          },
+          {
+            "id": "xe141642",
+            "number": 11,
+            "name": "The Hobgoblin, Part One",
+            "date": "1995-05-20",
+            "minutes": 21
+          },
+          {
+            "id": "xe141643",
+            "number": 12,
+            "name": "The Hobgoblin, Part Two",
+            "date": "1995-05-27",
+            "minutes": 21
+          },
+          {
+            "id": "xe141644",
+            "number": 13,
+            "name": "Day of the Chameleon",
+            "date": "1995-06-11",
+            "minutes": 21
+          }
+        ]
+      },
+      {
+        "id": "x1611s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe141645",
+            "number": 1,
+            "name": "Chapter I - The Insidious Six",
+            "date": "1995-09-09",
+            "minutes": 21
+          },
+          {
+            "id": "xe141646",
+            "number": 2,
+            "name": "Chapter II - Battle of the Insidious Six",
+            "date": "1995-09-16",
+            "minutes": 21
+          },
+          {
+            "id": "xe141647",
+            "number": 3,
+            "name": "Chapter III - Hydro-Man",
+            "date": "1995-09-23",
+            "minutes": 21
+          },
+          {
+            "id": "xe141648",
+            "number": 4,
+            "name": "Chapter IV - The Mutant Agenda",
+            "date": "1995-09-30",
+            "minutes": 20
+          },
+          {
+            "id": "xe141649",
+            "number": 5,
+            "name": "Chapter V - Mutants' Revenge",
+            "date": "1995-10-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe141650",
+            "number": 6,
+            "name": "Chapter VI - Morbius",
+            "date": "1995-10-28",
+            "minutes": 21
+          },
+          {
+            "id": "xe141651",
+            "number": 7,
+            "name": "Chapter VII - Enter the Punisher",
+            "date": "1995-11-04",
+            "minutes": 21
+          },
+          {
+            "id": "xe141652",
+            "number": 8,
+            "name": "Chapter VIII - Duel of the Hunters",
+            "date": "1995-11-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe141653",
+            "number": 9,
+            "name": "Chapter XI - Tablet of Time",
+            "date": "1995-11-18",
+            "minutes": 21
+          },
+          {
+            "id": "xe141654",
+            "number": 10,
+            "name": "Chapter XII - Ravages of Time",
+            "date": "1995-11-25",
+            "minutes": 21
+          },
+          {
+            "id": "xe141655",
+            "number": 11,
+            "name": "Chapter IX - Blade, the Vampire Hunter",
+            "date": "1996-02-03",
+            "minutes": 21
+          },
+          {
+            "id": "xe141656",
+            "number": 12,
+            "name": "Chapter X - The Immortal Vampire",
+            "date": "1996-02-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe141657",
+            "number": 13,
+            "name": "Chapter XIII - Shriek of the Vulture",
+            "date": "1996-02-17",
+            "minutes": 21
+          },
+          {
+            "id": "xe141658",
+            "number": 14,
+            "name": "Chapter XIV - The Final Nightmare",
+            "date": "1996-02-24",
+            "minutes": 21
+          }
+        ]
+      },
+      {
+        "id": "x1611s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "xe141659",
+            "number": 1,
+            "name": "Chapter I - Doctor Strange",
+            "date": "1996-04-27",
+            "minutes": 21
+          },
+          {
+            "id": "xe141660",
+            "number": 2,
+            "name": "Chapter II - Make a Wish",
+            "date": "1996-05-04",
+            "minutes": 21
+          },
+          {
+            "id": "xe141661",
+            "number": 3,
+            "name": "Chapter III - Attack of the Octobot",
+            "date": "1996-05-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe141662",
+            "number": 4,
+            "name": "Chapter IV - Enter the Green Goblin",
+            "date": "1996-05-18",
+            "minutes": 21
+          },
+          {
+            "id": "xe141663",
+            "number": 5,
+            "name": "Chapter V - Rocket Racer",
+            "date": "1996-09-14",
+            "minutes": 21
+          },
+          {
+            "id": "xe141664",
+            "number": 6,
+            "name": "Chapter VI - Framed",
+            "date": "1996-09-21",
+            "minutes": 21
+          },
+          {
+            "id": "xe141665",
+            "number": 7,
+            "name": "Chapter VII - The Man Without Fear",
+            "date": "1996-09-28",
+            "minutes": 21
+          },
+          {
+            "id": "xe141666",
+            "number": 8,
+            "name": "Chapter VIII - The Ultimate Slayer",
+            "date": "1996-10-05",
+            "minutes": 21
+          },
+          {
+            "id": "xe141667",
+            "number": 9,
+            "name": "Chapter IX - Tombstone",
+            "date": "1996-10-12",
+            "minutes": 21
+          },
+          {
+            "id": "xe141668",
+            "number": 10,
+            "name": "Chapter XII - The Spot",
+            "date": "1996-10-26",
+            "minutes": 21
+          },
+          {
+            "id": "xe141669",
+            "number": 11,
+            "name": "Chapter X - Venom Returns",
+            "date": "1996-11-02",
+            "minutes": 21
+          },
+          {
+            "id": "xe141670",
+            "number": 12,
+            "name": "Chapter XI - Carnage",
+            "date": "1996-11-09",
+            "minutes": 21
+          },
+          {
+            "id": "xe141671",
+            "number": 13,
+            "name": "Chapter XIII - Goblin War!",
+            "date": "1996-11-16",
+            "minutes": 21
+          },
+          {
+            "id": "xe141672",
+            "number": 14,
+            "name": "Chapter XIV - Turning Point",
+            "date": "1996-11-23",
+            "minutes": 21
+          }
+        ]
+      },
+      {
+        "id": "x1611s4",
+        "number": 4,
+        "episodes": [
+          {
+            "id": "xe141673",
+            "number": 1,
+            "name": "Chapter I - Guilty",
+            "date": "1997-02-01",
+            "minutes": 21
+          },
+          {
+            "id": "xe141674",
+            "number": 2,
+            "name": "Chapter II - The Cat",
+            "date": "1997-02-08",
+            "minutes": 21
+          },
+          {
+            "id": "xe141675",
+            "number": 3,
+            "name": "Chapter III - The Black Cat",
+            "date": "1997-02-15",
+            "minutes": 21
+          },
+          {
+            "id": "xe141676",
+            "number": 4,
+            "name": "Chapter IV - The Return of Kraven",
+            "date": "1997-02-22",
+            "minutes": 21
+          },
+          {
+            "id": "xe141677",
+            "number": 5,
+            "name": "Chapter V - Partners",
+            "date": "1997-05-03",
+            "minutes": 21
+          },
+          {
+            "id": "xe141678",
+            "number": 6,
+            "name": "Chapter VI - The Awakening",
+            "date": "1997-05-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe141679",
+            "number": 7,
+            "name": "Chapter VII - The Vampire Queen",
+            "date": "1997-05-17",
+            "minutes": 21
+          },
+          {
+            "id": "xe141680",
+            "number": 8,
+            "name": "Chapter VIII - The Return of the Green Goblin",
+            "date": "1997-07-12",
+            "minutes": 21
+          },
+          {
+            "id": "xe141681",
+            "number": 9,
+            "name": "Chapter IX - The Haunting of Mary Jane Watson",
+            "date": "1997-07-19",
+            "minutes": 21
+          },
+          {
+            "id": "xe141682",
+            "number": 10,
+            "name": "Chapter X - The Lizard King",
+            "date": "1997-07-26",
+            "minutes": 21
+          },
+          {
+            "id": "xe141683",
+            "number": 11,
+            "name": "Chapter XI - The Prowler",
+            "date": "1997-08-02",
+            "minutes": 21
+          }
+        ]
+      },
+      {
+        "id": "x1611s5",
+        "number": 5,
+        "episodes": [
+          {
+            "id": "xe141684",
+            "number": 1,
+            "name": "The Wedding",
+            "date": "1997-09-12",
+            "minutes": 21
+          },
+          {
+            "id": "xe141685",
+            "number": 2,
+            "name": "Six Forgotten Warriors Chapter I",
+            "date": "1997-09-19",
+            "minutes": 21
+          },
+          {
+            "id": "xe141686",
+            "number": 3,
+            "name": "Six Forgotten Warriors, Chapter II - Unclaimed Legacy",
+            "date": "1997-09-26",
+            "minutes": 21
+          },
+          {
+            "id": "xe141687",
+            "number": 4,
+            "name": "Six Forgotten Warriors, Chapter III - Secrets of the Six",
+            "date": "1997-10-03",
+            "minutes": 21
+          },
+          {
+            "id": "xe141688",
+            "number": 5,
+            "name": "Six Forgotten Warriors, Chapter IV - The Six Fight Again",
+            "date": "1997-10-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe141689",
+            "number": 6,
+            "name": "Six Forgotten Warriors, Chapter V - The Price of Heroism",
+            "date": "1997-10-17",
+            "minutes": 21
+          },
+          {
+            "id": "xe141690",
+            "number": 7,
+            "name": "The Return of Hydro-Man Part One",
+            "date": "1997-10-24",
+            "minutes": 21
+          },
+          {
+            "id": "xe141691",
+            "number": 8,
+            "name": "The Return of Hydro-Man Part Two",
+            "date": "1997-10-31",
+            "minutes": 21
+          },
+          {
+            "id": "xe141692",
+            "number": 9,
+            "name": "Secret Wars, Chapter I - Arrival",
+            "date": "1997-11-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe141693",
+            "number": 10,
+            "name": "Secret Wars, Chapter II - The Gauntlet of the Red Skull",
+            "date": "1997-11-14",
+            "minutes": 21
+          },
+          {
+            "id": "xe141694",
+            "number": 11,
+            "name": "Secret Wars, Chapter III - Doom",
+            "date": "1997-11-21",
+            "minutes": 21
+          },
+          {
+            "id": "xe141695",
+            "number": 12,
+            "name": "Spider Wars, Chapter I - I Really, Really Hate Clones",
+            "date": "1998-01-31",
+            "minutes": 21
+          },
+          {
+            "id": "xe141696",
+            "number": 13,
+            "name": "Spider Wars, Chapter II - Farewell, Spider-Man",
+            "date": "1998-01-31",
+            "minutes": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4240",
+    "name": "Fantastic Four",
+    "aliases": [
+      "Fantastic Four 1994",
+      "The Marvel Action Hour Fantastic Four",
+      "Fantastic Four TAS"
+    ],
+    "format": "series",
+    "continuity": "Fantastic Four animation, 1994",
+    "collections": [
+      "fantastic",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4240",
+    "reason": "A proposed connection to the animated X-Men remains disputed.",
+    "connection": "The team appears in Spider-Man’s Secret Wars. Reports differ on whether those appearances carry over all the events of the 1994 Fantastic Four series.",
+    "seasons": [
+      {
+        "id": "x4240s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe279759",
+            "number": 1,
+            "name": "The Origin of the Fantastic Four (Part 1)",
+            "date": "1994-09-24",
+            "minutes": 22
+          },
+          {
+            "id": "xe279760",
+            "number": 2,
+            "name": "The Origin of the Fantastic Four (Part 2)",
+            "date": "1994-10-01",
+            "minutes": 22
+          },
+          {
+            "id": "xe279761",
+            "number": 3,
+            "name": "Now Comes the Sub-Mariner",
+            "date": "1994-10-08",
+            "minutes": 22
+          },
+          {
+            "id": "xe279762",
+            "number": 4,
+            "name": "Incursion of the Skrulls",
+            "date": "1994-10-15",
+            "minutes": 22
+          },
+          {
+            "id": "xe279763",
+            "number": 5,
+            "name": "The Silver Surfer and the Coming of Galactus (Part 1)",
+            "date": "1994-10-22",
+            "minutes": 22
+          },
+          {
+            "id": "xe279764",
+            "number": 6,
+            "name": "The Silver Surfer and the Coming of Galactus (Part 2)",
+            "date": "1994-10-29",
+            "minutes": 22
+          },
+          {
+            "id": "xe279765",
+            "number": 7,
+            "name": "Super Skrull",
+            "date": "1994-11-05",
+            "minutes": 22
+          },
+          {
+            "id": "xe279766",
+            "number": 8,
+            "name": "The Mask of Doom (Part 1)",
+            "date": "1994-11-12",
+            "minutes": 22
+          },
+          {
+            "id": "xe279767",
+            "number": 9,
+            "name": "The Mask of Doom (Part 2)",
+            "date": "1994-11-19",
+            "minutes": 22
+          },
+          {
+            "id": "xe279768",
+            "number": 10,
+            "name": "The Mask of Doom (Part 3)",
+            "date": "1994-11-26",
+            "minutes": 22
+          },
+          {
+            "id": "xe279769",
+            "number": 11,
+            "name": "Mole Man",
+            "date": "1994-12-03",
+            "minutes": 22
+          },
+          {
+            "id": "xe279770",
+            "number": 12,
+            "name": "Behold the Negative Zone",
+            "date": "1994-12-10",
+            "minutes": 22
+          },
+          {
+            "id": "xe279771",
+            "number": 13,
+            "name": "The Silver Surfer and the Return of Galactus",
+            "date": "1994-12-17",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "x4240s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe279772",
+            "number": 1,
+            "name": "And a Blind Man Shall Lead Them",
+            "date": "1995-09-23",
+            "minutes": 22
+          },
+          {
+            "id": "xe279773",
+            "number": 2,
+            "name": "Inhumans Saga Part 1 \"And the Wind Cries Medusa\"",
+            "date": "1995-09-30",
+            "minutes": 22
+          },
+          {
+            "id": "xe279774",
+            "number": 3,
+            "name": "Inhumans Saga Part 2 \"The Inhumans Among Us\"",
+            "date": "1995-10-07",
+            "minutes": 22
+          },
+          {
+            "id": "xe279775",
+            "number": 4,
+            "name": "Inhumans Saga Part 3 \"Beware the Hidden Land\"",
+            "date": "1995-10-14",
+            "minutes": 22
+          },
+          {
+            "id": "xe279776",
+            "number": 5,
+            "name": "Worlds Within Worlds",
+            "date": "1995-10-21",
+            "minutes": 22
+          },
+          {
+            "id": "xe279777",
+            "number": 6,
+            "name": "To Battle the Living Planet",
+            "date": "1995-11-04",
+            "minutes": 22
+          },
+          {
+            "id": "xe279778",
+            "number": 7,
+            "name": "Prey of the Black Panther",
+            "date": "1995-11-11",
+            "minutes": 22
+          },
+          {
+            "id": "xe279779",
+            "number": 8,
+            "name": "When Calls Galactus",
+            "date": "1995-11-18",
+            "minutes": 22
+          },
+          {
+            "id": "xe279780",
+            "number": 9,
+            "name": "Nightmare in Green",
+            "date": "1995-11-25",
+            "minutes": 22
+          },
+          {
+            "id": "xe279781",
+            "number": 10,
+            "name": "Behold, a Distant Star",
+            "date": "1996-02-03",
+            "minutes": 22
+          },
+          {
+            "id": "xe279782",
+            "number": 11,
+            "name": "Hopelessly Impossible",
+            "date": "1996-02-10",
+            "minutes": 22
+          },
+          {
+            "id": "xe279783",
+            "number": 12,
+            "name": "The Sentry Sinister",
+            "date": "1996-02-17",
+            "minutes": 22
+          },
+          {
+            "id": "xe279784",
+            "number": 13,
+            "name": "Doomsday",
+            "date": "1996-02-24",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4243",
+    "name": "Iron Man",
+    "aliases": [
+      "Iron Man 1994",
+      "Marvel Action Hour Iron Man",
+      "Iron Man TAS"
+    ],
+    "format": "series",
+    "continuity": "Iron Man animation, 1994",
+    "collections": [
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4243",
+    "reason": "The status of the Marvel Action Hour series in the animated X-Men world is disputed.",
+    "connection": "Tony Stark appears in X-Men ’97 and in the 1994 Spider-Man series. The shared designs do not settle the continuity of every Iron Man episode.",
+    "seasons": [
+      {
+        "id": "x4243s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe279828",
+            "number": 1,
+            "name": "And the Sea Shall Give Up Its Dead",
+            "date": "1994-09-24",
+            "minutes": 21
+          },
+          {
+            "id": "xe279829",
+            "number": 2,
+            "name": "Rejoice! I Am Ultimo, Thy Deliverer",
+            "date": "1994-10-01",
+            "minutes": 21
+          },
+          {
+            "id": "xe279830",
+            "number": 3,
+            "name": "Data In Chaos Out",
+            "date": "1994-10-08",
+            "minutes": 21
+          },
+          {
+            "id": "xe279831",
+            "number": 4,
+            "name": "Silence My Companion, Death My Destination",
+            "date": "1994-10-15",
+            "minutes": 21
+          },
+          {
+            "id": "xe279832",
+            "number": 5,
+            "name": "The Grim Reaper Wears a Teflon Coat",
+            "date": "1994-10-22",
+            "minutes": 21
+          },
+          {
+            "id": "xe279833",
+            "number": 6,
+            "name": "Enemy Without, Enemy Within",
+            "date": "1994-10-29",
+            "minutes": 21
+          },
+          {
+            "id": "xe279834",
+            "number": 7,
+            "name": "The Origin of the Mandarin",
+            "date": "1994-11-05",
+            "minutes": 20
+          },
+          {
+            "id": "xe279835",
+            "number": 8,
+            "name": "The Defection of Hawkeye",
+            "date": "1994-11-12",
+            "minutes": 20
+          },
+          {
+            "id": "xe279836",
+            "number": 9,
+            "name": "Iron Man to the Second Power Part 1",
+            "date": "1994-11-19",
+            "minutes": 20
+          },
+          {
+            "id": "xe279837",
+            "number": 10,
+            "name": "Iron Man to the Second Power Part 2",
+            "date": "1994-11-26",
+            "minutes": 20
+          },
+          {
+            "id": "xe279838",
+            "number": 11,
+            "name": "The Origin of Iron Man Part 1",
+            "date": "1994-12-03",
+            "minutes": 20
+          },
+          {
+            "id": "xe279839",
+            "number": 12,
+            "name": "The Origin of Iron Man Part 2",
+            "date": "1994-12-10",
+            "minutes": 20
+          },
+          {
+            "id": "xe279840",
+            "number": 13,
+            "name": "The Wedding of Iron Man",
+            "date": "1994-12-17",
+            "minutes": 20
+          }
+        ]
+      },
+      {
+        "id": "x4243s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe279841",
+            "number": 1,
+            "name": "The Beast Within",
+            "date": "1995-09-23",
+            "minutes": 21
+          },
+          {
+            "id": "xe279842",
+            "number": 2,
+            "name": "Fire and Rain",
+            "date": "1995-09-30",
+            "minutes": 21
+          },
+          {
+            "id": "xe279843",
+            "number": 3,
+            "name": "Cell of Iron",
+            "date": "1995-10-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe279844",
+            "number": 4,
+            "name": "Not Far from the Tree",
+            "date": "1995-10-14",
+            "minutes": 21
+          },
+          {
+            "id": "xe279845",
+            "number": 5,
+            "name": "Beauty Knows No Pain",
+            "date": "1995-10-21",
+            "minutes": 21
+          },
+          {
+            "id": "xe279846",
+            "number": 6,
+            "name": "Iron Man, on the Inside",
+            "date": "1995-11-04",
+            "minutes": 21
+          },
+          {
+            "id": "xe279847",
+            "number": 7,
+            "name": "Distant Boundaries",
+            "date": "1995-11-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe279848",
+            "number": 8,
+            "name": "The Armor Wars Part I",
+            "date": "1995-11-18",
+            "minutes": 21
+          },
+          {
+            "id": "xe279849",
+            "number": 9,
+            "name": "The Armor Wars Part II",
+            "date": "1995-11-25",
+            "minutes": 21
+          },
+          {
+            "id": "xe279850",
+            "number": 10,
+            "name": "Empowered",
+            "date": "1996-02-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe279851",
+            "number": 11,
+            "name": "Hulk Buster",
+            "date": "1996-02-03",
+            "minutes": 21
+          },
+          {
+            "id": "xe279852",
+            "number": 12,
+            "name": "Hands of the Mandarin Part I",
+            "date": "1996-02-17",
+            "minutes": 21
+          },
+          {
+            "id": "xe279853",
+            "number": 13,
+            "name": "Hands of the Mandarin Part 2",
+            "date": "1996-02-24",
+            "minutes": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4241",
+    "name": "The Incredible Hulk",
+    "aliases": [
+      "The Incredible Hulk 1996",
+      "The Incredible Hulk and She-Hulk",
+      "Hulk TAS"
+    ],
+    "format": "series",
+    "continuity": "Hulk animation, 1996",
+    "collections": [
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4241",
+    "reason": "An X-Men ’97 writer supports an animated connection. The MCU connection remains unconfirmed.",
+    "connection": "Beau DeMayo said he considered the General Ross in X-Men ’97 the same one seen in the 1996 Hulk series. This is a writer’s interpretation.",
+    "seasons": [
+      {
+        "id": "x4241s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe279785",
+            "number": 1,
+            "name": "Return of the Beast (Part 1)",
+            "date": "1996-09-08",
+            "minutes": 22
+          },
+          {
+            "id": "xe279786",
+            "number": 2,
+            "name": "Return of the Beast (Part 2)",
+            "date": "1996-09-15",
+            "minutes": 22
+          },
+          {
+            "id": "xe279787",
+            "number": 3,
+            "name": "Raw Power",
+            "date": "1996-09-22",
+            "minutes": 22
+          },
+          {
+            "id": "xe279788",
+            "number": 4,
+            "name": "Helping Hand, Iron Fist",
+            "date": "1996-09-29",
+            "minutes": 22
+          },
+          {
+            "id": "xe279789",
+            "number": 5,
+            "name": "Innocent Blood",
+            "date": "1996-10-06",
+            "minutes": 22
+          },
+          {
+            "id": "xe279790",
+            "number": 6,
+            "name": "Man to Man, Beast to Beast",
+            "date": "1996-10-27",
+            "minutes": 22
+          },
+          {
+            "id": "xe279791",
+            "number": 7,
+            "name": "Doomed",
+            "date": "1996-11-03",
+            "minutes": 22
+          },
+          {
+            "id": "xe279792",
+            "number": 8,
+            "name": "Fantastic Fortitude",
+            "date": "1996-11-10",
+            "minutes": 22
+          },
+          {
+            "id": "xe279793",
+            "number": 9,
+            "name": "Mortal Bounds",
+            "date": "1996-11-17",
+            "minutes": 22
+          },
+          {
+            "id": "xe279794",
+            "number": 10,
+            "name": "And the Wind Cries… Wendigo",
+            "date": "1996-11-24",
+            "minutes": 22
+          },
+          {
+            "id": "xe279795",
+            "number": 11,
+            "name": "Darkness and Light (Part 1)",
+            "date": "1997-02-02",
+            "minutes": 22
+          },
+          {
+            "id": "xe279796",
+            "number": 12,
+            "name": "Darkness and Light (Part 2)",
+            "date": "1997-02-09",
+            "minutes": 22
+          },
+          {
+            "id": "xe279797",
+            "number": 13,
+            "name": "Darkness and Light (Part 3)",
+            "date": "1997-02-16",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "x4241s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe279798",
+            "number": 1,
+            "name": "A Hulk of a Different Color",
+            "date": "1997-09-21",
+            "minutes": 22
+          },
+          {
+            "id": "xe279799",
+            "number": 2,
+            "name": "Down Memory Lane",
+            "date": "1997-09-28",
+            "minutes": 22
+          },
+          {
+            "id": "xe279800",
+            "number": 3,
+            "name": "Mind Over Anti-Matter",
+            "date": "1997-10-05",
+            "minutes": 22
+          },
+          {
+            "id": "xe279801",
+            "number": 4,
+            "name": "They Call Me Mr. Fixit",
+            "date": "1997-10-26",
+            "minutes": 22
+          },
+          {
+            "id": "xe279802",
+            "number": 5,
+            "name": "Fashion Warriors",
+            "date": "1997-11-02",
+            "minutes": 23
+          },
+          {
+            "id": "xe279803",
+            "number": 6,
+            "name": "Hollywood Rocks",
+            "date": "1997-11-09",
+            "minutes": 22
+          },
+          {
+            "id": "xe279804",
+            "number": 7,
+            "name": "The Lost Village",
+            "date": "1997-11-16",
+            "minutes": 22
+          },
+          {
+            "id": "xe279805",
+            "number": 8,
+            "name": "Mission: Incredible",
+            "date": "1997-11-23",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4244",
+    "name": "Silver Surfer",
+    "aliases": [
+      "Silver Surfer 1998",
+      "Silver Surfer TAS"
+    ],
+    "format": "series",
+    "continuity": "Silver Surfer animation, 1998",
+    "collections": [
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4244",
+    "reason": "Accounts disagree on whether this series belongs to the animated X-Men continuity.",
+    "connection": "The Galactus story differs from the 1994 Fantastic Four adaptation. Shared characters and reports of one animated universe leave the connection unresolved.",
+    "seasons": [
+      {
+        "id": "x4244s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe279854",
+            "number": 1,
+            "name": "The Origin of the Silver Surfer Part 1",
+            "date": "1998-02-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe279855",
+            "number": 2,
+            "name": "The Origin of the Silver Surfer Part 2",
+            "date": "1998-02-14",
+            "minutes": 21
+          },
+          {
+            "id": "xe279856",
+            "number": 3,
+            "name": "The Origin of the Silver Surfer Part 3",
+            "date": "1998-02-21",
+            "minutes": 21
+          },
+          {
+            "id": "xe279857",
+            "number": 4,
+            "name": "The Planet of Dr. Moreau",
+            "date": "1998-02-28",
+            "minutes": 22
+          },
+          {
+            "id": "xe279858",
+            "number": 5,
+            "name": "Learning Curve Part 1",
+            "date": "1998-03-07",
+            "minutes": 21
+          },
+          {
+            "id": "xe279859",
+            "number": 6,
+            "name": "Learning Curve Part 2",
+            "date": "1998-03-14",
+            "minutes": 22
+          },
+          {
+            "id": "xe279860",
+            "number": 7,
+            "name": "Innervisions",
+            "date": "1998-04-04",
+            "minutes": 6
+          },
+          {
+            "id": "xe279861",
+            "number": 8,
+            "name": "Antibody",
+            "date": "1998-04-11",
+            "minutes": 21
+          },
+          {
+            "id": "xe279862",
+            "number": 9,
+            "name": "Second Foundation",
+            "date": "1998-04-25",
+            "minutes": 20
+          },
+          {
+            "id": "xe279863",
+            "number": 10,
+            "name": "Radical Justice",
+            "date": "1998-05-02",
+            "minutes": 21
+          },
+          {
+            "id": "xe279864",
+            "number": 11,
+            "name": "The Forever War",
+            "date": "1998-05-29",
+            "minutes": 8
+          },
+          {
+            "id": "xe279865",
+            "number": 12,
+            "name": "Return to Zenn-La",
+            "date": "1998-05-09",
+            "minutes": 21
+          },
+          {
+            "id": "xe279866",
+            "number": 13,
+            "name": "The End of Eternity",
+            "date": "1998-05-16",
+            "minutes": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x6393",
+    "name": "Legion",
+    "aliases": [
+      "FX Legion",
+      "Legion 2017"
+    ],
+    "format": "series",
+    "continuity": "Legion on FX",
+    "collections": [
+      "mutants",
+      "television",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-6393",
+    "reason": "The producers describe an independent X-Men television story.",
+    "connection": "The producer separated David Haller’s story from the Fox film timeline. Familiar mutant names do not establish a return from the films.",
+    "seasons": [
+      {
+        "id": "x6393s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe882402",
+            "number": 1,
+            "name": "Chapter 1",
+            "date": "2017-02-08",
+            "minutes": 68
+          },
+          {
+            "id": "xe1019179",
+            "number": 2,
+            "name": "Chapter 2",
+            "date": "2017-02-15",
+            "minutes": 47
+          },
+          {
+            "id": "xe1019180",
+            "number": 3,
+            "name": "Chapter 3",
+            "date": "2017-02-22",
+            "minutes": 44
+          },
+          {
+            "id": "xe1019181",
+            "number": 4,
+            "name": "Chapter 4",
+            "date": "2017-03-01",
+            "minutes": 55
+          },
+          {
+            "id": "xe1019182",
+            "number": 5,
+            "name": "Chapter 5",
+            "date": "2017-03-08",
+            "minutes": 52
+          },
+          {
+            "id": "xe1019183",
+            "number": 6,
+            "name": "Chapter 6",
+            "date": "2017-03-15",
+            "minutes": 51
+          },
+          {
+            "id": "xe1019184",
+            "number": 7,
+            "name": "Chapter 7",
+            "date": "2017-03-22",
+            "minutes": 44
+          },
+          {
+            "id": "xe1019185",
+            "number": 8,
+            "name": "Chapter 8",
+            "date": "2017-03-29",
+            "minutes": 47
+          }
+        ]
+      },
+      {
+        "id": "x6393s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe1406141",
+            "number": 1,
+            "name": "Chapter 9",
+            "date": "2018-04-03",
+            "minutes": 59
+          },
+          {
+            "id": "xe1406472",
+            "number": 2,
+            "name": "Chapter 10",
+            "date": "2018-04-10",
+            "minutes": 51
+          },
+          {
+            "id": "xe1406473",
+            "number": 3,
+            "name": "Chapter 11",
+            "date": "2018-04-17",
+            "minutes": 52
+          },
+          {
+            "id": "xe1406474",
+            "number": 4,
+            "name": "Chapter 12",
+            "date": "2018-04-24",
+            "minutes": 43
+          },
+          {
+            "id": "xe1406475",
+            "number": 5,
+            "name": "Chapter 13",
+            "date": "2018-05-01",
+            "minutes": 47
+          },
+          {
+            "id": "xe1406476",
+            "number": 6,
+            "name": "Chapter 14",
+            "date": "2018-05-08",
+            "minutes": 46
+          },
+          {
+            "id": "xe1406477",
+            "number": 7,
+            "name": "Chapter 15",
+            "date": "2018-05-15",
+            "minutes": 49
+          },
+          {
+            "id": "xe1406478",
+            "number": 8,
+            "name": "Chapter 16",
+            "date": "2018-05-22",
+            "minutes": 47
+          },
+          {
+            "id": "xe1406479",
+            "number": 9,
+            "name": "Chapter 17",
+            "date": "2018-05-29",
+            "minutes": 41
+          },
+          {
+            "id": "xe1406480",
+            "number": 10,
+            "name": "Chapter 18",
+            "date": "2018-06-05",
+            "minutes": 47
+          },
+          {
+            "id": "xe1455359",
+            "number": 11,
+            "name": "Chapter 19",
+            "date": "2018-06-12",
+            "minutes": 51
+          }
+        ]
+      },
+      {
+        "id": "x6393s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "xe1649610",
+            "number": 1,
+            "name": "Chapter 20",
+            "date": "2019-06-24",
+            "minutes": 49
+          },
+          {
+            "id": "xe1650895",
+            "number": 2,
+            "name": "Chapter 21",
+            "date": "2019-07-01",
+            "minutes": 42
+          },
+          {
+            "id": "xe1650897",
+            "number": 3,
+            "name": "Chapter 22",
+            "date": "2019-07-08",
+            "minutes": 45
+          },
+          {
+            "id": "xe1650898",
+            "number": 4,
+            "name": "Chapter 23",
+            "date": "2019-07-15",
+            "minutes": 50
+          },
+          {
+            "id": "xe1650899",
+            "number": 5,
+            "name": "Chapter 24",
+            "date": "2019-07-22",
+            "minutes": 41
+          },
+          {
+            "id": "xe1650900",
+            "number": 6,
+            "name": "Chapter 25",
+            "date": "2019-07-29",
+            "minutes": 50
+          },
+          {
+            "id": "xe1650901",
+            "number": 7,
+            "name": "Chapter 26",
+            "date": "2019-08-05",
+            "minutes": 46
+          },
+          {
+            "id": "xe1650902",
+            "number": 8,
+            "name": "Chapter 27",
+            "date": "2019-08-12",
+            "minutes": 50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x25948",
+    "name": "The Gifted",
+    "aliases": [
+      "The Gifted 2017",
+      "Fox The Gifted"
+    ],
+    "format": "series",
+    "continuity": "The Gifted on Fox",
+    "collections": [
+      "mutants",
+      "television",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-25948",
+    "reason": "Fox’s mutant drama follows a separate timeline according to its showrunner.",
+    "connection": "Matt Nix described one possible branch of the X-Men world. The absence of the X-Men here does not establish a sequel to any particular film.",
+    "seasons": [
+      {
+        "id": "x25948s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe1096741",
+            "number": 1,
+            "name": "eXposed",
+            "date": "2017-10-02",
+            "minutes": 47
+          },
+          {
+            "id": "xe1258239",
+            "number": 2,
+            "name": "rX",
+            "date": "2017-10-09",
+            "minutes": 45
+          },
+          {
+            "id": "xe1264163",
+            "number": 3,
+            "name": "eXodus",
+            "date": "2017-10-16",
+            "minutes": 45
+          },
+          {
+            "id": "xe1281025",
+            "number": 4,
+            "name": "eXit strategy",
+            "date": "2017-10-23",
+            "minutes": 44
+          },
+          {
+            "id": "xe1281026",
+            "number": 5,
+            "name": "boXed in",
+            "date": "2017-10-30",
+            "minutes": 45
+          },
+          {
+            "id": "xe1312719",
+            "number": 6,
+            "name": "got your siX",
+            "date": "2017-11-06",
+            "minutes": 45
+          },
+          {
+            "id": "xe1312720",
+            "number": 7,
+            "name": "eXtreme measures",
+            "date": "2017-11-13",
+            "minutes": 46
+          },
+          {
+            "id": "xe1341160",
+            "number": 8,
+            "name": "threat of eXtinction",
+            "date": "2017-11-20",
+            "minutes": 44
+          },
+          {
+            "id": "xe1357075",
+            "number": 9,
+            "name": "outfoX",
+            "date": "2017-12-04",
+            "minutes": 46
+          },
+          {
+            "id": "xe1360108",
+            "number": 10,
+            "name": "eXploited",
+            "date": "2017-12-11",
+            "minutes": 45
+          },
+          {
+            "id": "xe1360119",
+            "number": 11,
+            "name": "3 X 1",
+            "date": "2018-01-01",
+            "minutes": 46
+          },
+          {
+            "id": "xe1360120",
+            "number": 12,
+            "name": "eXtraction",
+            "date": "2018-01-15",
+            "minutes": 41
+          },
+          {
+            "id": "xe1360125",
+            "number": 13,
+            "name": "X-roads",
+            "date": "2018-01-15",
+            "minutes": 41
+          }
+        ]
+      },
+      {
+        "id": "x25948s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe1479754",
+            "number": 1,
+            "name": "eMergence",
+            "date": "2018-09-25",
+            "minutes": 44
+          },
+          {
+            "id": "xe1529317",
+            "number": 2,
+            "name": "unMoored",
+            "date": "2018-10-02",
+            "minutes": 44
+          },
+          {
+            "id": "xe1533556",
+            "number": 3,
+            "name": "coMplications",
+            "date": "2018-10-09",
+            "minutes": 44
+          },
+          {
+            "id": "xe1533783",
+            "number": 4,
+            "name": "outMatched",
+            "date": "2018-10-16",
+            "minutes": 43
+          },
+          {
+            "id": "xe1539535",
+            "number": 5,
+            "name": "afterMath",
+            "date": "2018-10-30",
+            "minutes": 43
+          },
+          {
+            "id": "xe1539536",
+            "number": 6,
+            "name": "iMprint",
+            "date": "2018-11-06",
+            "minutes": 43
+          },
+          {
+            "id": "xe1539537",
+            "number": 7,
+            "name": "no Mercy",
+            "date": "2018-11-13",
+            "minutes": 44
+          },
+          {
+            "id": "xe1561363",
+            "number": 8,
+            "name": "the dreaM",
+            "date": "2018-11-27",
+            "minutes": 44
+          },
+          {
+            "id": "xe1561364",
+            "number": 9,
+            "name": "gaMe changer",
+            "date": "2018-12-04",
+            "minutes": 44
+          },
+          {
+            "id": "xe1571162",
+            "number": 10,
+            "name": "eneMy of My eneMy",
+            "date": "2019-01-01",
+            "minutes": 44
+          },
+          {
+            "id": "xe1581087",
+            "number": 11,
+            "name": "meMento",
+            "date": "2019-01-08",
+            "minutes": 44
+          },
+          {
+            "id": "xe1581226",
+            "number": 12,
+            "name": "hoMe",
+            "date": "2019-01-15",
+            "minutes": 44
+          },
+          {
+            "id": "xe1584877",
+            "number": 13,
+            "name": "teMpted",
+            "date": "2019-01-22",
+            "minutes": 43
+          },
+          {
+            "id": "xe1584878",
+            "number": 14,
+            "name": "calaMity",
+            "date": "2019-02-12",
+            "minutes": 44
+          },
+          {
+            "id": "xe1589088",
+            "number": 15,
+            "name": "Monsters",
+            "date": "2019-02-19",
+            "minutes": 44
+          },
+          {
+            "id": "xe1589089",
+            "number": 16,
+            "name": "oMens",
+            "date": "2019-02-26",
+            "minutes": 43
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4107",
+    "name": "Spider-Man",
+    "aliases": [
+      "Spider-Man 1967",
+      "Spider-Man 67",
+      "Spider-Man ’67",
+      "The 1967 Spider-Man cartoon"
+    ],
+    "format": "series",
+    "continuity": "Spider-Man animation, 1967",
+    "collections": [
+      "spider",
+      "spiderverse",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4107",
+    "reason": "This cartoon has an indirect Spider-Verse connection. A direct MCU link remains unverified.",
+    "connection": "Miguel visits a version of this cartoon in the Into the Spider-Verse credits. The later Spider Society also includes a 1960s Spider-Man.",
+    "seasons": [
+      {
+        "id": "x4107s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe262616",
+            "number": 1,
+            "name": "The Power of Dr. Octopus / Sub-Zero for Spidey",
+            "date": "1967-09-09"
+          },
+          {
+            "id": "xe262618",
+            "number": 2,
+            "name": "Where Crawls the Lizard / Electro the Human Lightning Bolt",
+            "date": "1967-09-16"
+          },
+          {
+            "id": "xe262620",
+            "number": 3,
+            "name": "The Menace of Mysterio",
+            "date": "1967-09-23"
+          },
+          {
+            "id": "xe262621",
+            "number": 4,
+            "name": "The Sky is Falling / Captured by J. Jonah Jameson",
+            "date": "1967-09-30"
+          },
+          {
+            "id": "xe262623",
+            "number": 5,
+            "name": "Never Step on a Scorpion / Sands of Crime",
+            "date": "1967-10-07"
+          },
+          {
+            "id": "xe262625",
+            "number": 6,
+            "name": "Diet of Destruction / The Witching Hour",
+            "date": "1967-10-14"
+          },
+          {
+            "id": "xe262627",
+            "number": 7,
+            "name": "Kilowatt Kaper / The Peril of Parafino",
+            "date": "1967-10-21"
+          },
+          {
+            "id": "xe262629",
+            "number": 8,
+            "name": "Horn of the Rhino",
+            "date": "1967-10-28"
+          },
+          {
+            "id": "xe262630",
+            "number": 9,
+            "name": "The One-Eyed Idol / Fifth Avenue Phantom",
+            "date": "1967-11-04"
+          },
+          {
+            "id": "xe262632",
+            "number": 10,
+            "name": "The Revenge of Dr. Magneto / The Sinister Prime Minister",
+            "date": "1967-11-11"
+          },
+          {
+            "id": "xe262634",
+            "number": 11,
+            "name": "The Night of the Villains / Here Comes Trubble",
+            "date": "1967-11-18"
+          },
+          {
+            "id": "xe262636",
+            "number": 12,
+            "name": "Spider-Man Meets Dr. Noah Boddy / The Fantastic Fakir",
+            "date": "1967-11-25"
+          },
+          {
+            "id": "xe262638",
+            "number": 13,
+            "name": "Return of the Flying Dutchman / Farewell Performance",
+            "date": "1967-12-02"
+          },
+          {
+            "id": "xe262640",
+            "number": 14,
+            "name": "The Golden Rhino / Blueprint For Crime",
+            "date": "1967-12-09"
+          },
+          {
+            "id": "xe262642",
+            "number": 15,
+            "name": "The Spider and the Fly / The Slippery Doctor Von Schlick",
+            "date": "1967-12-16"
+          },
+          {
+            "id": "xe262644",
+            "number": 16,
+            "name": "The Vulture's Prey / The Dark Terrors",
+            "date": "1967-12-23"
+          },
+          {
+            "id": "xe262646",
+            "number": 17,
+            "name": "The Terrible Triumph of Dr. Octopus / Magic Malice",
+            "date": "1967-12-30"
+          },
+          {
+            "id": "xe262648",
+            "number": 18,
+            "name": "Fountain of Terror / Fiddler on the Loose",
+            "date": "1968-01-06"
+          },
+          {
+            "id": "xe262650",
+            "number": 19,
+            "name": "To Catch a Spider / Double Identity",
+            "date": "1968-01-13"
+          },
+          {
+            "id": "xe262652",
+            "number": 20,
+            "name": "Sting of the Scorpion / Trick or Treachery",
+            "date": "1968-01-20"
+          }
+        ]
+      },
+      {
+        "id": "x4107s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe262654",
+            "number": 1,
+            "name": "The Origin of Spider-Man",
+            "date": "1968-09-14"
+          },
+          {
+            "id": "xe262655",
+            "number": 2,
+            "name": "King Pinned",
+            "date": "1968-09-21"
+          },
+          {
+            "id": "xe262656",
+            "number": 3,
+            "name": "Swing City",
+            "date": "1968-09-28"
+          },
+          {
+            "id": "xe262657",
+            "number": 4,
+            "name": "Criminals in the Clouds",
+            "date": "1968-10-05"
+          },
+          {
+            "id": "xe262658",
+            "number": 5,
+            "name": "Menace from the Bottom of the World",
+            "date": "1968-10-12"
+          },
+          {
+            "id": "xe262659",
+            "number": 6,
+            "name": "Diamond Dust",
+            "date": "1968-10-19"
+          },
+          {
+            "id": "xe262660",
+            "number": 7,
+            "name": "Spider-Man Battles the Molemen",
+            "date": "1968-10-26"
+          },
+          {
+            "id": "xe262661",
+            "number": 8,
+            "name": "Phantom from the Depths of Time",
+            "date": "1968-11-02"
+          },
+          {
+            "id": "xe262662",
+            "number": 9,
+            "name": "The Evil Sorcerer",
+            "date": "1968-11-09"
+          },
+          {
+            "id": "xe262663",
+            "number": 10,
+            "name": "Vine",
+            "date": "1968-11-16"
+          },
+          {
+            "id": "xe262664",
+            "number": 11,
+            "name": "Pardo Presents",
+            "date": "1968-11-23"
+          },
+          {
+            "id": "xe262665",
+            "number": 12,
+            "name": "Cloud City of Gold",
+            "date": "1968-11-30"
+          },
+          {
+            "id": "xe262666",
+            "number": 13,
+            "name": "Neptune's Nose Cone",
+            "date": "1968-12-07"
+          },
+          {
+            "id": "xe262667",
+            "number": 14,
+            "name": "Home",
+            "date": "1968-12-14"
+          },
+          {
+            "id": "xe262668",
+            "number": 15,
+            "name": "Blotto",
+            "date": "1968-12-21"
+          },
+          {
+            "id": "xe262669",
+            "number": 16,
+            "name": "Thunder Rumble",
+            "date": "1968-12-28"
+          },
+          {
+            "id": "xe262670",
+            "number": 17,
+            "name": "Spider-Man Meets Skyboy",
+            "date": "1969-01-04"
+          },
+          {
+            "id": "xe262671",
+            "number": 18,
+            "name": "Cold Storage",
+            "date": "1969-01-11"
+          },
+          {
+            "id": "xe262672",
+            "number": 19,
+            "name": "To Cage a Spider",
+            "date": "1969-01-18"
+          }
+        ]
+      },
+      {
+        "id": "x4107s3",
+        "number": 3,
+        "episodes": [
+          {
+            "id": "xe262673",
+            "number": 1,
+            "name": "The Winged Thing / Conner's Reptiles",
+            "date": "1970-03-22"
+          },
+          {
+            "id": "xe262675",
+            "number": 2,
+            "name": "Trouble with Snow / Spider-Man vs. Desperado",
+            "date": "1970-03-29"
+          },
+          {
+            "id": "xe262677",
+            "number": 3,
+            "name": "Sky Harbor / The Big Brainwasher",
+            "date": "1970-04-05"
+          },
+          {
+            "id": "xe262679",
+            "number": 4,
+            "name": "The Vanishing Doctor Vespasian / The Scourge of the Scarf",
+            "date": "1970-04-12"
+          },
+          {
+            "id": "xe262681",
+            "number": 5,
+            "name": "Super Swami / The Birth of Micro Man",
+            "date": "1970-04-19"
+          },
+          {
+            "id": "xe262683",
+            "number": 6,
+            "name": "Knight Must Fall / The Devious Dr. Dumpty",
+            "date": "1970-04-26"
+          },
+          {
+            "id": "xe262685",
+            "number": 7,
+            "name": "Up from Nowhere",
+            "date": "1970-05-03"
+          },
+          {
+            "id": "xe262686",
+            "number": 8,
+            "name": "Rollarama",
+            "date": "1970-05-10"
+          },
+          {
+            "id": "xe262687",
+            "number": 9,
+            "name": "Rhino / The Madness of Mysterio",
+            "date": "1970-05-17"
+          },
+          {
+            "id": "xe262689",
+            "number": 10,
+            "name": "Revolt in the Fifth Dimension",
+            "date": "1970-05-24"
+          },
+          {
+            "id": "xe262690",
+            "number": 11,
+            "name": "Specialists and Slaves",
+            "date": "1970-05-31"
+          },
+          {
+            "id": "xe262691",
+            "number": 12,
+            "name": "Down to Earth",
+            "date": "1970-06-07"
+          },
+          {
+            "id": "xe262692",
+            "number": 13,
+            "name": "Trip to Tomorrow",
+            "date": "1970-06-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x1529",
+    "name": "Spider-Man Unlimited",
+    "aliases": [
+      "Spider-Man Unlimited 1999",
+      "Unlimited Spider-Man"
+    ],
+    "format": "series",
+    "continuity": "Spider-Man Unlimited",
+    "collections": [
+      "spider",
+      "spiderverse",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-1529",
+    "reason": "A Spider-Verse appearance offers an indirect link. The exact continuity remains open.",
+    "connection": "A Spider Society member wears the distinctive Unlimited suit. TVLine describes the 1999 series as a loose follow-up to the 1994 cartoon.",
+    "seasons": [
+      {
+        "id": "x1529s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe139115",
+            "number": 1,
+            "name": "Worlds Apart Part One",
+            "date": "1999-10-02",
+            "minutes": 21
+          },
+          {
+            "id": "xe139116",
+            "number": 2,
+            "name": "Worlds Apart Part Two",
+            "date": "1999-10-09",
+            "minutes": 21
+          },
+          {
+            "id": "xe139117",
+            "number": 3,
+            "name": "Where Evil Nests",
+            "date": "1999-10-16",
+            "minutes": 21
+          },
+          {
+            "id": "xe139118",
+            "number": 4,
+            "name": "Deadly Choices",
+            "date": "2000-12-23",
+            "minutes": 21
+          },
+          {
+            "id": "xe139119",
+            "number": 5,
+            "name": "Steel Cold Heart",
+            "date": "2001-01-13",
+            "minutes": 21
+          },
+          {
+            "id": "xe139120",
+            "number": 6,
+            "name": "Enter The Hunter!",
+            "date": "2001-02-03",
+            "minutes": 21
+          },
+          {
+            "id": "xe139121",
+            "number": 7,
+            "name": "Cry Vulture",
+            "date": "2001-02-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe139122",
+            "number": 8,
+            "name": "Ill-Met By Moonlight",
+            "date": "2001-02-17",
+            "minutes": 21
+          },
+          {
+            "id": "xe139123",
+            "number": 9,
+            "name": "Sustenance",
+            "date": "2001-03-03",
+            "minutes": 21
+          },
+          {
+            "id": "xe139124",
+            "number": 10,
+            "name": "Matters Of The Heart",
+            "date": "2001-03-10",
+            "minutes": 21
+          },
+          {
+            "id": "xe139125",
+            "number": 11,
+            "name": "One Is The Loneliest Number",
+            "date": "2001-03-17",
+            "minutes": 21
+          },
+          {
+            "id": "xe139126",
+            "number": 12,
+            "name": "Sins Of The Fathers",
+            "date": "2001-03-24",
+            "minutes": 21
+          },
+          {
+            "id": "xe139127",
+            "number": 13,
+            "name": "Destiny Unleashed",
+            "date": "2001-03-31",
+            "minutes": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4458",
+    "name": "Spider-Man: The New Animated Series",
+    "aliases": [
+      "MTV Spider-Man",
+      "Spider-Man 2003",
+      "Spider-Man TNAS"
+    ],
+    "format": "series",
+    "continuity": "MTV Spider-Man",
+    "collections": [
+      "spider",
+      "sony",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4458",
+    "reason": "The series drew on the first Raimi film. Its place beside the later films remains uncertain.",
+    "connection": "The production initially aimed to follow the 2002 film. The sequels took Peter’s story in a different direction.",
+    "seasons": [
+      {
+        "id": "x4458s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe289628",
+            "number": 1,
+            "name": "The Party",
+            "date": "2003-07-11",
+            "minutes": 22
+          },
+          {
+            "id": "xe289620",
+            "number": 2,
+            "name": "Sword of Shikata",
+            "date": "2003-07-11",
+            "minutes": 22
+          },
+          {
+            "id": "xe289621",
+            "number": 3,
+            "name": "Keeping Secrets",
+            "date": "2003-07-18",
+            "minutes": 22
+          },
+          {
+            "id": "xe289622",
+            "number": 4,
+            "name": "Law of the Jungle",
+            "date": "2003-07-18",
+            "minutes": 22
+          },
+          {
+            "id": "xe289623",
+            "number": 5,
+            "name": "Tight Squeeze",
+            "date": "2003-07-25",
+            "minutes": 22
+          },
+          {
+            "id": "xe289624",
+            "number": 6,
+            "name": "Head Over Heels",
+            "date": "2003-07-25",
+            "minutes": 22
+          },
+          {
+            "id": "xe289625",
+            "number": 7,
+            "name": "When Sparks Fly",
+            "date": "2003-08-01",
+            "minutes": 22
+          },
+          {
+            "id": "xe289626",
+            "number": 8,
+            "name": "Spider-Man Dis-Sabled",
+            "date": "2003-08-08",
+            "minutes": 22
+          },
+          {
+            "id": "xe289627",
+            "number": 9,
+            "name": "Royal Scam",
+            "date": "2003-08-15",
+            "minutes": 22
+          },
+          {
+            "id": "xe289619",
+            "number": 10,
+            "name": "Heroes and Villains",
+            "date": "2003-08-22",
+            "minutes": 22
+          },
+          {
+            "id": "xe289629",
+            "number": 11,
+            "name": "Flash Memory",
+            "date": "2003-08-29",
+            "minutes": 22
+          },
+          {
+            "id": "xe289630",
+            "number": 12,
+            "name": "Mind Games (Part 1)",
+            "date": "2003-09-05",
+            "minutes": 22
+          },
+          {
+            "id": "xe289631",
+            "number": 13,
+            "name": "Mind Games (Part 2)",
+            "date": "2003-09-12",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4490",
+    "name": "The Spectacular Spider-Man",
+    "aliases": [
+      "Spectacular Spider-Man 2008",
+      "Spectacular Spider-Man"
+    ],
+    "format": "series",
+    "continuity": "Spectacular Spider-Man",
+    "collections": [
+      "spider",
+      "spiderverse",
+      "sony",
+      "animation",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-4490",
+    "reason": "A Spider-Verse cameo links this animated interpretation indirectly.",
+    "connection": "Josh Keaton voices a version of this Peter in Across the Spider-Verse. The cameo does not prove that the entire series shares a timeline with the MCU.",
+    "seasons": [
+      {
+        "id": "x4490s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe291155",
+            "number": 1,
+            "name": "Survival of the Fittest",
+            "date": "2008-03-08",
+            "minutes": 23
+          },
+          {
+            "id": "xe291156",
+            "number": 2,
+            "name": "Interactions",
+            "date": "2008-03-08",
+            "minutes": 23
+          },
+          {
+            "id": "xe291157",
+            "number": 3,
+            "name": "Natural Selection",
+            "date": "2008-03-15",
+            "minutes": 23
+          },
+          {
+            "id": "xe291158",
+            "number": 4,
+            "name": "Market Forces",
+            "date": "2008-03-22",
+            "minutes": 22
+          },
+          {
+            "id": "xe291159",
+            "number": 5,
+            "name": "Competition",
+            "date": "2008-03-29",
+            "minutes": 23
+          },
+          {
+            "id": "xe291160",
+            "number": 6,
+            "name": "The Invisible Hand",
+            "date": "2008-04-12",
+            "minutes": 23
+          },
+          {
+            "id": "xe291161",
+            "number": 7,
+            "name": "Catalysts",
+            "date": "2008-04-26",
+            "minutes": 23
+          },
+          {
+            "id": "xe291162",
+            "number": 8,
+            "name": "Reaction",
+            "date": "2008-05-03",
+            "minutes": 23
+          },
+          {
+            "id": "xe291163",
+            "number": 9,
+            "name": "The Uncertainty Principle",
+            "date": "2008-05-10",
+            "minutes": 23
+          },
+          {
+            "id": "xe291164",
+            "number": 10,
+            "name": "Persona",
+            "date": "2008-05-17",
+            "minutes": 23
+          },
+          {
+            "id": "xe291165",
+            "number": 11,
+            "name": "Group Therapy",
+            "date": "2008-05-31",
+            "minutes": 23
+          },
+          {
+            "id": "xe291166",
+            "number": 12,
+            "name": "Intervention",
+            "date": "2008-06-07",
+            "minutes": 23
+          },
+          {
+            "id": "xe291167",
+            "number": 13,
+            "name": "Nature vs. Nurture",
+            "date": "2008-06-14",
+            "minutes": 23
+          }
+        ]
+      },
+      {
+        "id": "x4490s2",
+        "number": 2,
+        "episodes": [
+          {
+            "id": "xe291168",
+            "number": 1,
+            "name": "Blueprints",
+            "date": "2009-06-22",
+            "minutes": 23
+          },
+          {
+            "id": "xe291169",
+            "number": 2,
+            "name": "Destructive Testing",
+            "date": "2009-06-22",
+            "minutes": 23
+          },
+          {
+            "id": "xe291170",
+            "number": 3,
+            "name": "Reinforcement",
+            "date": "2009-06-29",
+            "minutes": 23
+          },
+          {
+            "id": "xe291171",
+            "number": 4,
+            "name": "Shear Strength",
+            "date": "2009-07-06",
+            "minutes": 23
+          },
+          {
+            "id": "xe291172",
+            "number": 5,
+            "name": "First Steps",
+            "date": "2009-07-13",
+            "minutes": 23
+          },
+          {
+            "id": "xe291173",
+            "number": 6,
+            "name": "Growing Pains",
+            "date": "2009-07-20",
+            "minutes": 23
+          },
+          {
+            "id": "xe291174",
+            "number": 7,
+            "name": "Identity Crisis",
+            "date": "2009-07-27",
+            "minutes": 23
+          },
+          {
+            "id": "xe291175",
+            "number": 8,
+            "name": "Accomplices",
+            "date": "2009-10-07",
+            "minutes": 22
+          },
+          {
+            "id": "xe291176",
+            "number": 9,
+            "name": "Probable Cause",
+            "date": "2009-10-14",
+            "minutes": 22
+          },
+          {
+            "id": "xe291177",
+            "number": 10,
+            "name": "Gangland",
+            "date": "2009-10-21",
+            "minutes": 22
+          },
+          {
+            "id": "xe291178",
+            "number": 11,
+            "name": "Subtext",
+            "date": "2009-11-04",
+            "minutes": 22
+          },
+          {
+            "id": "xe291179",
+            "number": 12,
+            "name": "Opening Night",
+            "date": "2009-11-18",
+            "minutes": 22
+          },
+          {
+            "id": "xe291180",
+            "number": 13,
+            "name": "Final Curtain",
+            "date": "2009-11-18",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x77003",
+    "name": "Spider-Noir",
+    "aliases": [
+      "Spider-Man Noir",
+      "Spider Noir",
+      "Spider-Noir 2026"
+    ],
+    "format": "series",
+    "continuity": "Spider-Noir on MGM+",
+    "collections": [
+      "spider",
+      "sony",
+      "legacy"
+    ],
+    "scope": "optional",
+    "source": "x-77003",
+    "reason": "The showrunner places the live-action series in its own universe.",
+    "connection": "Nicolas Cage plays Ben Reilly here. The animated Spider-Man Noir he voiced in Spider-Verse is a different version.",
+    "seasons": [
+      {
+        "id": "x77003s1",
+        "number": 1,
+        "episodes": [
+          {
+            "id": "xe3547679",
+            "number": 1,
+            "name": "Step Into My Office",
+            "date": "2026-05-25",
+            "minutes": 47
+          },
+          {
+            "id": "xe3548166",
+            "number": 2,
+            "name": "Tread Lightly",
+            "date": "2026-05-25",
+            "minutes": 43
+          },
+          {
+            "id": "xe3548167",
+            "number": 3,
+            "name": "Double Cross",
+            "date": "2026-05-25",
+            "minutes": 47
+          },
+          {
+            "id": "xe3548168",
+            "number": 4,
+            "name": "A Mistake I'll Never Make Again",
+            "date": "2026-05-25",
+            "minutes": 49
+          },
+          {
+            "id": "xe3548169",
+            "number": 5,
+            "name": "Betrayal",
+            "date": "2026-05-25",
+            "minutes": 50
+          },
+          {
+            "id": "xe3548170",
+            "number": 6,
+            "name": "Nightmare on a Gurney",
+            "date": "2026-05-25",
+            "minutes": 43
+          },
+          {
+            "id": "xe3548171",
+            "number": 7,
+            "name": "Nobody's Hero",
+            "date": "2026-05-25",
+            "minutes": 43
+          },
+          {
+            "id": "xe3548172",
+            "number": 8,
+            "name": "The Man in the Mask",
+            "date": "2026-05-25",
+            "minutes": 48
+          }
+        ]
+      }
+    ]
+  }
+]

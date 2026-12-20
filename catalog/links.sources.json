@@ -1,0 +1,518 @@
+{
+  "l-blade": {
+    "date": "2026-12-20",
+    "label": "New Line · Blade trilogy",
+    "basis": "Warner Bros. identifies the original trilogy. Guinness and Variety document a reprised film role. Box Office Mojo supplies US openings and runtimes.",
+    "urls": [
+      "https://www.youtube.com/watch?v=lG3fzW93pyU",
+      "https://www.youtube.com/watch?v=uB40FtlGY1Y",
+      "https://www.youtube.com/watch?v=zbq5nsJbgw0",
+      "https://www.guinnessworldrecords.com/world-records/556291-longest-career-as-a-live-action-marvel-superhero",
+      "https://au.variety.com/lists/deadpool-and-wolverine-45-cameos-easter-eggs/wesley-snipes-as-blade",
+      "https://www.boxofficemojo.com/calendar/1998-08-21/",
+      "https://www.boxofficemojo.com/calendar/2002-03-22/",
+      "https://www.boxofficemojo.com/calendar/2004-12-08/"
+    ]
+  },
+  "l-x-men": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X-Men",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x-men",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-x2": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X2",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x2",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-x-men-the-last-stand": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X-Men: The Last Stand",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-x-men-origins-wolverine": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X-Men Origins: Wolverine",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-x-men-first-class": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X-Men: First Class",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x-men-first-class",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-the-wolverine": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · The Wolverine",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/the-wolverine",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-x-men-days-of-future-past": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X-Men: Days of Future Past",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-deadpool": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · Deadpool",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/deadpool",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-x-men-apocalypse": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · X-Men: Apocalypse",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/x-men-apocalypse",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-logan": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · Logan",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/logan",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-deadpool-2": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · Deadpool 2",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/deadpool-2",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-dark-phoenix": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · Dark Phoenix",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/dark-phoenix",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-the-new-mutants": {
+    "date": "2026-12-20",
+    "label": "20th Century Studios · The New Mutants",
+    "basis": "The studio supplies the US date and runtime. Disney and Marvel discuss the crossover. The release ledger identifies the film family.",
+    "urls": [
+      "https://www.20thcenturystudios.com/movies/the-new-mutants",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/",
+      "https://thewaltdisneycompany.com/news/disney-movies-2024-deadpool-inside-out-moana/",
+      "https://www.youtube.com/watch?v=qcbmq34p0P8",
+      "https://www.boxofficemojo.com/franchise/fr3712454405/"
+    ]
+  },
+  "l-deed": {
+    "date": "2026-12-20",
+    "label": "20th Century · No Good Deed",
+    "basis": "The studio labels this a short. Its original US release accompanied Logan, ahead of the online edition.",
+    "urls": [
+      "https://www.youtube.com/watch?v=A5agjVYg_5g",
+      "https://www.youtube.com/watch?v=Z5ezsReZcxU",
+      "https://en.wikipedia.org/wiki/No_Good_Deed_%282017_film%29",
+      "https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/"
+    ]
+  },
+  "l-raimi": {
+    "date": "2026-12-20",
+    "label": "Sony · Sam Raimi films",
+    "basis": "Sony identifies this Spider-Man series and its place in the crossover. Box Office Mojo records US theatrical dates and running times.",
+    "urls": [
+      "https://www.sonypictures.com/movies/spidermannowayhome",
+      "https://www.sonypictures.com/movies/spiderman",
+      "https://www.sonypictures.com/movies/spiderman2",
+      "https://www.sonypictures.com/movies/spiderman3",
+      "https://www.disneyplus.com/explore/articles/spider-man-movies-shows",
+      "https://www.boxofficemojo.com/calendar/2002-05-03/",
+      "https://www.boxofficemojo.com/calendar/2004-06-30/",
+      "https://www.boxofficemojo.com/calendar/2007-05-04/"
+    ]
+  },
+  "l-webb": {
+    "date": "2026-12-20",
+    "label": "Sony · Marc Webb films",
+    "basis": "Sony identifies this Spider-Man series and its place in the crossover. Box Office Mojo records US theatrical dates and running times.",
+    "urls": [
+      "https://www.sonypictures.com/movies/spidermannowayhome",
+      "https://www.sonypictures.com/movies/theamazingspiderman",
+      "https://www.sonypictures.com/movies/theamazingspiderman2",
+      "https://www.disneyplus.com/explore/articles/spider-man-movies-shows",
+      "https://www.boxofficemojo.com/calendar/2012-07-03/",
+      "https://www.boxofficemojo.com/calendar/2014-05-02/"
+    ]
+  },
+  "l-elektra": {
+    "date": "2026-12-20",
+    "label": "20th Century Fox · Daredevil and Elektra",
+    "basis": "Disney lists the two Fox films. The Los Angeles Times and Variety trace the role across them. Box Office Mojo supplies their original theatrical records.",
+    "urls": [
+      "https://www.disneyplus.com/browse/entity-3a33d136-e4c1-4d07-bc6b-f9bb179e86d8",
+      "https://www.disneyplus.com/browse/entity-7b72f10b-85ae-41bb-bb4b-53930414c490",
+      "https://www.latimes.com/entertainment-arts/movies/story/2024-07-26/marvel-deadpool-wolverine-cameos",
+      "https://au.variety.com/lists/deadpool-and-wolverine-45-cameos-easter-eggs/wesley-snipes-as-blade",
+      "https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/",
+      "https://www.boxofficemojo.com/calendar/2003-02-14/",
+      "https://www.boxofficemojo.com/calendar/2005-01-14/"
+    ]
+  },
+  "l-four": {
+    "date": "2026-12-20",
+    "label": "20th Century Fox · Tim Story films",
+    "basis": "Disney and 20th Century identify the two films. The Los Angeles Times and Variety trace the returning role. US theatrical runtimes follow Box Office Mojo.",
+    "urls": [
+      "https://www.disneyplus.com/browse/entity-d6592baa-0dc6-4549-a0cb-3b93a3b0e260",
+      "https://family.20thcenturystudios.com/movies/fantastic-four-rise-of-the-silver-surfer",
+      "https://www.latimes.com/entertainment-arts/movies/story/2024-07-26/marvel-deadpool-wolverine-cameos",
+      "https://au.variety.com/lists/deadpool-and-wolverine-45-cameos-easter-eggs/wesley-snipes-as-blade",
+      "https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/",
+      "https://www.boxofficemojo.com/calendar/2005-07-08/",
+      "https://www.boxofficemojo.com/calendar/2007-06-15/"
+    ]
+  },
+  "l-reboot": {
+    "date": "2026-12-20",
+    "label": "20th Century Fox · 2015 reboot",
+    "basis": "The studio identifies a separate production with a different cast. The documented crossover refers to the earlier films.",
+    "urls": [
+      "https://family.20thcenturystudios.com/movies/fantastic-four",
+      "https://www.disneyplus.com/browse/entity-f7f1d27d-6d5a-479d-8a06-fa53689bf61c",
+      "https://au.variety.com/lists/deadpool-and-wolverine-45-cameos-easter-eggs/wesley-snipes-as-blade",
+      "https://www.boxofficemojo.com/calendar/2015-08-07/"
+    ]
+  },
+  "l-venom": {
+    "date": "2026-12-20",
+    "label": "Sony · Venom trilogy",
+    "basis": "Sony lists the trilogy. The credits scenes and the screenwriter interview explain the same crossover. US openings and runtimes follow Box Office Mojo.",
+    "urls": [
+      "https://www.sonypictures.com/movies/venom3moviecollection",
+      "https://www.sonypictures.com/movies/venom",
+      "https://www.sonypictures.com/movies/venomlettherebecarnage",
+      "https://www.sonypictures.com/movies/venomthelastdance",
+      "https://www.thewrap.com/spider-man-no-way-home-mid-credits-scene-explained-venom/",
+      "https://comicbook.com/movies/news/spider-man-no-way-home-venom-cut-deleted-scenes-alternate-writer/",
+      "https://www.boxofficemojo.com/calendar/2018-10-05/",
+      "https://www.boxofficemojo.com/calendar/2021-10-01/",
+      "https://www.boxofficemojo.com/calendar/2024-10-25/"
+    ]
+  },
+  "l-morbius": {
+    "date": "2026-12-20",
+    "label": "Sony · Morbius",
+    "basis": "Sony identifies the title. Director Daniel Espinosa specifically confirms a returning character and the continuity with Venom. Box Office Mojo gives the US theatrical details.",
+    "urls": [
+      "https://www.sonypictures.com/movies/morbius",
+      "https://www.syfy.com/syfy-wire/sonyverse-spider-mans-identity-teased-by-morbius-director",
+      "https://www.gamesradar.com/morbius-daniel-espinosa-no-way-home-changes/",
+      "https://www.boxofficemojo.com/calendar/2022-04-01/"
+    ]
+  },
+  "l-web": {
+    "date": "2026-12-20",
+    "label": "Sony · Madame Web",
+    "basis": "Sony calls this a standalone origin. Director S. J. Clarkson also describes the separate setting. US date and runtime follow Box Office Mojo.",
+    "urls": [
+      "https://www.sonypictures.com/movies/madameweb",
+      "https://comicbook.com/movies/news/spider-man-madame-web-standalone-spinoff-director-says/",
+      "https://www.boxofficemojo.com/calendar/2024-02-14/"
+    ]
+  },
+  "l-kraven": {
+    "date": "2026-12-20",
+    "label": "Sony · Kraven the Hunter",
+    "basis": "Sony groups the property with its Marvel adaptations but markets this story as standalone. US release and runtime follow Box Office Mojo.",
+    "urls": [
+      "https://www.sonypictures.com/movies/kraventhehunter",
+      "https://ceema.sonypictures.com/index.php/mena/movies/kraven-hunter",
+      "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/21q4_sonyspeech.pdf#page=17",
+      "https://www.boxofficemojo.com/calendar/2024-12-13/"
+    ]
+  },
+  "l-verse": {
+    "date": "2026-12-20",
+    "label": "Sony Pictures Animation · Spider-Verse",
+    "basis": "The studio establishes the series and its next scheduled US release. Director Kemp Powers describes the limits of the crossover. Released US dates and runtimes follow Box Office Mojo.",
+    "urls": [
+      "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+      "https://www.sonypictures.com/movies/spidermanacrossthespiderverse",
+      "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse",
+      "https://www.slashfilm.com/1302504/across-the-spider-verse-donald-glover-cameo-explained/",
+      "https://www.digitalspy.com/movies/a44061749/across-the-spiderverse-mcu-explained/",
+      "https://www.boxofficemojo.com/calendar/2018-12-14/",
+      "https://www.boxofficemojo.com/calendar/2023-06-02/"
+    ]
+  },
+  "l-ham": {
+    "date": "2026-12-20",
+    "label": "Sony Pictures Animation · Spider-Ham",
+    "basis": "Studio short distributed with Into the Spider-Verse on US digital. Release date follows the home edition.",
+    "urls": [
+      "https://www.sonypicturesanimation.com/projects/shorts/spider-ham-caught-ham",
+      "https://www.awn.com/news/spider-man-spider-verse-swings-digital-february-26",
+      "https://intanibase.com/iad_entries/entry?shortID=58694",
+      "https://en.wikipedia.org/wiki/Spider-Ham%3A_Caught_in_a_Ham",
+      "https://www.slashfilm.com/1302504/across-the-spider-verse-donald-glover-cameo-explained/"
+    ]
+  },
+  "l-within": {
+    "date": "2026-12-20",
+    "label": "Sony Pictures Animation · The Spider Within",
+    "basis": "Use Sony’s public online release after festival screenings. The studio identifies the short as a Spider-Verse story.",
+    "urls": [
+      "https://www.sonypicturesanimation.com/projects/shorts/spider-within-spider-verse-story",
+      "https://www.youtube.com/watch?v=AFPLRIdn1pk",
+      "https://leadership.ng/new-spider-man-animation-promotes-mental-healthcare-for-students/",
+      "https://www.slashfilm.com/1302504/across-the-spider-verse-donald-glover-cameo-explained/"
+    ]
+  },
+  "l-cut-70": {
+    "date": "2026-12-20",
+    "label": "Daredevil: Director’s Cut",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.hometheaterforum.com/community/threads/htf-review-daredevil-directors-cut.196696/"
+    ]
+  },
+  "l-cut-71": {
+    "date": "2026-12-20",
+    "label": "Blade: Trinity — Unrated",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://ctlgs.org/c/homevideo/release/44731/blade-trinity-unrated-version-new-line-platinum-series/",
+      "https://www.comingsoon.net/dvd/reviews/9409-blade-trinity-unrated-version"
+    ]
+  },
+  "l-cut-72": {
+    "date": "2026-12-20",
+    "label": "Elektra: Director’s Cut",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.superherohype.com/features/89309-elektra-unrated-directors-cut-dvd-details",
+      "https://www.filmdienst.de/film/details/523775/elektra-2005"
+    ]
+  },
+  "l-cut-73": {
+    "date": "2026-12-20",
+    "label": "Spider-Man 2.1: Extended Cut",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://marvelousnews.com/23-10858",
+      "https://www.technofile.com/bluray/spidey.asp"
+    ]
+  },
+  "l-cut-74": {
+    "date": "2026-12-20",
+    "label": "Fantastic Four: Extended Edition",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.superherohype.com/features/93207-fantastic-four-extended-edition-dvd-on-june-5",
+      "https://www.cede.com/en/movies/fantastic-four-2005-extended-edition-2-dvds-10148675?articleGroupId=2"
+    ]
+  },
+  "l-cut-75": {
+    "date": "2026-12-20",
+    "label": "The Wolverine: Unleashed Extended Edition",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://lbbonline.com/news/soap-creative-takes-fans-inside-the-wolverine",
+      "https://www.youtube.com/watch?v=QFT1zdXkydE",
+      "https://play.google.com/store/movies/details?id=9PnMNpjg0a4"
+    ]
+  },
+  "l-cut-76": {
+    "date": "2026-12-20",
+    "label": "X-Men: Days of Future Past — The Rogue Cut",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.digitaldingus.com/reviews/hd/0080/index.php",
+      "https://play.google.com/store/movies/details/X_Men_Days_of_Future_Past_Rogue_Cut?hl=en-US&id=lo-gv67zaqo"
+    ]
+  },
+  "l-cut-77": {
+    "date": "2026-12-20",
+    "label": "Logan Noir",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.comingsoon.net/movies/news/843665-logan-noir-logan-blu-ray",
+      "https://www.20thcenturystudios.com/movies/logan"
+    ]
+  },
+  "l-cut-78": {
+    "date": "2026-12-20",
+    "label": "Spider-Man 3: Editor’s Cut",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://knworkshed.wordpress.com/2018/09/01/spider-man-legacy-collection-bonus-disc-1/",
+      "https://www.movie-censorship.com/news.php?ID=12158",
+      "https://www.justwatch.com/us/movie/spider-man-3-editors-cut-2017"
+    ]
+  },
+  "l-cut-79": {
+    "date": "2026-12-20",
+    "label": "Deadpool 2: Super Duper Cut",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.imdb.com/news/ni62163195/",
+      "https://play.google.com/store/movies/details/Deadpool_2?hl=en_US&id=LBTOmJTL7w0"
+    ]
+  },
+  "l-cut-80": {
+    "date": "2026-12-20",
+    "label": "Once Upon a Deadpool",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.boxofficemojo.com/calendar/2018-12-12/",
+      "https://tv.apple.com/us/movie/once-upon-a-deadpool/umc.cmc.31h2qq5ne6tqngsxx5x6jga6z"
+    ]
+  },
+  "l-cut-81": {
+    "date": "2026-12-20",
+    "label": "Spider-Man: Into the Spider-Verse — Alternate Universe Mode",
+    "basis": "Release and runtime refer to this edition. The original film is tracked independently.",
+    "urls": [
+      "https://www.awn.com/news/spider-man-spider-verse-swings-digital-february-26",
+      "https://comicbook.com/marvel/news/spider-man-into-the-spider-verse-alternate-universe-footage-home-release/",
+      "https://www.imdb.com/title/tt4633694/technical"
+    ]
+  },
+  "l-mutantwatch": {
+    "date": "2026-12-20",
+    "label": "HBO First Look · The Mutant Watch",
+    "basis": "An individual making-of special using the listed HBO air date.",
+    "urls": [
+      "https://www.imdb.com/title/tt0285761/"
+    ]
+  },
+  "l-fox-web-91": {
+    "date": "2026-12-20",
+    "label": "Fox · Trask Industries: Your Future",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=92YBR9gEyYI"
+    ]
+  },
+  "l-fox-web-92": {
+    "date": "2026-12-20",
+    "label": "Fox · The Bent Bullet: JFK and the Mutant Conspiracy",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=ByCY2UYLHG8"
+    ]
+  },
+  "l-fox-web-93": {
+    "date": "2026-12-20",
+    "label": "Fox · In the Footsteps of... En Sabah Nur",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=xlPw8NUZuuU"
+    ]
+  },
+  "l-fox-web-94": {
+    "date": "2026-12-20",
+    "label": "Fox · Xavier’s School for Gifted Youngsters TV Commercial",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=_kniQrk9jw0"
+    ]
+  },
+  "l-fox-web-95": {
+    "date": "2026-12-20",
+    "label": "Fox · Fables of the Flush & Fabulous",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=hr0rKgis4hw"
+    ]
+  },
+  "l-fox-web-96": {
+    "date": "2026-12-20",
+    "label": "Fox · Xavier’s School for Gifted Youngsters — Voicemail Messages",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=fRp_PzJVwJc"
+    ]
+  },
+  "l-fox-web-97": {
+    "date": "2026-12-20",
+    "label": "Fox · Sunseeker",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=A-Abq0F5Q-A"
+    ]
+  },
+  "l-fox-web-98": {
+    "date": "2026-12-20",
+    "label": "Fox · Laura.mov",
+    "basis": "Official channel publication date for this promotional extra.",
+    "urls": [
+      "https://www.youtube.com/watch?v=EqqF07kN5d4"
+    ]
+  }
+}
