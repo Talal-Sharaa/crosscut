@@ -32,7 +32,7 @@ For base updates, add a permanent ID to the appropriate catalog JSON, reference 
 
 ### Artwork
 
-Series and specials take their covers from TVmaze. To add one, put the title's id and its TVmaze reference in catalog/artwork/tvmaze.json, for example `"t036": {"tvmaze": "shows/12345"}` or `{"tvmaze": "episodes/67890"}` for a special listed as an episode. Pushing that file to main runs the Fetch artwork workflow, which downloads the image, converts it to WebP under public/art/tv and records the network credit. To run it yourself, install ImageMagick and run `node scripts/art.mjs` (add `--refresh` to fetch every image again). Titles without artwork keep their typographic cover.
+Series and specials take their covers from TVmaze. To add one, put the title's id and its TVmaze reference in catalog/artwork/tvmaze.json, for example `"t036": {"tvmaze": "shows/12345"}` or `{"tvmaze": "episodes/67890"}` for a special listed as an episode. Pushing that file to main runs the Fetch artwork workflow, which downloads the image, converts it to WebP under public/art/tv and records the network credit. To run it yourself, install ImageMagick and run `node scripts/art.mjs` (add `--refresh` to fetch every image again). Films and shorts take theirs from TMDB in catalog/artwork/tmdb.json: `{"tmdb": "movie"}` (or `"tv"`) searches by the catalog title and year, and `"movie/12345"` pins an exact TMDB id when a search picks the wrong one or finds nothing. TMDB needs an API key: add it as the repository secret `TMDB_API_KEY` (Settings → Secrets and variables → Actions), or set the environment variable when running the script yourself. Titles without artwork keep their typographic cover.
 
 ## Browser regression
 

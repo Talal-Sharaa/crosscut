@@ -29,11 +29,16 @@ for(const s of keys(scopes))row(s,t=>t.scope===s)
 for(const c of keys(groups))row(groups[c],t=>t.collections.includes(c))
 console.log('Dated future',units.filter(u=>u.date&&u.date>day).length,'Undated',units.filter(u=>!u.date).length)
 console.log('Source groups',Object.keys(sources).length)
-const ids=new Set(all.map(t=>t.id)),art=read('catalog/artwork/tvmaze.json')
-for(const [id,a] of Object.entries(art)){
- assert(ids.has(id),'Artwork for unknown title '+id)
- assert(/^(shows|episodes)\/\d+$/.test(a.tvmaze),'Bad TVmaze reference for '+id)
- if(a.file)assert(existsSync('public/art/'+a.file)&&a.page&&a.credit,'Artwork file or credit missing for '+id)
+const ids=new Set(all.map(t=>t.id)),covered=new Set()
+for(const [name,pattern] of [['tvmaze',/^(shows|episodes)\/\d+$/],['tmdb',/^(movie|tv)(\/\d+)?$/]]){
+ const art=read('catalog/artwork/'+name+'.json')
+ for(const [id,a] of Object.entries(art)){
+  assert(ids.has(id),'Artwork for unknown title '+id)
+  assert(!covered.has(id),'Artwork listed twice for '+id)
+  covered.add(id)
+  assert(pattern.test(a[name]),'Bad '+name+' reference for '+id)
+  if(a.file)assert(existsSync('public/art/'+a.file)&&a.page&&a.credit,'Artwork file or credit missing for '+id)
+ }
+ console.log(name,'artwork',Object.values(art).filter(a=>a.file).length,'of',Object.keys(art).length,'listed')
 }
-console.log('TVmaze artwork',Object.values(art).filter(a=>a.file).length,'of',Object.keys(art).length,'listed')
 assert.equal(readdirSync('catalog').filter(n=>n.endsWith('.json')).length,10,'Add new data file to independent checks')

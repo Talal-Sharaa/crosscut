@@ -13,6 +13,8 @@ Individual titles link to further sources in Sources & classification.
 
 Series and special covers come from TVmaze (https://www.tvmaze.com/api), which permits reuse
 with credit. Each title's Sources & classification panel names the network and links the TVmaze page.
+Film and short covers come from TMDB (https://www.themoviedb.org).
+This product uses the TMDB API but is not endorsed or certified by TMDB.
 The artwork itself belongs to the studios and networks that released it.
 The conceptual covers were created with OpenAI image generation for CROSSCUT.
 The other covers are typographic compositions.

@@ -68,6 +68,6 @@ export function Preferences(){
  <details><summary>Manage titles, seasons & archives</summary>
  {cat.titles.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(t=><button className="entry" key={t.id} onClick={()=>open({view:'edit',target:{kind:'title',id:t.id}})}>{t.name} · {t.date?.slice(0,4)??t.continuity}{cat.archived.has(t.id)?' · Archived':''}</button>)}</details>
  <h3>Offline access</h3><p>{offline}</p><p>With the static build on localhost or HTTPS, use your browser’s Install app or Add to Home Screen option. Wait for “Ready offline” before disconnecting.</p>
- <small>Catalog {revision} · Episode data adapted from <a href="https://www.tvmaze.com/api" target="_blank" rel="noreferrer">TVmaze</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. See each title for sources. {!window.portableArt&&<a href="./credits.txt" target="_blank" rel="noreferrer">Credits and licenses</a>}</small>
+ <small>Catalog {revision} · Episode data adapted from <a href="https://www.tvmaze.com/api" target="_blank" rel="noreferrer">TVmaze</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Film covers from <a href="https://www.themoviedb.org" target="_blank" rel="noreferrer">TMDB</a>; this product uses the TMDB API but is not endorsed or certified by TMDB. See each title for sources. {!window.portableArt&&<a href="./credits.txt" target="_blank" rel="noreferrer">Credits and licenses</a>}</small>
  </section>
 }
