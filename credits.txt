@@ -11,6 +11,9 @@ under Creative Commons Attribution-ShareAlike 4.0 International.
 https://creativecommons.org/licenses/by-sa/4.0/
 Individual titles link to further sources in Sources & classification.
 
+Series and special covers come from TVmaze (https://www.tvmaze.com/api), which permits reuse
+with credit. Each title's Sources & classification panel names the network and links the TVmaze page.
+The artwork itself belongs to the studios and networks that released it.
 The conceptual covers were created with OpenAI image generation for CROSSCUT.
 The other covers are typographic compositions.
 
