@@ -1,170 +1,394 @@
 {
  "t001": {
-  "tvmaze": "shows/1369"
+  "tvmaze": "shows/1369",
+  "file": "tv/t001.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549563.jpg",
+  "page": "https://www.tvmaze.com/shows/1369/marvels-daredevil",
+  "credit": "Netflix via TVmaze"
  },
  "t002": {
-  "tvmaze": "shows/1370"
+  "tvmaze": "shows/1370",
+  "file": "tv/t002.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/222/556167.jpg",
+  "page": "https://www.tvmaze.com/shows/1370/marvels-jessica-jones",
+  "credit": "Netflix via TVmaze"
  },
  "t003": {
-  "tvmaze": "shows/2174"
+  "tvmaze": "shows/2174",
+  "file": "tv/t003.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/75/189777.jpg",
+  "page": "https://www.tvmaze.com/shows/2174/marvels-luke-cage",
+  "credit": "Netflix via TVmaze"
  },
  "t004": {
-  "tvmaze": "shows/2175"
+  "tvmaze": "shows/2175",
+  "file": "tv/t004.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549599.jpg",
+  "page": "https://www.tvmaze.com/shows/2175/marvels-iron-fist",
+  "credit": "Netflix via TVmaze"
  },
  "t005": {
-  "tvmaze": "shows/2176"
+  "tvmaze": "shows/2176",
+  "file": "tv/t005.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547792.jpg",
+  "page": "https://www.tvmaze.com/shows/2176/marvels-the-defenders",
+  "credit": "Netflix via TVmaze"
  },
  "t006": {
-  "tvmaze": "shows/16544"
+  "tvmaze": "shows/16544",
+  "file": "tv/t006.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/220/550837.jpg",
+  "page": "https://www.tvmaze.com/shows/16544/marvels-the-punisher",
+  "credit": "Netflix via TVmaze"
  },
  "t007": {
-  "tvmaze": "shows/41748"
+  "tvmaze": "shows/41748",
+  "file": "tv/t007.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/293/732569.jpg",
+  "page": "https://www.tvmaze.com/shows/41748/wandavision",
+  "credit": "Disney+ via TVmaze"
  },
  "t008": {
-  "tvmaze": "shows/41749"
+  "tvmaze": "shows/41749",
+  "file": "tv/t008.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/222/557325.jpg",
+  "page": "https://www.tvmaze.com/shows/41749/the-falcon-and-the-winter-soldier",
+  "credit": "Disney+ via TVmaze"
  },
  "t009": {
-  "tvmaze": "shows/41007"
+  "tvmaze": "shows/41007",
+  "file": "tv/t009.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/317/794815.jpg",
+  "page": "https://www.tvmaze.com/shows/41007/loki",
+  "credit": "Disney+ via TVmaze"
  },
  "t010": {
-  "tvmaze": "shows/41750"
+  "tvmaze": "shows/41750",
+  "file": "tv/t010.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/543/1358372.jpg",
+  "page": "https://www.tvmaze.com/shows/41750/what-if",
+  "credit": "Disney+ via TVmaze"
  },
  "t011": {
-  "tvmaze": "shows/43102"
+  "tvmaze": "shows/43102",
+  "file": "tv/t011.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/357/893880.jpg",
+  "page": "https://www.tvmaze.com/shows/43102/hawkeye",
+  "credit": "Disney+ via TVmaze"
  },
  "t012": {
-  "tvmaze": "shows/43518"
+  "tvmaze": "shows/43518",
+  "file": "tv/t012.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007368.jpg",
+  "page": "https://www.tvmaze.com/shows/43518/moon-knight",
+  "credit": "Disney+ via TVmaze"
  },
  "t013": {
-  "tvmaze": "shows/43519"
+  "tvmaze": "shows/43519",
+  "file": "tv/t013.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/407/1017790.jpg",
+  "page": "https://www.tvmaze.com/shows/43519/ms-marvel",
+  "credit": "Disney+ via TVmaze"
  },
  "t014": {
-  "tvmaze": "shows/52351"
+  "tvmaze": "shows/52351",
+  "file": "tv/t014.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188798.jpg",
+  "page": "https://www.tvmaze.com/shows/52351/i-am-groot",
+  "credit": "Disney+ via TVmaze"
  },
  "t015": {
-  "tvmaze": "shows/43517"
+  "tvmaze": "shows/43517",
+  "file": "tv/t015.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/486/1215648.jpg",
+  "page": "https://www.tvmaze.com/shows/43517/she-hulk-attorney-at-law",
+  "credit": "Disney+ via TVmaze"
  },
  "t016": {
-  "tvmaze": "shows/52352"
+  "tvmaze": "shows/52352",
+  "file": "tv/t016.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/465/1163820.jpg",
+  "page": "https://www.tvmaze.com/shows/52352/secret-invasion",
+  "credit": "Disney+ via TVmaze"
  },
  "t017": {
-  "tvmaze": "shows/58950"
+  "tvmaze": "shows/58950",
+  "file": "tv/t017.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/499/1247625.jpg",
+  "page": "https://www.tvmaze.com/shows/58950/echo",
+  "credit": "Disney+ via TVmaze"
  },
  "t018": {
-  "tvmaze": "shows/58948"
+  "tvmaze": "shows/58948",
+  "file": "tv/t018.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/536/1340568.jpg",
+  "page": "https://www.tvmaze.com/shows/58948/agatha-all-along",
+  "credit": "Disney+ via TVmaze"
  },
  "t019": {
-  "tvmaze": "shows/63234"
+  "tvmaze": "shows/63234",
+  "file": "tv/t019.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/557/1394510.jpg",
+  "page": "https://www.tvmaze.com/shows/63234/daredevil-born-again",
+  "credit": "Disney+ via TVmaze"
  },
  "t020": {
-  "tvmaze": "shows/47859"
+  "tvmaze": "shows/47859",
+  "file": "tv/t020.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/571/1428212.jpg",
+  "page": "https://www.tvmaze.com/shows/47859/ironheart",
+  "credit": "Disney+ via TVmaze"
  },
  "t021": {
-  "tvmaze": "shows/73415"
+  "tvmaze": "shows/73415",
+  "file": "tv/t021.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/578/1447310.jpg",
+  "page": "https://www.tvmaze.com/shows/73415/eyes-of-wakanda",
+  "credit": "Disney+ via TVmaze"
  },
  "t022": {
-  "tvmaze": "shows/58949"
+  "tvmaze": "shows/58949",
+  "file": "tv/t022.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/589/1472576.jpg",
+  "page": "https://www.tvmaze.com/shows/58949/marvel-zombies",
+  "credit": "Disney+ via TVmaze"
  },
  "t023": {
-  "tvmaze": "shows/58952"
+  "tvmaze": "shows/58952",
+  "file": "tv/t023.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624430.jpg",
+  "page": "https://www.tvmaze.com/shows/58952/your-friendly-neighborhood-spider-man",
+  "credit": "Disney+ via TVmaze"
  },
  "t024": {
-  "tvmaze": "shows/62569"
+  "tvmaze": "shows/62569",
+  "file": "tv/t024.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/551/1377680.jpg",
+  "page": "https://www.tvmaze.com/shows/62569/wonder-man",
+  "credit": "Disney+ via TVmaze"
  },
  "t025": {
-  "tvmaze": "shows/58951"
+  "tvmaze": "shows/58951",
+  "file": "tv/t025.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/629/1574265.jpg",
+  "page": "https://www.tvmaze.com/shows/58951/x-men-97",
+  "credit": "Disney+ via TVmaze"
  },
  "t026": {
-  "tvmaze": "shows/64950"
+  "tvmaze": "shows/64950",
+  "file": "tv/t026.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/636/1590753.jpg",
+  "page": "https://www.tvmaze.com/shows/64950/visionquest",
+  "credit": "Disney+ via TVmaze"
  },
  "t027": {
-  "tvmaze": "shows/31"
+  "tvmaze": "shows/31",
+  "file": "tv/t027.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/16/42123.jpg",
+  "page": "https://www.tvmaze.com/shows/31/marvels-agents-of-shield",
+  "credit": "ABC via TVmaze"
  },
  "t028": {
-  "tvmaze": "shows/336"
+  "tvmaze": "shows/336",
+  "file": "tv/t028.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/557603.jpg",
+  "page": "https://www.tvmaze.com/shows/336/marvels-agent-carter",
+  "credit": "ABC via TVmaze"
  },
  "t029": {
-  "tvmaze": "shows/22928"
+  "tvmaze": "shows/22928",
+  "file": "tv/t029.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/557867.jpg",
+  "page": "https://www.tvmaze.com/shows/22928/marvels-inhumans",
+  "credit": "ABC via TVmaze"
  },
  "t030": {
-  "tvmaze": "shows/15307"
+  "tvmaze": "shows/15307",
+  "file": "tv/t030.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547785.jpg",
+  "page": "https://www.tvmaze.com/shows/15307/marvels-cloak-dagger",
+  "credit": "Freeform via TVmaze"
  },
  "t031": {
-  "tvmaze": "shows/20172"
+  "tvmaze": "shows/20172",
+  "file": "tv/t031.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547605.jpg",
+  "page": "https://www.tvmaze.com/shows/20172/marvels-runaways",
+  "credit": "Hulu via TVmaze"
  },
  "t032": {
-  "tvmaze": "shows/42012"
+  "tvmaze": "shows/42012",
+  "file": "tv/t032.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/266/666039.jpg",
+  "page": "https://www.tvmaze.com/shows/42012/helstrom",
+  "credit": "Hulu via TVmaze"
  },
  "s020": {
-  "tvmaze": "shows/14254"
+  "tvmaze": "shows/14254",
+  "file": "tv/s020.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/225/564426.jpg",
+  "page": "https://www.tvmaze.com/shows/14254/whih-news-front",
+  "credit": "YouTube via TVmaze"
  },
  "s021": {
-  "tvmaze": "shows/23460"
+  "tvmaze": "shows/23460",
+  "file": "tv/s021.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/560/1402483.jpg",
+  "page": "https://www.tvmaze.com/shows/23460/marvels-agents-of-shield-slingshot",
+  "credit": "ABC.com via TVmaze"
  },
  "s022": {
-  "tvmaze": "shows/86539"
+  "tvmaze": "shows/86539",
+  "file": "tv/s022.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/583/1457884.jpg",
+  "page": "https://www.tvmaze.com/shows/86539/the-daily-bugle",
+  "credit": "YouTube via TVmaze"
  },
  "s031": {
-  "tvmaze": "shows/53613"
+  "tvmaze": "shows/53613",
+  "file": "tv/s031.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/297/742558.jpg",
+  "page": "https://www.tvmaze.com/shows/53613/marvel-studios-assembled",
+  "credit": "Disney+ via TVmaze"
  },
  "s032": {
-  "tvmaze": "shows/67385"
+  "tvmaze": "shows/67385",
+  "file": "tv/s032.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/456/1140762.jpg",
+  "page": "https://www.tvmaze.com/shows/67385/mpower",
+  "credit": "Disney+ via TVmaze"
  },
  "s033": {
-  "tvmaze": "shows/66694"
+  "tvmaze": "shows/66694",
+  "file": "tv/s033.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/449/1124486.jpg",
+  "page": "https://www.tvmaze.com/shows/66694/voices-rising-the-music-of-wakanda-forever",
+  "credit": "Disney+ via TVmaze"
  },
  "x455": {
-  "tvmaze": "shows/455"
+  "tvmaze": "shows/455",
+  "file": "tv/x455.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/225/564298.jpg",
+  "page": "https://www.tvmaze.com/shows/455/blade-the-series",
+  "credit": "Paramount Network via TVmaze"
  },
  "x472": {
-  "tvmaze": "shows/472"
+  "tvmaze": "shows/472",
+  "file": "tv/x472.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549383.jpg",
+  "page": "https://www.tvmaze.com/shows/472/x-men",
+  "credit": "FOX via TVmaze"
  },
  "x1611": {
-  "tvmaze": "shows/1611"
+  "tvmaze": "shows/1611",
+  "file": "tv/x1611.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/224/561576.jpg",
+  "page": "https://www.tvmaze.com/shows/1611/spider-man",
+  "credit": "FOX via TVmaze"
  },
  "x4240": {
-  "tvmaze": "shows/4240"
+  "tvmaze": "shows/4240",
+  "file": "tv/x4240.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/20/50840.jpg",
+  "page": "https://www.tvmaze.com/shows/4240/fantastic-four",
+  "credit": "Syndication via TVmaze"
  },
  "x4243": {
-  "tvmaze": "shows/4243"
+  "tvmaze": "shows/4243",
+  "file": "tv/x4243.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/20/50854.jpg",
+  "page": "https://www.tvmaze.com/shows/4243/iron-man",
+  "credit": "Syndication via TVmaze"
  },
  "x4241": {
-  "tvmaze": "shows/4241"
+  "tvmaze": "shows/4241",
+  "file": "tv/x4241.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/226/566002.jpg",
+  "page": "https://www.tvmaze.com/shows/4241/the-incredible-hulk",
+  "credit": "UPN via TVmaze"
  },
  "x4244": {
-  "tvmaze": "shows/4244"
+  "tvmaze": "shows/4244",
+  "file": "tv/x4244.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/226/567435.jpg",
+  "page": "https://www.tvmaze.com/shows/4244/silver-surfer",
+  "credit": "FOX via TVmaze"
  },
  "x6393": {
-  "tvmaze": "shows/6393"
+  "tvmaze": "shows/6393",
+  "file": "tv/x6393.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547716.jpg",
+  "page": "https://www.tvmaze.com/shows/6393/legion",
+  "credit": "FX via TVmaze"
  },
  "x25948": {
-  "tvmaze": "shows/25948"
+  "tvmaze": "shows/25948",
+  "file": "tv/x25948.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/114/287305.jpg",
+  "page": "https://www.tvmaze.com/shows/25948/the-gifted",
+  "credit": "FOX via TVmaze"
  },
  "x4107": {
-  "tvmaze": "shows/4107"
+  "tvmaze": "shows/4107",
+  "file": "tv/x4107.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/19/49914.jpg",
+  "page": "https://www.tvmaze.com/shows/4107/spider-man",
+  "credit": "Syndication via TVmaze"
  },
  "x1529": {
-  "tvmaze": "shows/1529"
+  "tvmaze": "shows/1529",
+  "file": "tv/x1529.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/8/21324.jpg",
+  "page": "https://www.tvmaze.com/shows/1529/spider-man-unlimited",
+  "credit": "FOX via TVmaze"
  },
  "x4458": {
-  "tvmaze": "shows/4458"
+  "tvmaze": "shows/4458",
+  "file": "tv/x4458.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/20/51873.jpg",
+  "page": "https://www.tvmaze.com/shows/4458/spider-man",
+  "credit": "MTV via TVmaze"
  },
  "x4490": {
-  "tvmaze": "shows/4490"
+  "tvmaze": "shows/4490",
+  "file": "tv/x4490.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/629/1573569.jpg",
+  "page": "https://www.tvmaze.com/shows/4490/the-spectacular-spider-man",
+  "credit": "The CW via TVmaze"
  },
  "x77003": {
-  "tvmaze": "shows/77003"
+  "tvmaze": "shows/77003",
+  "file": "tv/x77003.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/626/1566791.jpg",
+  "page": "https://www.tvmaze.com/shows/77003/spider-noir",
+  "credit": "MGM+ via TVmaze"
  },
  "s010": {
-  "tvmaze": "episodes/2390971"
+  "tvmaze": "episodes/2390971",
+  "file": "tv/s010.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/430/1076297.jpg",
+  "page": "https://www.tvmaze.com/episodes/2390971/marvel-television-special-presentation-2022-10-07-marvel-studios-special-presentation-werewolf-by-night",
+  "credit": "Disney+ via TVmaze"
  },
  "s011": {
-  "tvmaze": "episodes/2420320"
+  "tvmaze": "episodes/2420320",
+  "file": "tv/s011.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/432/1082202.jpg",
+  "page": "https://www.tvmaze.com/episodes/2420320/marvel-television-special-presentation-2022-11-25-marvel-studios-special-presentation-the-guardians-of-the-galaxy-holiday-special",
+  "credit": "Disney+ via TVmaze"
  },
  "s012": {
-  "tvmaze": "episodes/3578615"
+  "tvmaze": "episodes/3578615",
+  "file": "tv/s012.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626246.jpg",
+  "page": "https://www.tvmaze.com/episodes/3578615/marvel-television-special-presentation-2026-05-12-a-marvel-television-special-presentation-the-punisher-one-last-kill",
+  "credit": "Disney+ via TVmaze"
  },
  "s044": {
-  "tvmaze": "episodes/2425954"
+  "tvmaze": "episodes/2425954",
+  "file": "tv/s044.webp",
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/430/1076298.jpg",
+  "page": "https://www.tvmaze.com/episodes/2425954/marvel-television-special-presentation-2022-special-marvel-studios-special-presentation-director-by-night",
+  "credit": "Disney+ via TVmaze"
  }
 }
