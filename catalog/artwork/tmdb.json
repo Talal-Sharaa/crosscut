@@ -1,129 +1,329 @@
 {
  "f033": {
-  "tmdb": "movie"
+  "tmdb": "movie/609681",
+  "match": "The Marvels (2023)",
+  "file": "tmdb/f033.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
+  "page": "https://www.themoviedb.org/movie/609681",
+  "credit": "Marvel Studios via TMDB"
  },
  "f034": {
-  "tmdb": "movie"
+  "tmdb": "movie/533535",
+  "match": "Deadpool & Wolverine (2024)",
+  "file": "tmdb/f034.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+  "page": "https://www.themoviedb.org/movie/533535",
+  "credit": "Marvel Studios via TMDB"
  },
  "f035": {
-  "tmdb": "movie"
+  "tmdb": "movie/822119",
+  "match": "Captain America: Brave New World (2025)",
+  "file": "tmdb/f035.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
+  "page": "https://www.themoviedb.org/movie/822119",
+  "credit": "Marvel Studios via TMDB"
  },
  "f036": {
-  "tmdb": "movie"
+  "tmdb": "movie/986056",
+  "match": "Thunderbolts* (2025)",
+  "file": "tmdb/f036.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+  "page": "https://www.themoviedb.org/movie/986056",
+  "credit": "Marvel Studios via TMDB"
  },
  "f037": {
   "tmdb": "movie"
  },
  "f038": {
-  "tmdb": "movie"
+  "tmdb": "movie/969681",
+  "match": "Spider-Man: Brand New Day (2026)",
+  "file": "tmdb/f038.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+  "page": "https://www.themoviedb.org/movie/969681",
+  "credit": "Marvel Studios via TMDB"
  },
  "f039": {
-  "tmdb": "movie"
+  "tmdb": "movie/1003596",
+  "match": "Avengers: Doomsday (2026)",
+  "file": "tmdb/f039.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+  "page": "https://www.themoviedb.org/movie/1003596",
+  "credit": "Marvel Studios via TMDB"
  },
  "f040": {
-  "tmdb": "movie"
+  "tmdb": "movie/1003598",
+  "match": "Avengers: Secret Wars (2027)",
+  "file": "tmdb/f040.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+  "page": "https://www.themoviedb.org/movie/1003598",
+  "credit": "Marvel Studios via TMDB"
  },
  "f041": {
-  "tmdb": "movie"
+  "tmdb": "movie/1293690",
+  "match": "Untitled X-Men Film (2028)",
+  "file": "tmdb/f041.webp",
+  "image": "https://image.tmdb.org/t/p/w780/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+  "page": "https://www.themoviedb.org/movie/1293690",
+  "credit": "Marvel Studios via TMDB"
  },
  "f042": {
-  "tmdb": "movie"
+  "tmdb": "movie/1738010",
+  "match": "Ghost Rider (2028)",
+  "file": "tmdb/f042.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/v4uIYO7prW3bbMgEEPAghn7Lz9y.jpg",
+  "page": "https://www.themoviedb.org/movie/1738010",
+  "credit": "Marvel Studios via TMDB"
  },
  "f043": {
-  "tmdb": "movie"
+  "tmdb": "movie/1386618",
+  "match": "Black Panther 3 (2028)",
+  "file": "tmdb/f043.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/5b8t06v1cTd9H5IgWs6gj6987JM.jpg",
+  "page": "https://www.themoviedb.org/movie/1386618",
+  "credit": "Marvel Studios via TMDB"
  },
  "l012": {
-  "tmdb": "movie"
+  "tmdb": "movie/36668",
+  "match": "X-Men: The Last Stand (2006)",
+  "file": "tmdb/l012.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
+  "page": "https://www.themoviedb.org/movie/36668",
+  "credit": "The Donners' Company via TMDB"
  },
  "l013": {
-  "tmdb": "movie"
+  "tmdb": "movie/2080",
+  "match": "X-Men Origins: Wolverine (2009)",
+  "file": "tmdb/l013.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/p4GzAzjlL7lXIVGvayg7zvzGTSi.jpg",
+  "page": "https://www.themoviedb.org/movie/2080",
+  "credit": "The Donners' Company via TMDB"
  },
  "l014": {
-  "tmdb": "movie"
+  "tmdb": "movie/49538",
+  "match": "X-Men: First Class (2011)",
+  "file": "tmdb/l014.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+  "page": "https://www.themoviedb.org/movie/49538",
+  "credit": "The Donners' Company via TMDB"
  },
  "l015": {
-  "tmdb": "movie"
+  "tmdb": "movie/76170",
+  "match": "The Wolverine (2013)",
+  "file": "tmdb/l015.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/bEAQfLTykGg232kJogBlxRYaRqU.jpg",
+  "page": "https://www.themoviedb.org/movie/76170",
+  "credit": "The Donners' Company via TMDB"
  },
  "l016": {
-  "tmdb": "movie"
+  "tmdb": "movie/127585",
+  "match": "X-Men: Days of Future Past (2014)",
+  "file": "tmdb/l016.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/fctQU5MoXgJ5pNMljFzlEFXwfSu.jpg",
+  "page": "https://www.themoviedb.org/movie/127585",
+  "credit": "Bad Hat Harry Productions via TMDB"
  },
  "l017": {
-  "tmdb": "movie"
+  "tmdb": "movie/293660",
+  "match": "Deadpool (2016)",
+  "file": "tmdb/l017.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+  "page": "https://www.themoviedb.org/movie/293660",
+  "credit": "20th Century Fox via TMDB"
  },
  "l018": {
-  "tmdb": "movie"
+  "tmdb": "movie/246655",
+  "match": "X-Men: Apocalypse (2016)",
+  "file": "tmdb/l018.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+  "page": "https://www.themoviedb.org/movie/246655",
+  "credit": "The Donners' Company via TMDB"
  },
  "l019": {
-  "tmdb": "movie"
+  "tmdb": "movie/263115",
+  "match": "Logan (2017)",
+  "file": "tmdb/l019.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+  "page": "https://www.themoviedb.org/movie/263115",
+  "credit": "Hutch Parker Entertainment via TMDB"
  },
  "l020": {
-  "tmdb": "movie"
+  "tmdb": "movie/383498",
+  "match": "Deadpool 2 (2018)",
+  "file": "tmdb/l020.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/3P52oz9HPQWxcwHOwxtyrVV1LKi.jpg",
+  "page": "https://www.themoviedb.org/movie/383498",
+  "credit": "Maximum Effort via TMDB"
  },
  "l021": {
-  "tmdb": "movie"
+  "tmdb": "movie/320288",
+  "match": "Dark Phoenix (2019)",
+  "file": "tmdb/l021.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/j9ZV0UOagjQ4seR8Hd5N6JfwdTP.jpg",
+  "page": "https://www.themoviedb.org/movie/320288",
+  "credit": "Genre Films via TMDB"
  },
  "l022": {
-  "tmdb": "movie"
+  "tmdb": "movie/340102",
+  "match": "The New Mutants (2020)",
+  "file": "tmdb/l022.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/1MoeNacOltBWojkStjhT3svBTOK.jpg",
+  "page": "https://www.themoviedb.org/movie/340102",
+  "credit": "20th Century Studios via TMDB"
  },
  "l023": {
-  "tmdb": "movie"
+  "tmdb": "movie/558144",
+  "match": "Deadpool: No Good Deed (2017)",
+  "file": "tmdb/l023.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/sUELHitVw5U0tOJg0x34wY7eTuh.jpg",
+  "page": "https://www.themoviedb.org/movie/558144",
+  "credit": "20th Century Fox via TMDB"
  },
  "l032": {
-  "tmdb": "movie"
+  "tmdb": "movie/559",
+  "match": "Spider-Man 3 (2007)",
+  "file": "tmdb/l032.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/FfAU0PUs8AJkMU2VbkVNFtRXR4.jpg",
+  "page": "https://www.themoviedb.org/movie/559",
+  "credit": "Laura Ziskin Productions via TMDB"
  },
  "l033": {
-  "tmdb": "movie"
+  "tmdb": "movie/1930",
+  "match": "The Amazing Spider-Man (2012)",
+  "file": "tmdb/l033.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+  "page": "https://www.themoviedb.org/movie/1930",
+  "credit": "Marvel Entertainment via TMDB"
  },
  "l034": {
-  "tmdb": "movie"
+  "tmdb": "movie/102382",
+  "match": "The Amazing Spider-Man 2 (2014)",
+  "file": "tmdb/l034.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
+  "page": "https://www.themoviedb.org/movie/102382",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l043": {
-  "tmdb": "movie"
+  "tmdb": "movie/1979",
+  "match": "Fantastic Four: Rise of the Silver Surfer (2007)",
+  "file": "tmdb/l043.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/o2wYH40zW0JIYiYUTu6L4gsNy7E.jpg",
+  "page": "https://www.themoviedb.org/movie/1979",
+  "credit": "1492 Pictures via TMDB"
  },
  "l044": {
-  "tmdb": "movie"
+  "tmdb": "movie/166424",
+  "match": "Fantastic Four (2015)",
+  "file": "tmdb/l044.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/or5kDR8Ve3TtuPSdEf1X5NdQHyz.jpg",
+  "page": "https://www.themoviedb.org/movie/166424",
+  "credit": "20th Century Fox via TMDB"
  },
  "l050": {
-  "tmdb": "movie"
+  "tmdb": "movie/335983",
+  "match": "Venom (2018)",
+  "file": "tmdb/l050.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/VuukZLgaCrho2Ar8Scl9HtV3yD.jpg",
+  "page": "https://www.themoviedb.org/movie/335983",
+  "credit": "Matt Tolmach Productions via TMDB"
  },
  "l051": {
-  "tmdb": "movie"
+  "tmdb": "movie/580489",
+  "match": "Venom: Let There Be Carnage (2021)",
+  "file": "tmdb/l051.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/eENEf62tMXbhyVvdcXlnQz2wcuT.jpg",
+  "page": "https://www.themoviedb.org/movie/580489",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l052": {
-  "tmdb": "movie"
+  "tmdb": "movie/912649",
+  "match": "Venom: The Last Dance (2024)",
+  "file": "tmdb/l052.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/3V4kLQg0kSqPLctI5ziYWabAZYF.jpg",
+  "page": "https://www.themoviedb.org/movie/912649",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l053": {
-  "tmdb": "movie"
+  "tmdb": "movie/526896",
+  "match": "Morbius (2022)",
+  "file": "tmdb/l053.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/jzWT0zd8U77fqWg5WgUfYaMzSFz.jpg",
+  "page": "https://www.themoviedb.org/movie/526896",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l054": {
-  "tmdb": "movie"
+  "tmdb": "movie/634492",
+  "match": "Madame Web (2024)",
+  "file": "tmdb/l054.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/pwGmXVKUgKN13psUjlhC9zBcq1o.jpg",
+  "page": "https://www.themoviedb.org/movie/634492",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l055": {
-  "tmdb": "movie"
+  "tmdb": "movie/539972",
+  "match": "Kraven the Hunter (2024)",
+  "file": "tmdb/l055.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/bGGjyPqtNc8hhGkPo8W8D8t90bW.jpg",
+  "page": "https://www.themoviedb.org/movie/539972",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l060": {
-  "tmdb": "movie"
+  "tmdb": "movie/324857",
+  "match": "Spider-Man: Into the Spider-Verse (2018)",
+  "file": "tmdb/l060.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+  "page": "https://www.themoviedb.org/movie/324857",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l061": {
-  "tmdb": "movie"
+  "tmdb": "movie/569094",
+  "match": "Spider-Man: Across the Spider-Verse (2023)",
+  "file": "tmdb/l061.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+  "page": "https://www.themoviedb.org/movie/569094",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l062": {
-  "tmdb": "movie"
+  "tmdb": "movie/911916",
+  "match": "Spider-Man: Beyond the Spider-Verse (2027)",
+  "file": "tmdb/l062.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+  "page": "https://www.themoviedb.org/movie/911916",
+  "credit": "Columbia Pictures via TMDB"
  },
  "l063": {
-  "tmdb": "movie"
+  "tmdb": "movie/583055",
+  "match": "Spider-Ham: Caught in a Ham (2019)",
+  "file": "tmdb/l063.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/fgZWez3fbQ9Dija8Ka4IGShNk6M.jpg",
+  "page": "https://www.themoviedb.org/movie/583055",
+  "credit": "Sony Pictures Animation via TMDB"
  },
  "l064": {
-  "tmdb": "movie"
+  "tmdb": "movie/1106299",
+  "match": "The Spider Within: A Spider-Verse Story (2023)",
+  "file": "tmdb/l064.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/g5ADksfKtjo2X2A4ccFZAghST31.jpg",
+  "page": "https://www.themoviedb.org/movie/1106299",
+  "credit": "Sony Pictures Animation via TMDB"
  },
  "l070": {
-  "tmdb": "movie"
+  "tmdb": "movie/9480",
+  "match": "Daredevil (2003)",
+  "file": "tmdb/l070.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/e7jIX02GiSwsgkU5lMpeKjwq2Zc.jpg",
+  "page": "https://www.themoviedb.org/movie/9480",
+  "credit": "Marvel Enterprises via TMDB"
  },
  "l071": {
   "tmdb": "movie"
  },
  "l072": {
-  "tmdb": "movie"
+  "tmdb": "movie/9947",
+  "match": "Elektra (2005)",
+  "file": "tmdb/l072.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/kRpokiyfzyQHkQ0meMmvqPzQXnj.jpg",
+  "page": "https://www.themoviedb.org/movie/9947",
+  "credit": "Regency Enterprises via TMDB"
  },
  "l073": {
   "tmdb": "movie"
@@ -132,28 +332,58 @@
   "tmdb": "movie"
  },
  "l075": {
-  "tmdb": "movie"
+  "tmdb": "movie/76170",
+  "match": "The Wolverine (2013)",
+  "file": "tmdb/l075.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/bEAQfLTykGg232kJogBlxRYaRqU.jpg",
+  "page": "https://www.themoviedb.org/movie/76170",
+  "credit": "The Donners' Company via TMDB"
  },
  "l076": {
-  "tmdb": "movie"
+  "tmdb": "movie/127585",
+  "match": "X-Men: Days of Future Past (2014)",
+  "file": "tmdb/l076.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/fctQU5MoXgJ5pNMljFzlEFXwfSu.jpg",
+  "page": "https://www.themoviedb.org/movie/127585",
+  "credit": "Bad Hat Harry Productions via TMDB"
  },
  "l077": {
-  "tmdb": "movie"
+  "tmdb": "movie/263115",
+  "match": "Logan (2017)",
+  "file": "tmdb/l077.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+  "page": "https://www.themoviedb.org/movie/263115",
+  "credit": "Hutch Parker Entertainment via TMDB"
  },
  "l078": {
   "tmdb": "movie"
  },
  "l079": {
-  "tmdb": "movie"
+  "tmdb": "movie/383498",
+  "match": "Deadpool 2 (2018)",
+  "file": "tmdb/l079.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/3P52oz9HPQWxcwHOwxtyrVV1LKi.jpg",
+  "page": "https://www.themoviedb.org/movie/383498",
+  "credit": "Maximum Effort via TMDB"
  },
  "l080": {
-  "tmdb": "movie"
+  "tmdb": "movie/567604",
+  "match": "Once Upon a Deadpool (2018)",
+  "file": "tmdb/l080.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/5ZSwZPKgcTJJwhxjbOHeoBTVaKh.jpg",
+  "page": "https://www.themoviedb.org/movie/567604",
+  "credit": "20th Century Fox via TMDB"
  },
  "l081": {
   "tmdb": "movie"
  },
  "l090": {
-  "tmdb": "movie"
+  "tmdb": "movie/447399",
+  "match": "X-Men: The Mutant Watch (2000)",
+  "file": "tmdb/l090.webp",
+  "image": "https://image.tmdb.org/t/p/w780/vF02RqXLgtmpJM5CRLSuvN3fVHi.jpg",
+  "page": "https://www.themoviedb.org/movie/447399",
+  "credit": "Woodholly Productions via TMDB"
  },
  "l091": {
   "tmdb": "movie"
@@ -180,55 +410,135 @@
   "tmdb": "movie"
  },
  "s001": {
-  "tmdb": "movie"
+  "tmdb": "movie/76122",
+  "match": "Marvel One-Shot: The Consultant (2011)",
+  "file": "tmdb/s001.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/r941cmiU0PH2W95AgTKzMHA86IV.jpg",
+  "page": "https://www.themoviedb.org/movie/76122",
+  "credit": "Marvel Studios via TMDB"
  },
  "s002": {
-  "tmdb": "movie"
+  "tmdb": "movie/76535",
+  "match": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer (2011)",
+  "file": "tmdb/s002.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/yuIsNfHZTn3nkSsatzM0298wA67.jpg",
+  "page": "https://www.themoviedb.org/movie/76535",
+  "credit": "Marvel Studios via TMDB"
  },
  "s003": {
-  "tmdb": "movie"
+  "tmdb": "movie/119569",
+  "match": "Marvel One-Shot: Item 47 (2012)",
+  "file": "tmdb/s003.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/mli3yXV5umu0Hsy5Fww6whIJYyg.jpg",
+  "page": "https://www.themoviedb.org/movie/119569",
+  "credit": "Marvel Studios via TMDB"
  },
  "s004": {
-  "tmdb": "movie"
+  "tmdb": "movie/211387",
+  "match": "Marvel One-Shot: Agent Carter (2013)",
+  "file": "tmdb/s004.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/kv8KDbi2I4F4MNBbBMCR4LDqP6H.jpg",
+  "page": "https://www.themoviedb.org/movie/211387",
+  "credit": "Marvel Studios via TMDB"
  },
  "s005": {
-  "tmdb": "movie"
+  "tmdb": "movie/253980",
+  "match": "Marvel One-Shot: All Hail the King (2014)",
+  "file": "tmdb/s005.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/bqlB2qn10NgjMFloZrOdQBEqjga.jpg",
+  "page": "https://www.themoviedb.org/movie/253980",
+  "credit": "Marvel Studios via TMDB"
  },
  "s006": {
-  "tmdb": "movie"
+  "tmdb": "movie/413279",
+  "match": "Team Thor (2016)",
+  "file": "tmdb/s006.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/rmsj3O1e1fFmIKIuFjkN572s7xQ.jpg",
+  "page": "https://www.themoviedb.org/movie/413279",
+  "credit": "Marvel Studios via TMDB"
  },
  "s007": {
-  "tmdb": "movie"
+  "tmdb": "movie/441829",
+  "match": "Team Thor: Part 2 (2017)",
+  "file": "tmdb/s007.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/cz8m8AS8MOD1x4RAjYgYMHf13xB.jpg",
+  "page": "https://www.themoviedb.org/movie/441829",
+  "credit": "Marvel Studios via TMDB"
  },
  "s008": {
-  "tmdb": "movie"
+  "tmdb": "movie/505945",
+  "match": "Team Darryl (2018)",
+  "file": "tmdb/s008.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/wL56346BF1eMElIGtqWLiILcfbU.jpg",
+  "page": "https://www.themoviedb.org/movie/505945",
+  "credit": "Marvel Studios via TMDB"
  },
  "s009": {
-  "tmdb": "movie"
+  "tmdb": "movie/758025",
+  "match": "Peter's To-Do List (2019)",
+  "file": "tmdb/s009.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/qG5A6fWoP5inQa16VadLDiB1mlb.jpg",
+  "page": "https://www.themoviedb.org/movie/758025",
+  "credit": "Marvel Studios via TMDB"
  },
  "s023": {
   "tmdb": "movie"
  },
  "s030": {
-  "tmdb": "tv"
+  "tmdb": "tv/114695",
+  "match": "Marvel Studios Legends (2021)",
+  "file": "tmdb/s030.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/1k9eygTrFXCh04Khr4ATdWHwV79.jpg",
+  "page": "https://www.themoviedb.org/tv/114695",
+  "credit": "Marvel Studios via TMDB"
  },
  "s034": {
-  "tmdb": "tv"
+  "tmdb": "tv/332379",
+  "match": "Countdown to Avengers: Doomsday Official Podcast (2026)",
+  "file": "tmdb/s034.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
+  "page": "https://www.themoviedb.org/tv/332379",
+  "credit": "Marvel Studios via TMDB"
  },
  "s040": {
-  "tmdb": "movie"
+  "tmdb": "movie/259910",
+  "match": "Marvel Studios: Assembling a Universe (2014)",
+  "file": "tmdb/s040.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/2l9yXhNtLC5SHa81m3MtLfpoXTr.jpg",
+  "page": "https://www.themoviedb.org/movie/259910",
+  "credit": "ABC Studios via TMDB"
  },
  "s041": {
-  "tmdb": "movie"
+  "tmdb": "movie/647375",
+  "match": "Marvel Studios: Expanding the Universe (2019)",
+  "file": "tmdb/s041.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/43NgWUj0Sr9AoM8Prv0QOWsL92k.jpg",
+  "page": "https://www.themoviedb.org/movie/647375",
+  "credit": "Marvel Studios via TMDB"
  },
  "s042": {
-  "tmdb": "movie"
+  "tmdb": "movie/877188",
+  "match": "Marvel Studios' 2021 Disney+ Day Special (2021)",
+  "file": "tmdb/s042.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/vn8G4EZjKnO5SuXHLYN3YWuDEyz.jpg",
+  "page": "https://www.themoviedb.org/movie/877188",
+  "credit": "Marvel Studios via TMDB"
  },
  "s043": {
-  "tmdb": "movie"
+  "tmdb": "movie/979160",
+  "match": "A Fan's Guide to Ms. Marvel (2022)",
+  "file": "tmdb/s043.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/709oX5ro1SON6OkaVnA8MOx1WSK.jpg",
+  "page": "https://www.themoviedb.org/movie/979160",
+  "credit": "Marvel Studios via TMDB"
  },
  "s045": {
-  "tmdb": "movie"
+  "tmdb": "movie/1043835",
+  "match": "20/20 Presents Black Panther: In Search of Wakanda (2022)",
+  "file": "tmdb/s045.webp",
+  "image": "https://image.tmdb.org/t/p/w1280/iw3vLLXvbO8z6g1Tu7YWylKTOy2.jpg",
+  "page": "https://www.themoviedb.org/movie/1043835",
+  "credit": "ABC News via TMDB"
  },
  "s046": {
   "tmdb": "movie"
