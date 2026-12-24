@@ -2,6 +2,7 @@ import {useEffect,useRef,type ReactNode} from 'react'
 import {Check,ChevronRight,X,Bookmark,ChevronDown} from 'lucide-react'
 import {formats,type Unit,type Title} from '../domain/model.ts'
 import {useDesk} from './desk'
+import {artwork} from '../data'
 export const pad=(n:number)=>String(n).padStart(2,'0')
 export function runtime(n?:number){
  if(n===undefined)return 'Runtime unknown'
@@ -22,15 +23,17 @@ function image(t:Title){
  if(/^f\d{3}$/.test(t.id)&&n>=0&&n<32)return [n<16?'first':'second',n%16,4] as const
 }
 export function Cover({t,large=false}:{t:Title,large?:boolean}){
- const art=image(t)
+ const photo=artwork[t.id]?.file
+ const art=photo?undefined:image(t)
  const hash=Array.from(t.id+t.name).reduce((n,c)=>(n*31+c.charCodeAt(0))>>>0,7)
  const hue=[4,24,197,213,222,343,160,282,45,320,174][hash%11]
  const initials=t.name.split(/[\s:-]+/).filter(w=>w.length>2).map(w=>w[0]).join('').slice(0,3)||t.name[0]
  let url=''
- if(art){const f='art/'+art[0]+'.webp';url=window.portableArt?.[f]??'./'+f}
- return <span aria-hidden className={'cover '+(large?'large ':'')+(art?'art':'print')} style={{backgroundColor:'hsl('+hue+' 52% 23%)'}}>
+ if(art||photo){const f='art/'+(photo??art![0]+'.webp');url=window.portableArt?.[f]??'./'+f}
+ return <span aria-hidden className={'cover '+(large?'large ':'')+(art||photo?'art':'print')} style={{backgroundColor:'hsl('+hue+' 52% 23%)'}}>
  <span className={'plate p'+hash%5} style={{color:'hsl('+hue+' 68% 65%)',transform:'rotate('+(hash%40-20)+'deg)'}}>{initials}</span>
  {art&&<span className={'crop crop'+art[2]}><img alt="" src={url} decoding="async" loading={large?'eager':'lazy'} style={{width:art[2]*100+'%',left:-(art[1]%art[2])*100+'%',top:-Math.floor(art[1]/art[2])*100+'%'}} onError={e=>e.currentTarget.hidden=true}/></span>}
+ {photo&&<img className="photo" alt="" src={url} decoding="async" loading={large?'eager':'lazy'} onError={e=>e.currentTarget.hidden=true}/>}
  </span>
 }
 export function Row({u,compact=false,note,onPick}:{u:Unit,compact?:boolean,note?:string,onPick?:()=>void}){

@@ -30,6 +30,10 @@ Open Catalog, Add title, choose Series, set the title, continuity and goal group
 
 For base updates, add a permanent ID to the appropriate catalog JSON, reference a group in its .sources.json, and update the corresponding independent tests/*.expected.json from the source inventory. Standalone expectations are empty arrays. Series expectations contain counts for each season. Bump revision in src/application/backup.ts, update any date-specific test snapshot deliberately and rebuild. Never renumber an existing ID or reuse one. Preserve parents referenced by edits. Test a backup in a disposable profile before migrating. Track files with Git. User edits overlay the base by ID. Duplicate IDs or colliding episode numbers require reconciliation. Updates replace the asset cache after existing tabs close and leave IndexedDB in place.
 
+### Artwork
+
+Series and specials take their covers from TVmaze. To add one, put the title's id and its TVmaze reference in catalog/artwork/tvmaze.json, for example `"t036": {"tvmaze": "shows/12345"}` or `{"tvmaze": "episodes/67890"}` for a special listed as an episode. Pushing that file to main runs the Fetch artwork workflow, which downloads the image, converts it to WebP under public/art/tv and records the network credit. To run it yourself, install ImageMagick and run `node scripts/art.mjs` (add `--refresh` to fetch every image again). Titles without artwork keep their typographic cover.
+
 ## Browser regression
 
 With the production preview running, run npx playwright install chromium and node tests/browser.mjs. Alternatively set CHROME_PATH to a Chromium binary. The optional CROSSCUT_URL should be a localhost or HTTPS preview. This creates disposable contexts, tests offline transfer and writes screenshots to test-results. The browser clock is fixed to the catalog revision. See [verification and catalog coverage](docs/verification.md).

@@ -2,7 +2,7 @@ import {useState} from 'react'
 import {Bookmark,Check,Eye,Plus,Repeat2,Trash2,Pencil} from 'lucide-react'
 import {groups,scopes,released,type Unit} from '../domain/model.ts'
 import {included,log,revise,seriesStatus,type Journal} from '../domain/journal.ts'
-import {sources} from '../data'
+import {sources,artwork} from '../data'
 import {Cover,Select,code,dateText,dot,runtime} from './common'
 import {useDesk} from './desk'
 
@@ -59,7 +59,8 @@ export function Detail({u}:{u:Unit}){
  <p>{t.reason}</p><div className="facts"><span>Continuity</span><b>{t.continuity}</b><span>Collections</span><b>{t.collections.map(c=>groups[c]).join(' · ')}</b></div>
  {t.connection&&<details><summary>Reveal story connection · spoilers</summary><p>{t.connection}</p></details>}
  {source&&<details><summary>Sources & classification · possible spoilers</summary><p>{source.label} · {source.date}</p><p>{source.basis}</p>
- {source.urls.map((link,i)=><a className="source" key={i} href={link} target="_blank" rel="noreferrer">{i+1}. {new URL(link).hostname}</a>)}</details>}
+ {source.urls.map((link,i)=><a className="source" key={i} href={link} target="_blank" rel="noreferrer">{i+1}. {new URL(link).hostname}</a>)}
+ {artwork[t.id]?.page&&<p>Artwork: <a href={artwork[t.id].page} target="_blank" rel="noreferrer">{artwork[t.id].credit}</a></p>}</details>}
  <div className="actions small"><button onClick={()=>open({view:'edit',target:{kind:'title',id:t.id}})}><Pencil size={15}/>Edit title</button>
  {u.episode&&<button onClick={()=>open({view:'edit',target:{kind:'episode',id:u.id,parent:u.season?.id}})}>Edit episode</button>}</div>
  </div></>

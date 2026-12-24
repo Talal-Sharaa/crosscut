@@ -43,6 +43,7 @@ nav button[aria-current]:after,.tabs button[aria-pressed=true]:after{content:"";
 .crop{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:max(100cqw,150cqh);height:max(100cqh,66.667cqw)}
 .crop1{width:max(100cqw,178cqh);height:max(100cqh,56.18cqw)}
 .crop img{position:absolute;max-width:none;height:auto}
+.cover .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .plate{position:absolute;width:125%;height:145%;display:flex;align-items:center;justify-content:center;font:800 88cqh/1 Display;letter-spacing:-.07em;text-shadow:4px 3px 0 #0005}
 .plate:before,.plate:after{content:"";position:absolute;inset:17%;border:1.5cqh solid currentColor;opacity:.55;mix-blend-mode:screen}
 .p0:before,.p2:after{border-radius:50%;inset:4% 12%}
